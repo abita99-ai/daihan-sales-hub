@@ -1,0 +1,1468 @@
+{
+  "categories": [
+    {
+      "id": "hotplates-stirrers",
+      "name": "Hotplates & Magnetic Stirrers",
+      "description": "380°C Standard, 500°C Ceramic, 550°C Glass-Ceramic, Large & Multi-Point",
+      "sortOrder": 1
+    },
+    {
+      "id": "overhead-stirrers",
+      "name": "Overhead Stirrers",
+      "description": "High-Speed HS, High-Torque HT, and Brushless BLDC OVS Series",
+      "sortOrder": 2
+    },
+    {
+      "id": "shakers-mixers",
+      "name": "Shakers, Mixers & Analytical",
+      "description": "Vortex, Tube Rollers, Orbital/Reciprocating Shakers, Jar Tester & Sieves",
+      "sortOrder": 3
+    },
+    {
+      "id": "homogenizers",
+      "name": "Homogenizers & Tissue Grinders",
+      "description": "Rotor-Stator HG, Homogenizing Stirrer HS-30E & Ultrasonic UH Series",
+      "sortOrder": 4
+    },
+    {
+      "id": "centrifuges",
+      "name": "Centrifuges",
+      "description": "Micro, Refrigerated, Clinical & Micro-Hematocrit Centrifuges",
+      "sortOrder": 5
+    },
+    {
+      "id": "incubators",
+      "name": "Incubators & Stability Chambers",
+      "description": "Gravity/Forced IG & IF, Mini CO2, BOD & Smart Humidity Chambers STH",
+      "sortOrder": 6
+    },
+    {
+      "id": "ovens-desiccators",
+      "name": "Drying Ovens, Chambers & Desiccators",
+      "description": "ON/SON, OF/SOF, Cleanroom WOC, Vacuum OV/SOV, DRYG/F/L-39 & PMMA Desiccators",
+      "sortOrder": 7
+    },
+    {
+      "id": "baths-circulators",
+      "name": "Baths, Circulators & Chillers",
+      "description": "WB, WCB, WHB Oil, WEB, SB Shaking, CHI Chillers, CH/CR/CL & Cold Traps WCT",
+      "sortOrder": 8
+    },
+    {
+      "id": "blocks-mantles",
+      "name": "Dry Blocks & Heating Mantles",
+      "description": "HB Dry Bath Blocks, Beaker/Flask/Reaction Mantles & WHM Controllers",
+      "sortOrder": 9
+    },
+    {
+      "id": "evaporators",
+      "name": "Rotary Vacuum Evaporators",
+      "description": "Premium EVA02/05 & Large-Scale WEV-1001 to WEV-1050",
+      "sortOrder": 10
+    },
+    {
+      "id": "freezers-fridges",
+      "name": "ULT Freezers & Lab Refrigerators",
+      "description": "-95°C DuoFreez, -86°C UniFreez, Bio Freezers WLF & Ref.L/B/P",
+      "sortOrder": 11
+    },
+    {
+      "id": "sterilizers",
+      "name": "Sterilizers (Steam & Dry Heat)",
+      "description": "Benchtop Front-Door Autoclaves & SteD Dry-Heat Sterilizers",
+      "sortOrder": 12
+    }
+  ],
+  "series": [
+    {
+      "id": "hp-d-550",
+      "categoryId": "hotplates-stirrers",
+      "name": "Highlight High-Temp Hot Plates (HP-D165 / HP-D200)",
+      "tagline": "550°C Schott NEXTREMA® Glass-Ceramic with Thermal Shock Resistance",
+      "videoUrl": "https://www.youtube.com/watch?v=dqghhtyR4Wc",
+      "videoScript": "The HP-D165 (1,100W, Ø165mm zone) and HP-D200 (1,800W, Ø200mm zone) use Schott NEXTREMA glass-ceramic so one spot can sit at 550°C while the edge stays cool without shattering. Supports 10-step Standard Mode and external PT100 Precise Mode in 5°C increments.",
+      "overviewBullets": [
+        "Temperature Range: 100°C ~ 550°C (±1.5°C accuracy at 330°C)",
+        "Plate Material: Schott NEXTREMA® glass-ceramic for extreme thermal shock & acid resistance",
+        "Control Modes: Standard Mode (10-step dial) & Precise Mode (external PT100 sensor, 5°C steps)",
+        "Slim 64mm housing with 99h 59m digital LED timer & continuous operation"
+      ],
+      "models": [
+        {
+          "model": "HP-D165",
+          "articleNo": "DH.HtpD0165",
+          "keySpec": "Ø165mm zone, 224×289mm plate, 1,100W, 2.13kg"
+        },
+        {
+          "model": "HP-D200",
+          "articleNo": "DH.HtpD0200",
+          "keySpec": "Ø200mm zone, 259×324mm plate, 1,800W, 2.56kg"
+        }
+      ],
+      "isNew": true,
+      "faqs": [
+        {
+          "id": "faq-hpd-1",
+          "question": "Won't a 550°C glass plate shatter if cold water spills on it?",
+          "answer": "Not with Schott NEXTREMA glass-ceramic. Unlike ordinary glass, NEXTREMA is engineered for extreme thermal shock—one zone can sit at 550°C while the outer edge stays at room temperature without cracking."
+        },
+        {
+          "id": "faq-hpd-2",
+          "question": "How do I control actual liquid temperature instead of plate temperature?",
+          "answer": "Switch to Precise Mode and connect an optional PT100 sensor (SS500 or PTFE-coated SS510) directly into the beaker for real-time fluid feedback in 5°C increments."
+        }
+      ],
+      "images": [
+        {
+          "filename": "hp-d-550_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Highlight High-Temp Hot Plates</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">550°C Schott NEXTREMA® Glass-Ceramic with Thermal Shock Re</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp-d-550_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Temperature Range: 100°C ~ 550°C (±1.5°C accuracy at 330°C</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp-d-550_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HP-D165, HP-D200</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp-d-550_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Won't a 550°C glass plate shatter if cold water spills on </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "hp500-msh500",
+      "categoryId": "hotplates-stirrers",
+      "name": "500°C Premium Solid Ceramic Series (HP500 / MSH500)",
+      "tagline": "Spark-Free BLAC Motor, 4-Layer Insulation & Dual K-Type Failsafe Sensors",
+      "videoUrl": "https://www.youtube.com/watch?v=dqghhtyR4Wc",
+      "videoScript": "HP500 and MSH500 handle corrosive acid environments up to 500°C on a 200×200mm high-purity solid ceramic plate. MSH500 adds a spark-free BLAC brushless motor (80–1,500 rpm, up to 20L), 4-layer insulation, ±20°C self-calibration, and Dual K-Type sensors.",
+      "overviewBullets": [
+        "High-purity 200×200mm solid ceramic plate on die-cast aluminum body (3.8kg)",
+        "Precision: Max 500°C (±0.3°C), 0.1°C display resolution, <10% plate uniformity deviation",
+        "Safety: 4-layer insulation (BTU + ceramic paper + dual STS) & Dual K-Type sensors (control + thermal runaway cutoff)",
+        "MSH500 Stirring: 80–1,500 rpm (5 rpm resolution), up to 20L, spark-free BLAC motor",
+        "Available as Unit Only or Full Package Set (probe + rod + clamp + stir bar)"
+      ],
+      "models": [
+        {
+          "model": "HP500",
+          "articleNo": "DH.WHP01500 / DH.WHP01501",
+          "keySpec": "Heating only, 500°C, Unit or Full Package"
+        },
+        {
+          "model": "MSH500",
+          "articleNo": "DH.WMH01500 / DH.WMH00500",
+          "keySpec": "Heating + BLAC Stirring (20L), Unit or Full Package"
+        }
+      ],
+      "isNew": true,
+      "faqs": [
+        {
+          "id": "faq-500-1",
+          "question": "Why does the HP500/MSH500 have two K-Type temperature sensors?",
+          "answer": "Redundancy means safety. The primary K-Type sensor communicates with the PID controller, while the independent secondary sensor acts as a hardware failsafe that physically cuts main power if thermal runaway occurs."
+        },
+        {
+          "id": "faq-500-2",
+          "question": "Is the MSH500 safe inside a fume hood with flammable vapors?",
+          "answer": "Yes. MSH500 uses a brushless AC (BLAC) motor with zero physical brush friction, eliminating spark hazards around volatile solvents."
+        }
+      ],
+      "images": [
+        {
+          "filename": "hp500-msh500_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">500°C Premium Solid Ceramic Series</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Spark-Free BLAC Motor, 4-Layer Insulation & Dual K-Type Fa</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp500-msh500_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">High-purity 200×200mm solid ceramic plate on die-cast alum</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp500-msh500_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HP500, MSH500</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp500-msh500_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Why does the HP500/MSH500 have two K-Type temperature sens</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "hp-msh-380",
+      "categoryId": "hotplates-stirrers",
+      "name": "380°C Standard & Multi-Point Series (HP / MSH / HPLP / SMHS)",
+      "tagline": "Analog PWM vs Digital PID Control, Large 2,000W Plate & 3/6-Zone Arrays",
+      "videoUrl": "https://www.youtube.com/watch?v=dqghhtyR4Wc",
+      "videoScript": "Compare Analog PWM ('A') for routine boiling versus Digital PID ('D') for zero-overshoot synthesis across 180×180mm (600W) and 260×260mm (1,200W) plates, plus HPLP620R (310×620mm, 2,000W) and SMHS-3/6 independent multi-point stirrers.",
+      "overviewBullets": [
+        "20-Series (180×180mm, 600W) & 30-Series (260×260mm, 1,200W), up to 380°C",
+        "Analog ('A'): Rugged PWM dial for routine heating; Digital ('D'): PID Jog-Shuttle (±0.3°C, 5 rpm steps)",
+        "HPLP620 / 620R: 310×620mm ceramic-coated plate (350°C, 2,000W); 620R adds 1.5m remote controller",
+        "SMHS-3 / SMHS-6: 3 or 6 independent 140×140mm zones (400W & 80–1,500 rpm BLDC per zone)"
+      ],
+      "models": [
+        {
+          "model": "HP-20A / 20D / 30A / 30D",
+          "articleNo": "RD200 (20) / RD100 (30)",
+          "keySpec": "600W / 1,200W Heating Only, 380°C"
+        },
+        {
+          "model": "MSH-20A / 20D / 30A / 30D",
+          "articleNo": "SS500 / SS510 / CL220",
+          "keySpec": "600W / 1,200W BLDC Stirring up to 1,500 rpm"
+        },
+        {
+          "model": "HPLP620 / HPLP620R",
+          "articleNo": "DH.WHP03024 / DH.WHP03025",
+          "keySpec": "310×620mm, 2,000W, 350°C"
+        },
+        {
+          "model": "SMHS-3 / SMHS-6",
+          "articleNo": "DH.WMH03503 / DH.WMH03506",
+          "keySpec": "3-place & 6-place independent heating/stirring"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-380-1",
+          "question": "When should I recommend Analog 'A' vs Digital 'D'?",
+          "answer": "Recommend Analog PWM for routine water boiling or basic saline agitation where slight temperature waves don't matter. Mandate Digital PID for sensitive synthesis requiring zero overshoot and 0.1°C reproducibility."
+        }
+      ],
+      "images": [
+        {
+          "filename": "hp-msh-380_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">380°C Standard & Multi-Point Serie</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Analog PWM vs Digital PID Control, Large 2,000W Plate & 3/</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp-msh-380_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">20-Series (180×180mm, 600W) & 30-Series (260×260mm, 1,200W</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp-msh-380_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HP-20A / 20D / 30A / 30D, MSH-20A / 20D / 30A / 30D, HPLP6</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "hp-msh-380_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">When should I recommend Analog 'A' vs Digital 'D'?</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "ovs-series",
+      "categoryId": "overhead-stirrers",
+      "name": "Overhead Stirrers (HS / HT / Premium BLDC OVS Series)",
+      "tagline": "From 5,000 mPas High-Speed to 350,000 mPas / 800 Ncm Planetary Gear",
+      "videoUrl": "https://www.youtube.com/watch?v=dqghhtyR4Wc",
+      "videoScript": "Complete overhead stirring from 10L HS-30D/50A and 100L HT-140T (120,000 mPas / 300 Ncm) up to Premium BLDC OVS-S05, OVS-T16 (200,000 mPas / 700 Ncm) and OVS-G30 (350,000 mPas / 800 Ncm) with real-time Torque, Viscosity & Temp display.",
+      "overviewBullets": [
+        "HS-A / HS-D / HS-T: Up to 3,000 rpm, 10–20L, 5,000–10,000 mPas (85–145 Ncm), Ø8mm push-through shaft",
+        "HT-DX / HT-T: 3.5:1 worm-geared, 40–100L, 60,000–120,000 mPas (180–300 Ncm); HT-140T adds temp remote",
+        "Premium BLDC OVS-S05 / T16 / G30: Real-time Torque (Ncm), Viscosity (mPas) & K-Type Temp display",
+        "OVS-G30 Flagship: 60:1 planetary gear, 10–550 rpm, 350,000 mPas / 800 Ncm, 230V & 120V options",
+        "Complete Package-Sets include S721/S723/S732/S736 impellers, CL200 clamp & KA1177 safety stand"
+      ],
+      "models": [
+        {
+          "model": "HS-50A / HS-120A / HS-30D / HS-100D",
+          "articleNo": "S721 / S723 Impellers",
+          "keySpec": "Max 3,000 rpm, 10–20L, 5,000–10,000 mPas"
+        },
+        {
+          "model": "HT-50DX / HT-120DX / HT-140T",
+          "articleNo": "S736 Impeller",
+          "keySpec": "3.5:1 Worm Gear, 40–100L, up to 300 Ncm"
+        },
+        {
+          "model": "OVS-S05 / OVS-T16 / OVS-G30",
+          "articleNo": "CL200 / KA1177 Stand",
+          "keySpec": "BLDC, up to 350,000 mPas / 800 Ncm"
+        }
+      ],
+      "isNew": true,
+      "faqs": [
+        {
+          "id": "faq-ovs-1",
+          "question": "What does Push-Through shaft design do?",
+          "answer": "It allows the lab technician to raise or lower the impeller shaft cleanly through the motor head without unmounting or moving the heavy motor drive."
+        }
+      ],
+      "images": [
+        {
+          "filename": "ovs-series_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Overhead Stirrers</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">From 5,000 mPas High-Speed to 350,000 mPas / 800 Ncm Plane</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ovs-series_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HS-A / HS-D / HS-T: Up to 3,000 rpm, 10–20L, 5,000–10,000 </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ovs-series_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HS-50A / HS-120A / HS-30D / HS-100D, HT-50DX / HT-120DX / </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ovs-series_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">What does Push-Through shaft design do?</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "shakers-analytical",
+      "categoryId": "shakers-mixers",
+      "name": "Shakers, Tube Rollers, Jar Tester & 3D Sieve Shakers",
+      "tagline": "Vortex-M/VM-30, Hemolysis-Free MixR Rollers, JTM6C & CISA 3D Sieves",
+      "videoUrl": "https://www.youtube.com/watch?v=I7JH91itTK0",
+      "videoScript": "Match fluid motion to sample fragility: 3,300 rpm Vortex VM-30 for robust mixing, 40 rpm MixR-40/T6 Tube Rollers to prevent red blood cell hemolysis, JTM6C 6-paddle under-lit Jar Tester for flocculation, and CISA 3D electromagnetic sieves for delicate API powders.",
+      "overviewBullets": [
+        "Vortex-M (3,000 rpm) & VM-30 (3,300 rpm, 12-tube pop-off cup) for rapid aggressive mixing",
+        "MixR-40 / MixR-T6 Tube Rollers: 360° gentle horizontal rolling prevents blood clotting & hemolysis",
+        "SHKO-300, SHK-2.0, SHO-2D / SHR-2D (10kg load, 350mm platform) & MixM-1500 (96/384-well)",
+        "JTM6C Digital Jar Tester: 20–300 rpm, 6×1L beakers, 6 built-in bottom fluorescent lights for flocculation",
+        "SKS-208 (1,400/min vertical) vs Spanish CISA BA-200N / RP-200N (3D electromagnetic spiral dry/wet sieving)"
+      ],
+      "models": [
+        {
+          "model": "Vortex-M / VM-30 / MixM-100 / RK1D / RT10",
+          "articleNo": "Benchtop Mixers",
+          "keySpec": "24–3,300 rpm across vortex, rocker & rotator"
+        },
+        {
+          "model": "MixR-40 / MixR-T6 / SHK-2.0 / SHO-2D",
+          "articleNo": "Bio Shakers",
+          "keySpec": "Hemolysis-free blood rollers & 10kg orbital shakers"
+        },
+        {
+          "model": "JTM6C / SKS-208 / CISA BA-200N",
+          "articleNo": "Analytical",
+          "keySpec": "Water flocculation & 3D API particle sieving"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-shk-1",
+          "question": "Why can't a hematology lab use an orbital shaker or vortexer for blood tubes?",
+          "answer": "High shear forces rupture red blood cells—a disaster called hemolysis. Tube Rollers like MixR-40 gently roll tubes 360° horizontally to prevent clotting while keeping cells intact."
+        }
+      ],
+      "images": [
+        {
+          "filename": "shakers-analytical_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Shakers, Tube Rollers, Jar Tester </text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Vortex-M/VM-30, Hemolysis-Free MixR Rollers, JTM6C & CISA </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "shakers-analytical_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Vortex-M (3,000 rpm) & VM-30 (3,300 rpm, 12-tube pop-off c</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "shakers-analytical_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Vortex-M / VM-30 / MixM-100 / RK1D / RT10, MixR-40 / MixR-</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "shakers-analytical_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Why can't a hematology lab use an orbital shaker or vortex</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "homogenizers-all",
+      "categoryId": "homogenizers",
+      "name": "Homogenizers & Tissue Grinders (HG-15 / HS-30E / UH)",
+      "tagline": "27,000 rpm Rotor-Stator, Gentle Cowie® Tissue Grinding & Ultrasonic Cavitation",
+      "videoUrl": "https://www.youtube.com/watch?v=I7JH91itTK0",
+      "videoScript": "Compare 27,000 rpm HG-15A/D rotor-stator blades (1–2,500ml via HT1008–1025 tools) against gentle 200–5,000 rpm HS-30E + UK-made Cowie glass/PTFE tissue grinders (2–50ml) and UH-300/500/1000 ultrasonicators with Sound Proof Box.",
+      "overviewBullets": [
+        "HG-15A (Direct) & HG-15D (Remote Digital): 300W input / 160W output, up to 27,000 rpm, 1–2,500ml",
+        "SET-A (HT1018, 10–1,000ml) & SET-B (HT1025, 50–2,500ml) with CL200 clamp & ST110/ST120 stand",
+        "HS-30E + UK-Made Cowie® Tissue Grinder: 200–5,000 rpm (85 Ncm) preserves fragile organelles (2–50ml)",
+        "UH-300 / UH-500 (Ø6mm horn) & UH-1000 (Ø20mm horn): 19.5–25 kHz cavitation, 4.3\" touch & Sound Proof Box"
+      ],
+      "models": [
+        {
+          "model": "HG-15A / HG-15D (-SET-A / -SET-B)",
+          "articleNo": "HT1008 / HT1010 / HT1018 / HT1025",
+          "keySpec": "2,000–27,000 rpm, 1–2,500ml"
+        },
+        {
+          "model": "HS-30E + Cowie® Tissue Grinder",
+          "articleNo": "ST110 / CL200",
+          "keySpec": "200–5,000 rpm, Borosilicate + PTFE pestle"
+        },
+        {
+          "model": "UH-300 / UH-500 / UH-1000",
+          "articleNo": "Sound Proof Box Included",
+          "keySpec": "0.1–1,000ml, 19.5–25 kHz, 4.3\" TFT touch"
+        }
+      ],
+      "isNew": true,
+      "faqs": [
+        {
+          "id": "faq-hom-1",
+          "question": "When should I pitch HS-30E + Cowie Tissue Grinder instead of HG-15D?",
+          "answer": "If the scientist needs intact intracellular organelles, 27,000 rpm blades will shred them. HS-30E at 200–5,000 rpm gently grinds outer tissue walls in a glass mortar with a PTFE pestle."
+        }
+      ],
+      "images": [
+        {
+          "filename": "homogenizers-all_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Homogenizers & Tissue Grinders</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">27,000 rpm Rotor-Stator, Gentle Cowie® Tissue Grinding & U</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "homogenizers-all_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HG-15A (Direct) & HG-15D (Remote Digital): 300W input / 16</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "homogenizers-all_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HG-15A / HG-15D (-SET-A / -SET-B), HS-30E + Cowie® Tissue </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "homogenizers-all_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">When should I pitch HS-30E + Cowie Tissue Grinder instead </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "centrifuges-14",
+      "categoryId": "centrifuges",
+      "name": "Laboratory Centrifuges (Micro, Clinical, High-Speed & Hematocrit)",
+      "tagline": "From Micro-Hematocrit CEF-MHT to 17,000 rpm Actively Refrigerated Units",
+      "videoUrl": "https://www.youtube.com/watch?v=POfjUsoXkKI",
+      "videoScript": "Explore Daihan's 14-model centrifuge lineup including Micro-Hematocrit CEF-MHT for 24 capillary tubes, clinical 50ml units, and -20°C refrigerated 17,000 rpm models that neutralize rotor air friction heat.",
+      "overviewBullets": [
+        "Full 14-model coverage: Micro, Clinical, High-Speed & Micro-Hematocrit (CEF-MHT)",
+        "Active cooling down to -20°C neutralizes air-friction heat at 17,000 rpm to protect proteins",
+        "Imbalance detection, automatic lid-lock safety & brushless maintenance-free drives"
+      ],
+      "models": [
+        {
+          "model": "CEF-MHT",
+          "articleNo": "Micro-Hematocrit",
+          "keySpec": "24 capillary tubes for RBC volume measurement"
+        },
+        {
+          "model": "CEF-1000R",
+          "articleNo": "Centrifuges Sheet",
+          "keySpec": "High-speed / Clinical centrifuge"
+        },
+        {
+          "model": "CEF-100H",
+          "articleNo": "Centrifuges Sheet",
+          "keySpec": "High-speed / Clinical centrifuge"
+        },
+        {
+          "model": "CEF-100HR",
+          "articleNo": "Centrifuges Sheet",
+          "keySpec": "High-speed / Clinical centrifuge"
+        },
+        {
+          "model": "CEF-15",
+          "articleNo": "Centrifuges Sheet",
+          "keySpec": "High-speed / Clinical centrifuge"
+        },
+        {
+          "model": "CEF-250R",
+          "articleNo": "Centrifuges Sheet",
+          "keySpec": "High-speed / Clinical centrifuge"
+        },
+        {
+          "model": "CEF-50",
+          "articleNo": "Centrifuges Sheet",
+          "keySpec": "High-speed / Clinical centrifuge"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-cef-1",
+          "question": "Why does a high-speed centrifuge need active refrigeration?",
+          "answer": "Spinning a rotor at 17,000 rpm creates massive friction against chamber air, generating heat that can denature heat-sensitive proteins without active -20°C cooling."
+        }
+      ],
+      "images": [
+        {
+          "filename": "centrifuges-14_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Laboratory Centrifuges</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">From Micro-Hematocrit CEF-MHT to 17,000 rpm Actively Refri</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "centrifuges-14_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Full 14-model coverage: Micro, Clinical, High-Speed & Micr</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "centrifuges-14_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">CEF-MHT, CEF-1000R, CEF-100H, CEF-100HR, CEF-15, CEF-250R,</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "centrifuges-14_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Why does a high-speed centrifuge need active refrigeration</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "incubators-sth",
+      "categoryId": "incubators",
+      "name": "Incubators & Smart Humidity Chambers (IG / IF / CO2 / STH)",
+      "tagline": "±0.2°C Precision Cultivation, Mini CO2, BOD & -20~80°C Stability Chambers",
+      "videoUrl": "https://www.youtube.com/watch?v=61tE82qJdwc",
+      "videoScript": "Compare Gravity-Air ThermoStable IG (no drying/cross-contamination) vs Forced-Air IF (3-min recovery), 3-side heating zone, Mini CO2 & Low-Temp BOD incubators, and Smart Humidity Chambers STH-E/STH/THC.",
+      "overviewBullets": [
+        "ThermoStable™ IG (Gravity) & IF (Forced): ±0.2°C accuracy at 37°C, max 70°C, 3-side heating zone",
+        "Mini CO2 & Low-Temp BOD Incubators (20°C water testing) & Peltier vibration-free cooling",
+        "STH-E (-20°C ~ +80°C) Smart Temperature & Humidity Chambers for stability & ICH testing"
+      ],
+      "models": [
+        {
+          "model": "ThermoStable IG / IF",
+          "articleNo": "Incubators1",
+          "keySpec": "±0.2°C at 37°C, 3-side heating zone"
+        },
+        {
+          "model": "Mini CO2 / BOD / STH-E / THC",
+          "articleNo": "Incubators2",
+          "keySpec": "CO2, 20°C BOD & -20~+80°C Humidity"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-inc-1",
+          "question": "Should a lab choose ThermoStable IG or IF?",
+          "answer": "Choose IG (Gravity) for open petri dishes or delicate spores to prevent media drying and cross-contamination; choose IF (Forced) when doors open frequently and 3-minute recovery is required."
+        }
+      ],
+      "images": [
+        {
+          "filename": "incubators-sth_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Incubators & Smart Humidity Chambe</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">±0.2°C Precision Cultivation, Mini CO2, BOD & -20~80°C Sta</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "incubators-sth_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">ThermoStable™ IG (Gravity) & IF (Forced): ±0.2°C accuracy </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "incubators-sth_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">ThermoStable IG / IF, Mini CO2 / BOD / STH-E / THC</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "incubators-sth_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Should a lab choose ThermoStable IG or IF?</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "ovens-desiccators-chambers",
+      "categoryId": "ovens-desiccators",
+      "name": "Drying Ovens, Chambers & Desiccators (OF/ON/OV/WOC/DRY/PMMA)",
+      "tagline": "From 15–60% RH Desiccators & 90°C Chambers to 250°C Smart/HEPA/Vacuum Ovens",
+      "videoUrl": "https://www.youtube.com/watch?v=lWUa_WqWP20",
+      "videoScript": "Complete moisture-control lineup: 33–640L PMMA Desiccators (Auto-Dry, UV-520nm, N2/Ar Gas-Exchange, Vacuum), ON/SON (230°C) vs OF/SOF (250°C) Drying Ovens, HEPA-H13 WOC-560/800, Vacuum OV/SOV (10–750 mmHg), DRYG/F chambers (50–90°C), and DRYL-39 39-peg dryer.",
+      "overviewBullets": [
+        "PMMA Desiccators: 33L Manual/Auto-Dry (~25% RH), 207–604L Aluminum (15–60% RH), UV-Amber (≤520nm), 4-Room Gas-Purge DeW4S & -1 Torr Vacuum",
+        "Ovens: Gravity ON/SON (230°C, ±0.5°C fluc / ±1.2°C var) vs Forced OF/SOF (250°C, ±0.3°C fluc / ±1.0°C var, 3-side heating, double latch)",
+        "WOC-560/800 Clean Ovens (HEPA-H13) & OV/SOV Vacuum Ovens (20/30/70L, 10–750 mmHg, aluminum conduction shelves)",
+        "DRYG/DRYF-105/155 Chambers (50–90°C, 30-min heat-up) & DRYL-39 39-Peg Labware Dryer (Glass 75°C / Plastic 50°C / Ambient)"
+      ],
+      "models": [
+        {
+          "model": "DeADLL / DeW4S / DeVLH",
+          "articleNo": "DH.DeADDSS / DeW4S",
+          "keySpec": "33–640L Auto-Dry, Gas-Exchange & Vacuum Desiccators"
+        },
+        {
+          "model": "ON / SON / OF / SOF / WOC-560 / SOV-70",
+          "articleNo": "Smart-Lab™ WiRe™",
+          "keySpec": "200–250°C Gravity, Forced, HEPA-H13 & Vacuum Ovens"
+        },
+        {
+          "model": "DRYG-105/155 / DRYF-105/155 / DRYL-39",
+          "articleNo": "39-Peg Dryer",
+          "keySpec": "50–90°C Chambers & 1.5kW MERV-filtered Peg Dryer"
+        }
+      ],
+      "isNew": true,
+      "faqs": [
+        {
+          "id": "faq-ovn-1",
+          "question": "What is the difference between Fluctuation and Variation?",
+          "answer": "Fluctuation (±0.3°C on Forced-Air) is temperature stability at one point over time, whereas Variation (±1.0°C) is spatial uniformity across different corners of the chamber simultaneously."
+        }
+      ],
+      "images": [
+        {
+          "filename": "ovens-desiccators-chambers_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Drying Ovens, Chambers & Desiccato</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">From 15–60% RH Desiccators & 90°C Chambers to 250°C Smart/</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ovens-desiccators-chambers_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">PMMA Desiccators: 33L Manual/Auto-Dry (~25% RH), 207–604L </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ovens-desiccators-chambers_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">DeADLL / DeW4S / DeVLH, ON / SON / OF / SOF / WOC-560 / SO</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ovens-desiccators-chambers_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">What is the difference between Fluctuation and Variation?</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "baths-circulators-chillers",
+      "categoryId": "baths-circulators",
+      "name": "Baths, Circulators, Chillers & Cold Traps (WB/WCB/WHB/CHI/WCT)",
+      "tagline": "From 100°C Water Baths to 250°C Oil, 27m-Lift Chillers & -80°C Cold Traps",
+      "videoUrl": "https://www.youtube.com/watch?v=-ikgaR4tDLI",
+      "videoScript": "Explore WB (6–22L), WCB internal/external circulation (±0.2°C, 5 L/min), WCB-H immersion heads, 250°C WHB oil baths, WEB extraction, SB shaking baths, CHI chillers (up to 27m lift / 3.3 bar), CH/CR/CL circulators (-35~+250°C), and WCT-40/80 cold traps.",
+      "overviewBullets": [
+        "WB (6/11/22L, ±1.0°C) vs WCB (5 L/min pump, ±0.2°C internal/external) vs WCB-11H/22H Immersion Heads",
+        "WHB Oil Baths (250°C, 50mm ceramic fiber), WEB-4/6/8 Extraction & SB-18/30/45 Shaking Baths (20–250 rpm)",
+        "CHI Chillers (-30°C~RT, 30 L/min, up to 27m lift / 3.3 bar) & CH/CR/CL Bath Circulators (-35°C~+250°C)",
+        "WCT-40 (-40°C) & WCT-80 (-80°C) Cold Traps protect vacuum pumps from corrosive solvent vapors"
+      ],
+      "models": [
+        {
+          "model": "WB-6/11/22 / WCB-6/11/22 / WCB-11H/22H",
+          "articleNo": "BFC106 / BTH106",
+          "keySpec": "Up to 100°C, ±0.1°C accuracy"
+        },
+        {
+          "model": "WHB / WEB / SB / WVB-30",
+          "articleNo": "Baths",
+          "keySpec": "250°C Oil, Soxhlet Extraction, Shaking & Viscosity"
+        },
+        {
+          "model": "CHI-20/30/50 / CH / CR / CL / WCT-40/80",
+          "articleNo": "Circulators",
+          "keySpec": "27m-lift Chillers, -35~+250°C & -80°C Cold Traps"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-bth-1",
+          "question": "Why pair a Cold Trap Bath (WCT-40/80) with a vacuum oven or evaporator?",
+          "answer": "The two 304-stainless-housed glass cold traps freeze corrosive or hazardous solvent vapors at -40°C or -80°C before they can reach and destroy the vacuum pump."
+        }
+      ],
+      "images": [
+        {
+          "filename": "baths-circulators-chillers_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Baths, Circulators, Chillers & Col</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">From 100°C Water Baths to 250°C Oil, 27m-Lift Chillers & -</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "baths-circulators-chillers_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">WB (6/11/22L, ±1.0°C) vs WCB (5 L/min pump, ±0.2°C interna</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "baths-circulators-chillers_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">WB-6/11/22 / WCB-6/11/22 / WCB-11H/22H, WHB / WEB / SB / W</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "baths-circulators-chillers_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Why pair a Cold Trap Bath (WCT-40/80) with a vacuum oven o</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "blocks-mantles-all",
+      "categoryId": "blocks-mantles",
+      "name": "Dry Bath Heating Blocks & Heating Mantles (HB / Mantle / WHM)",
+      "tagline": "Water-Free Peltier Blocks (-5~150°C) & 50ml–100L 450/650°C Mantles",
+      "videoUrl": "https://www.youtube.com/watch?v=nRmAfvJ-rzs",
+      "videoScript": "Water-free dry blocks HB-48, Dual HB-96D, magnetic-swap HB-M24/MR24 (0.1–100°C, 1,500 rpm), Peltier HB-R48 (-5~95°C), plus 450/650°C aluminum, fabric, stirring, bottom-outlet (up to 100L) & 3/6-place Soxhlet/Kjeldahl mantles with WHM-C10A/D.",
+      "overviewBullets": [
+        "HB-48 / Dual HB-96D (150°C, ±0.1°C at 37°C), HB-M24 / MR24 (0.1–100°C, 200–1,500 rpm, magnet swap) & Peltier HB-R48 (-5~95°C)",
+        "Heating Mantles: 50ml–100L, 450°C & 650°C Ni-Cr coil elements, non-magnetic Al, fabric, stirring (50–1,200 rpm) & Bottom Outlet-type",
+        "3 & 6-Place Multiuse Mantles (Kjeldahl, Soxhlet, Reflux) & WHM-C10A (1.2kW) / WHM-C10D (2kW, 700°C) controllers"
+      ],
+      "models": [
+        {
+          "model": "HB-48 / HB-96D / HB-M24 / HB-MR24 / HB-R48",
+          "articleNo": "Dry Blocks",
+          "keySpec": "-5°C~150°C, tool-free magnet block swap"
+        },
+        {
+          "model": "Beaker / Flask / Bottom-Outlet Mantles",
+          "articleNo": "WHM-C10A / WHM-C10D",
+          "keySpec": "50ml–100L, 450°C/650°C, 50–1,200 rpm stirring"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-mnt-1",
+          "question": "What should I check before quoting a 6-place Multiuse Heating Mantle?",
+          "answer": "Always confirm whether the lab uses flat-bottom or round-bottom 250/300ml flasks, and remind them that vertical rods and hooks are included while clamps are optional."
+        }
+      ],
+      "images": [
+        {
+          "filename": "blocks-mantles-all_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Dry Bath Heating Blocks & Heating </text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Water-Free Peltier Blocks (-5~150°C) & 50ml–100L 450/650°C</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "blocks-mantles-all_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HB-48 / Dual HB-96D (150°C, ±0.1°C at 37°C), HB-M24 / MR24</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "blocks-mantles-all_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">HB-48 / HB-96D / HB-M24 / HB-MR24 / HB-R48, Beaker / Flask</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "blocks-mantles-all_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">What should I check before quoting a 6-place Multiuse Heat</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "rotary-evaporators",
+      "categoryId": "evaporators",
+      "name": "Rotary Vacuum Evaporators (EVA02/05 & WEV-1001 to 1050)",
+      "tagline": "Grease-Free Condenser, Auto-Raise on Power Failure & Up to 50L Pilot Scale",
+      "videoUrl": "https://www.youtube.com/watch?v=-ikgaR4tDLI",
+      "videoScript": "Compare Premium EVA02-D29/A24 (DIN/ASTM, 0.1–2L) and EVA05-D29 (3–5L) with 195mm power-failure auto-lift, auto reverse rotation & 1,600cm² condenser against WEV-1001V/L (0.5–2L) and 5–50L WEV-1005/1010/1020/1050 (up to 19 L/h).",
+      "overviewBullets": [
+        "EVA02-D29 (DIN-29/32) / EVA02-A24 (ASTM-24/40) & EVA05-D29 (3–5L): 200°C separable bath, 10–300 rpm auto-reverse, 1°–50° angle",
+        "195mm programmable electric lift with automatic raise on power failure & grease-free Teflon/Viton O-rings",
+        "WEV-1001V (Vertical) & WEV-1001L (Diagonal): 6.5L 100°C PID bath, 1,300cm² condenser (20 ml/min), 0.5L + 1L flasks",
+        "Large-Scale WEV-1005/1010/1020/1050 (5–50L): Patented PTFE/fluorine dual seal, vacuum switching valve, up to 14,500cm² & 19 L/h"
+      ],
+      "models": [
+        {
+          "model": "EVA02-D29 / EVA02-A24 / EVA05-D29",
+          "articleNo": "1,600cm² Vertical",
+          "keySpec": "0.1–5L, 200°C bath, auto-raise on power fail"
+        },
+        {
+          "model": "WEV-1001V / WEV-1001L",
+          "articleNo": "DH.WEV01001V / L",
+          "keySpec": "0.5–2L, 6.5L bath, Vertical or Diagonal"
+        },
+        {
+          "model": "WEV-1005 / 1010 / 1020 / 1050",
+          "articleNo": "DH.WEV01050",
+          "keySpec": "5–50L, 2–19 L/h, continuous vacuum valve"
+        }
+      ],
+      "isNew": true,
+      "faqs": [
+        {
+          "id": "faq-eva-1",
+          "question": "Why offer both EVA02-D29 and EVA02-A24?",
+          "answer": "D29 uses DIN-29/32 joints standard in Europe and Asia, while A24 uses ASTM-24/40 joints standard in North America, matching any customer's glassware."
+        }
+      ],
+      "images": [
+        {
+          "filename": "rotary-evaporators_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Rotary Vacuum Evaporators</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Grease-Free Condenser, Auto-Raise on Power Failure & Up to</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "rotary-evaporators_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">EVA02-D29 (DIN-29/32) / EVA02-A24 (ASTM-24/40) & EVA05-D29</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "rotary-evaporators_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">EVA02-D29 / EVA02-A24 / EVA05-D29, WEV-1001V / WEV-1001L, </text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "rotary-evaporators_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Why offer both EVA02-D29 and EVA02-A24?</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "ult-freezers-fridges",
+      "categoryId": "freezers-fridges",
+      "name": "ULT Freezers & Smart Refrigerators (DuoFreez / UniFreez / Ref)",
+      "tagline": "-95°C Vitrification Dual-Backup & Dual-Mainboard Blood/Vaccine Fridges",
+      "videoUrl": "https://www.youtube.com/watch?v=jPGHjLsOOyQ",
+      "videoScript": "Protect irreplaceable samples: -95°C DuoFreez independent dual compressors vs -86°C UniFreez single inverter (~20% energy savings), Filter-Free condenser, Auto Vacuum Breaker, WLF -35°C Bio Freezers, and Ref.L/B/P refrigerators with Dual Eva-Defrost.",
+      "overviewBullets": [
+        "DuoFreez™ (-95°C~-65°C, Fre400–800): Independent dual freezing system holds -80°C if one system fails (vitrification)",
+        "UniFreez™ (-86°C~-65°C) & Personal Fre25/80-86/80-86U: Single inverter (~20% energy saving), Filter-Free & Vacuum Breaker",
+        "Fre400–800-B45 (-45°C) & WLF-320/420/620 (-35°C~-15°C) Bio Freezers with triple inner doors",
+        "Ref.L (0–10°C), Ref.B (Blood Bank, Dual Mainboards, 7-day chart recorder, drawers) & Ref.P (Mixed shelves/drawers, Ref100/290.P heated glass)"
+      ],
+      "models": [
+        {
+          "model": "Fre400/500/700/800-E95 / B95 / E86 / B86",
+          "articleNo": "393–812L ULT",
+          "keySpec": "DuoFreez Dual (-95°C) vs UniFreez Single (-86°C)"
+        },
+        {
+          "model": "Fre25-86 / Fre80-86U / WLF-320/420/620",
+          "articleNo": "25–600L",
+          "keySpec": "Personal ULT & -35°C Bio Freezers"
+        },
+        {
+          "model": "Ref150–1300.L / .B / .P / Ref100.P / 290.P",
+          "articleNo": "Dual Eva-Defrost",
+          "keySpec": "0–10°C Lab, 2–10°C Blood Bank & Vaccine Fridges"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-ult-1",
+          "question": "Why does a -95°C ULT freezer protect cells better than -20°C?",
+          "answer": "At -20°C water forms jagged ice crystals that tear cell walls and DNA. At -95°C water locks into smooth amorphous vitreous glass (vitrification), preserving samples for decades."
+        }
+      ],
+      "images": [
+        {
+          "filename": "ult-freezers-fridges_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">ULT Freezers & Smart Refrigerators</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">-95°C Vitrification Dual-Backup & Dual-Mainboard Blood/Vac</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ult-freezers-fridges_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">DuoFreez™ (-95°C~-65°C, Fre400–800): Independent dual free</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ult-freezers-fridges_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Fre400/500/700/800-E95 / B95 / E86 / B86, Fre25-86 / Fre80</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "ult-freezers-fridges_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Why does a -95°C ULT freezer protect cells better than -20</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    },
+    {
+      "id": "sterilizers-all",
+      "categoryId": "sterilizers",
+      "name": "Steam Autoclaves & Dry-Heat Sterilizers (SteD / Benchtop)",
+      "tagline": "135°C Steam Autoclaves & 230°C SteD with 50-Min Rapid Cooling & Printer",
+      "videoUrl": "https://www.youtube.com/watch?v=vvK_J4Uxlz0",
+      "videoScript": "Compare 25 & 40L Front-Door Programmable Steam Sterilizers against 17/32/50L Forced-Air Dry-Heat Sterilizer SteD (230°C, 3-side heating, 190°C 3-min / 160°C 1-hr one-touch, 50-min rapid cooling, built-in thermal printer).",
+      "overviewBullets": [
+        "25 & 40L Programmable Benchtop Front-Door Steam Sterilizers (up to 135°C)",
+        "Dry-Heat Sterilizer SteD (17, 32, 50L): Forced air only, 3-side heating zone, up to 230°C",
+        "One-Touch Cycles (190°C for 3 min / 160°C for 1 hr), 50-min Rapid Cooling to 50°C & built-in thermal printer"
+      ],
+      "models": [
+        {
+          "model": "25L / 40L Front-Door Steam Sterilizer",
+          "articleNo": "Autoclave",
+          "keySpec": "Programmable steam sterilization"
+        },
+        {
+          "model": "SteD-17 / SteD-32 / SteD-50",
+          "articleNo": "Dry-Heat Sterilizer",
+          "keySpec": "230°C Forced Air, Rapid Cooling & Thermal Printer"
+        }
+      ],
+      "isNew": false,
+      "faqs": [
+        {
+          "id": "faq-ste-1",
+          "question": "Why can't a clinic sterilize tools in a 230°C ON Drying Oven instead of SteD?",
+          "answer": "SteD adds three mandatory sterilization features: One-Touch validated cycles (190°C/3m, 160°C/1h), a 50-minute Rapid Cooling System down to 50°C, and a built-in thermal printer for audit records."
+        }
+      ],
+      "images": [
+        {
+          "filename": "sterilizers-all_01_overview.svg",
+          "label": "Front / Overview Card",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#38bdf8\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">DAIHAN 2026</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Steam Autoclaves & Dry-Heat Steril</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">135°C Steam Autoclaves & 230°C SteD with 50-Min Rapid Cool</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#38bdf8\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#38bdf8\" fill-opacity=\"0.18\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#38bdf8\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "sterilizers-all_02_specs.svg",
+          "label": "Key Specifications",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#34d399\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SPEC SHEET</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Key Technical Highlights</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">25 & 40L Programmable Benchtop Front-Door Steam Sterilizer</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#34d399\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#34d399\" fill-opacity=\"0.18\" stroke=\"#34d399\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#34d399\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#34d399\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "sterilizers-all_03_models.svg",
+          "label": "Model Lineup Matrix",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#fbbf24\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">MODELS</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Model & Article Matrix</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">25L / 40L Front-Door Steam Sterilizer, SteD-17 / SteD-32 /</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#fbbf24\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#fbbf24\" fill-opacity=\"0.18\" stroke=\"#fbbf24\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fbbf24\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#fbbf24\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        },
+        {
+          "filename": "sterilizers-all_04_sales_tip.svg",
+          "label": "Field Sales Pitch",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"520\" viewBox=\"0 0 800 520\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f2942\"/>\n      <stop offset=\"100%\" stop-color=\"#1e3a5f\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"800\" height=\"520\" rx=\"24\" fill=\"url(#bg)\"/>\n  <rect x=\"36\" y=\"36\" width=\"728\" height=\"448\" rx=\"16\" fill=\"#ffffff\" fill-opacity=\"0.06\" stroke=\"#ffffff\" stroke-opacity=\"0.16\"/>\n  <rect x=\"64\" y=\"68\" width=\"180\" height=\"34\" rx=\"17\" fill=\"#a78bfa\"/>\n  <text x=\"154\" y=\"90\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">SALES TIP</text>\n  <text x=\"64\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#ffffff\">Application & Sales Pitch</text>\n  <text x=\"64\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"19\" fill=\"#cbd5e1\">Why can't a clinic sterilize tools in a 230°C ON Drying Ov</text>\n  <rect x=\"64\" y=\"255\" width=\"672\" height=\"175\" rx=\"12\" fill=\"#0b192c\" stroke=\"#a78bfa\" stroke-opacity=\"0.45\"/>\n  <circle cx=\"150\" cy=\"342\" r=\"46\" fill=\"#a78bfa\" fill-opacity=\"0.18\" stroke=\"#a78bfa\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"322\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#a78bfa\"/>\n  <text x=\"230\" y=\"325\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#f8fafc\">Daihan Scientific Global Sales Hub</text>\n  <text x=\"230\" y=\"355\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#94a3b8\">Clean Marketing Asset • High-Resolution Ready • No Price Data</text>\n  <text x=\"230\" y=\"385\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#a78bfa\">CE / Traceability / 3-Year Warranty Supported</text>\n</svg>"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "categoryId": "hotplates-stirrers",
+      "term": "PID Control (Proportional-Integral-Derivative)",
+      "meaning": "A feedback algorithm that calculates temperature rise rate and throttles power to hit setpoint with zero overshoot.",
+      "example": "Pitch Digital PID hotplates when a chemist cannot tolerate even a 1°C overshoot."
+    },
+    {
+      "id": "fc-02",
+      "categoryId": "hotplates-stirrers",
+      "term": "Thermal Shock Resistance",
+      "meaning": "Ability of a material (like Schott NEXTREMA® glass-ceramic) to survive rapid, extreme temperature changes without cracking.",
+      "example": "NEXTREMA glass handles 550°C in the center while the outer edge stays at room temperature."
+    },
+    {
+      "id": "fc-03",
+      "categoryId": "hotplates-stirrers",
+      "term": "BLAC / BLDC Brushless Motor",
+      "meaning": "Brushless AC/DC motor with no physical carbon brushes, eliminating spark hazards and brush wear.",
+      "example": "Recommend the MSH500 with a BLAC motor for fume hoods containing flammable solvent vapors."
+    },
+    {
+      "id": "fc-04",
+      "categoryId": "hotplates-stirrers",
+      "term": "Oval / Egg-Shaped Magnetic Bar",
+      "meaning": "An elliptical PTFE stir bar contoured to hug the curved bottom of a round-bottom flask.",
+      "example": "Use an Egg Bar in round-bottom flasks to prevent bouncing and achieve silent coupling."
+    },
+    {
+      "id": "fc-05",
+      "categoryId": "overhead-stirrers",
+      "term": "Viscosity (mPas)",
+      "meaning": "A fluid's resistance to flow, measured in millipascal-seconds (water ≈ 1 mPas, honey ≈ 10,000 mPas).",
+      "example": "Our OVS-G30 planetary-gear stirrer handles ultra-thick slurries up to 350,000 mPas."
+    },
+    {
+      "id": "fc-06",
+      "categoryId": "overhead-stirrers",
+      "term": "Torque (Ncm)",
+      "meaning": "Rotational twisting force measured in Newton-centimeters required to spin an impeller through viscous media.",
+      "example": "High-gear-ratio motors trade top RPM for massive torque up to 800 Ncm."
+    },
+    {
+      "id": "fc-07",
+      "categoryId": "overhead-stirrers",
+      "term": "Push-Through Shaft",
+      "meaning": "Hollow motor shaft design allowing impeller height adjustment without moving the mounted stirrer drive.",
+      "example": "The Push-Through shaft lets techs swap beakers in seconds without loosening the stand clamp."
+    },
+    {
+      "id": "fc-08",
+      "categoryId": "shakers-mixers",
+      "term": "Hemolysis",
+      "meaning": "Rupture of red blood cells caused by excessive mechanical shear stress, ruining clinical blood samples.",
+      "example": "Always pitch MixR-40 Tube Rollers instead of vortexers to hematology labs to prevent hemolysis."
+    },
+    {
+      "id": "fc-09",
+      "categoryId": "shakers-mixers",
+      "term": "Flocculation",
+      "meaning": "Process where coagulants clump suspended dirt particles into heavy flocs during water treatment.",
+      "example": "The JTM6C Jar Tester's bottom fluorescent lights let engineers spot flocculation instantly."
+    },
+    {
+      "id": "fc-10",
+      "categoryId": "shakers-mixers",
+      "term": "3D Electromagnetic Sieving",
+      "meaning": "Gentle three-dimensional spiral vibration generated by electromagnetic pulses for dry or wet sieving.",
+      "example": "CISA BA-200N uses 3D spiral pulses so fragile pharmaceutical API powders are never crushed."
+    },
+    {
+      "id": "fc-11",
+      "categoryId": "homogenizers",
+      "term": "Rotor-Stator Shearing",
+      "meaning": "High-speed spinning inner blades (up to 27,000 rpm) drawing tissue into a stationary outer slotted tube.",
+      "example": "Use HG-15D with HT1018 dispersing tool when rapid tissue disruption is needed."
+    },
+    {
+      "id": "fc-12",
+      "categoryId": "homogenizers",
+      "term": "Cavitation (Ultrasonic)",
+      "meaning": "Rapid formation and violent collapse of microscopic vacuum bubbles under 19.5–25 kHz ultrasound.",
+      "example": "UH-500 ultrasonic cavitation breaks tough bacterial cell walls and disperses nanoparticles."
+    },
+    {
+      "id": "fc-13",
+      "categoryId": "homogenizers",
+      "term": "PTFE Pestle & Borosilicate Mortar",
+      "meaning": "Precision-fitted Teflon pestle rotating inside a glass tube for gentle cell-wall grinding.",
+      "example": "Pair HS-30E with a Cowie® Tissue Grinder to keep intracellular organelles intact."
+    },
+    {
+      "id": "fc-14",
+      "categoryId": "centrifuges",
+      "term": "RCF (Relative Centrifugal Force / g-force)",
+      "meaning": "Outward separating force generated by rotation, expressed as multiples of Earth's gravity (× g).",
+      "example": "Always confirm both RPM and RCF when matching rotors to a lab's protocol."
+    },
+    {
+      "id": "fc-15",
+      "categoryId": "centrifuges",
+      "term": "Supernatant",
+      "meaning": "The clear liquid layer resting above the solid pellet after centrifugation.",
+      "example": "Active -20°C cooling keeps heat-sensitive proteins in the supernatant from denaturing."
+    },
+    {
+      "id": "fc-16",
+      "categoryId": "incubators",
+      "term": "Gravity vs Forced Convection",
+      "meaning": "Natural thermal air rising (Gravity, 'G') versus fan-driven rapid air circulation (Forced, 'F').",
+      "example": "Choose ThermoStable IG for open petri dishes and IF for 3-minute door-open recovery."
+    },
+    {
+      "id": "fc-17",
+      "categoryId": "incubators",
+      "term": "BOD (Biochemical Oxygen Demand)",
+      "meaning": "Standard 20°C water-quality test measuring oxygen consumed by bacteria breaking down organic matter.",
+      "example": "Summer labs need a cooled BOD incubator to hold 20°C when room temperature hits 25°C."
+    },
+    {
+      "id": "fc-18",
+      "categoryId": "ovens-desiccators",
+      "term": "Fluctuation vs Variation",
+      "meaning": "Fluctuation is temporal stability at one point over time; Variation is spatial uniformity across corners.",
+      "example": "Forced-Air SOF ovens hold ±0.3°C fluctuation and ±1.0°C spatial variation."
+    },
+    {
+      "id": "fc-19",
+      "categoryId": "ovens-desiccators",
+      "term": "HEPA-H13 Filter",
+      "meaning": "High-Efficiency Particulate Air filter trapping 99.95% of airborne dust and contaminants.",
+      "example": "Semiconductor cleanrooms require WOC-560 or WOC-800 ovens equipped with HEPA-H13 filtration."
+    },
+    {
+      "id": "fc-20",
+      "categoryId": "ovens-desiccators",
+      "term": "Inert Gas Purging (N2 / Ar)",
+      "meaning": "Flushing a sealed chamber with dry nitrogen or argon to displace oxygen and moisture.",
+      "example": "EV battery labs use the 4-chamber DeW4S desiccator to purge lithium electrodes with nitrogen."
+    },
+    {
+      "id": "fc-21",
+      "categoryId": "baths-circulators",
+      "term": "External Circulation",
+      "meaning": "Pumping temperature-controlled fluid out through insulated hoses to jacketed reactors or condensers.",
+      "example": "WCB baths pump 5 L/min externally, while heavy-duty CHI chillers deliver up to 27m of lift."
+    },
+    {
+      "id": "fc-22",
+      "categoryId": "baths-circulators",
+      "term": "Soxhlet Extraction",
+      "meaning": "Continuous solvent-cycling method used to extract lipids or organic compounds from solid samples.",
+      "example": "The 4, 6, or 8-place WEB Extraction Water Bath is purpose-built for Soxhlet and COD workflows."
+    },
+    {
+      "id": "fc-23",
+      "categoryId": "blocks-mantles",
+      "term": "Peltier Thermoelectric Cooling",
+      "meaning": "Solid-state heat pumping using electric current across dissimilar conductors—silent and vibration-free.",
+      "example": "HB-R48 uses dual Peltier elements to cool dry microtube blocks rapidly down to -5°C."
+    },
+    {
+      "id": "fc-24",
+      "categoryId": "evaporators",
+      "term": "Vacuum Boiling-Point Depression",
+      "meaning": "Lowering chamber pressure to make solvents boil at gentle temperatures without thermal degradation.",
+      "example": "EVA02-D29 evaporates heat-sensitive drug compounds cleanly under vacuum without charring."
+    },
+    {
+      "id": "fc-25",
+      "categoryId": "freezers-fridges",
+      "term": "Vitrification (-95°C)",
+      "meaning": "Ultra-rapid freezing that locks water into smooth amorphous glass instead of cell-tearing ice crystals.",
+      "example": "DuoFreez™ -95°C freezers put DNA and cell lines into pristine multi-decade vitrification."
+    },
+    {
+      "id": "fc-26",
+      "categoryId": "freezers-fridges",
+      "term": "Dual Eva-Defrost",
+      "meaning": "Alternating two evaporators to defrost naturally without blasting heat into the storage cabinet.",
+      "example": "SMART Ref.B Blood Bank Refrigerators use Dual Eva-Defrost to eliminate thermal shock."
+    },
+    {
+      "id": "fc-27",
+      "categoryId": "sterilizers",
+      "term": "Rapid Cooling System (SteD)",
+      "meaning": "Dedicated high-power cooling fan that drops a 230°C dry-heat sterilizer to 50°C in ~50 minutes.",
+      "example": "Clinics love SteD because instruments cool down fast and every cycle prints on the thermal printer."
+    }
+  ],
+  "excelModelIndex": {
+    "Hotplates_Stirrers": {
+      "models": [
+        "CL220",
+        "HP-20",
+        "HP-20A",
+        "HP-20D",
+        "HP-30A",
+        "HP-30D",
+        "HP-D",
+        "HP-D165",
+        "HP-D200",
+        "HP500",
+        "HP500S",
+        "HPLP",
+        "HPLP620",
+        "HPLP620R",
+        "MSH",
+        "MSH-20",
+        "MSH-20A",
+        "MSH-20D",
+        "MSH-30A",
+        "MSH-30D",
+        "MSH500",
+        "SMHS",
+        "SMHS-3",
+        "SMHS-6"
+      ],
+      "articles": [
+        "DH.WHP03024",
+        "DH.WHP03025",
+        "DH.WHP503011",
+        "DH.WHP503012",
+        "DH.WHP503036",
+        "DH.WHP503060",
+        "DH.WHP503061",
+        "DH.WMH03503",
+        "DH.WMH03506"
+      ]
+    },
+    "Stirrers": {
+      "models": [
+        "CL220",
+        "HP-20",
+        "HP-30A",
+        "HP-D",
+        "HP500",
+        "MS-12D",
+        "MS-18D",
+        "MS-20A",
+        "MS-20D",
+        "MS-MP4",
+        "MS-MP8",
+        "MS500",
+        "MSH",
+        "MSH-20",
+        "MSH-20A",
+        "MSH-20D",
+        "MSH-30A",
+        "MSH-30D",
+        "MSH500",
+        "OVS-S05",
+        "OVS-T16",
+        "RPM",
+        "SMHS",
+        "SMHS-3",
+        "SMHS-6"
+      ],
+      "articles": [
+        "DH.WHP503011",
+        "DH.WHP503012",
+        "DH.WHP503036",
+        "DH.WHP503060",
+        "DH.WHP503061"
+      ]
+    },
+    "OverH_Str": {
+      "models": [
+        "CL200",
+        "HS-100D",
+        "HS-120A",
+        "HS-30D",
+        "HS-50A",
+        "HS-A",
+        "HS-D",
+        "HS-T",
+        "HT-120DX",
+        "HT-120T",
+        "HT-140T",
+        "HT-50DX",
+        "HT-50T",
+        "HT-DX",
+        "HT-T",
+        "OVS-G30",
+        "OVS-S05",
+        "OVS-T16",
+        "RPM"
+      ],
+      "articles": []
+    },
+    "Shakers&Mixers": {
+      "models": [
+        "BA200N",
+        "RK-1D",
+        "RK-2D",
+        "RP200N",
+        "RT-10",
+        "SHK2.O",
+        "SHK2.R",
+        "SHKO-300",
+        "SHO-2D",
+        "SHR-2D",
+        "SKS-208",
+        "VM-30"
+      ],
+      "articles": []
+    },
+    "Homogenizers": {
+      "models": [
+        "CL200",
+        "HG-15A",
+        "HG-15A-SET-A",
+        "HG-15A-SET-B",
+        "HG-15D",
+        "HG-15D-SET-A",
+        "HG-15D-SET-B",
+        "HS-30E",
+        "HT1008",
+        "HT1010",
+        "HT1018",
+        "HT1025",
+        "RPM",
+        "UH-1000",
+        "UH-300",
+        "UH-500"
+      ],
+      "articles": []
+    },
+    "Centrifuges": {
+      "models": [
+        "CEF-1000R",
+        "CEF-100H",
+        "CEF-100HR",
+        "CEF-15",
+        "CEF-250R",
+        "CEF-50",
+        "CEF-500",
+        "CEF-MHT",
+        "RPM",
+        "Refrigerated"
+      ],
+      "articles": []
+    },
+    "Incubators1": {
+      "models": [
+        "Free",
+        "IF-50",
+        "IG-32",
+        "Refrigerated",
+        "Refrigeration",
+        "SHK2",
+        "SHK2.",
+        "SHK2.CO2",
+        "SHK2.ODI",
+        "SHK2.ODl"
+      ],
+      "articles": []
+    },
+    "Incubators2": {
+      "models": [
+        "Free",
+        "HB-48",
+        "Refrigeration",
+        "STH",
+        "STH-155",
+        "STH-E",
+        "STH-E155",
+        "THC",
+        "THC-155"
+      ],
+      "articles": []
+    },
+    "Dessica_DryingOven": {
+      "models": [
+        "DeADABG1K",
+        "DeADASS",
+        "DeADAWS",
+        "DeADDBG1K",
+        "DeADDSS",
+        "DeADDWS",
+        "DeADLH",
+        "DeADLH.UV",
+        "DeADLL",
+        "DeADLL.UV",
+        "DeBG1K",
+        "DeBG2",
+        "DeLH",
+        "DeLL",
+        "DeSS",
+        "DeVL",
+        "DeVLH",
+        "DeVM",
+        "DeVS",
+        "DeWS",
+        "OF-105",
+        "OF-155",
+        "OF-305",
+        "OF-50",
+        "OF-W105"
+      ],
+      "articles": [
+        "DH.DeADABG1K",
+        "DH.DeADASS",
+        "DH.DeADAWS",
+        "DH.DeADDBG1K",
+        "DH.DeADDSS",
+        "DH.DeADDWS"
+      ]
+    },
+    "Drying Chamber": {
+      "models": [
+        "DRYF",
+        "DRYF-105",
+        "DRYF-155",
+        "DRYG",
+        "DRYG-105",
+        "DRYG-155",
+        "DRYL-",
+        "DRYL-39",
+        "Free-Standing"
+      ],
+      "articles": []
+    },
+    "Bath_Bath Circ.": {
+      "models": [
+        "CH-12",
+        "CH-22",
+        "CH-30",
+        "CH-8",
+        "CHI-20",
+        "CHI-30",
+        "CHI-50",
+        "CHI10-30",
+        "CHI20-30",
+        "CHI30-30",
+        "CHI5-30",
+        "CHI50-30",
+        "CL-12",
+        "CL-22",
+        "CL-30",
+        "CL-8",
+        "CR-12",
+        "CR-22",
+        "CR-30",
+        "CR-8",
+        "Refrigerant",
+        "Refrigerated",
+        "Refrigeration",
+        "SB-18",
+        "SB-30"
+      ],
+      "articles": []
+    },
+    "Bath_block_mantle": {
+      "models": [
+        "Freq",
+        "HB-48",
+        "HB-48-SET",
+        "HB-96D",
+        "HB-M24",
+        "HB-MR24",
+        "HB-R48",
+        "Reflux",
+        "WHM-C10A",
+        "WHM-C10D"
+      ],
+      "articles": []
+    },
+    "Evaporator": {
+      "models": [
+        "EVA",
+        "EVA02",
+        "EVA02-A24",
+        "EVA02-D29",
+        "EVA05-D29",
+        "Frequency",
+        "WEV-1001L",
+        "WEV-1001V",
+        "WEV-1005",
+        "WEV-1010",
+        "WEV-1020",
+        "WEV-1050"
+      ],
+      "articles": []
+    },
+    "Freezer&Refrig.": {
+      "models": [
+        "Fre25-86",
+        "Fre25-B86",
+        "Fre400",
+        "Fre400-B45",
+        "Fre400-B86",
+        "Fre400-B95",
+        "Fre400-E86",
+        "Fre400-E95",
+        "Fre500",
+        "Fre500-B45",
+        "Fre500-B86",
+        "Fre500-B95",
+        "Fre500-E86",
+        "Fre500-E95",
+        "Fre700",
+        "Fre700-B45",
+        "Fre700-B80",
+        "Fre700-B90",
+        "Fre700-E80",
+        "Fre700-E90",
+        "Fre80-86",
+        "Fre80-86U",
+        "Fre80-B86",
+        "Fre80-B86U",
+        "Fre800"
+      ],
+      "articles": []
+    },
+    "Sterilizers": {
+      "models": [
+        "SteD",
+        "SteD-17",
+        "SteD-30",
+        "SteD-50"
+      ],
+      "articles": []
+    }
+  },
+  "youtubeChannelUrl": "https://www.youtube.com/channel/UC7ApXCy76vUzIKdbb_Yp9yw"
+}

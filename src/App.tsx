@@ -11,6 +11,15 @@ const MainShell: React.FC = () => {
   const { currentUser, seriesList, logout } = useHub();
   const [nav, setNav] = useState<'hub' | 'flashcards' | 'admin'>('hub');
   const [activeSeriesId, setActiveSeriesId] = useState<string | null>(null);
+  const [selectedTopId, setSelectedTopId] = useState<string | null>(null);
+  const [selectedMidId, setSelectedMidId] = useState<string | null>(null);
+
+  const resetToHome = () => {
+    setNav('hub');
+    setActiveSeriesId(null);
+    setSelectedTopId(null);
+    setSelectedMidId(null);
+  };
 
   if (!currentUser || currentUser.mustChangePassword) {
     return <LoginScreen />;
@@ -24,10 +33,7 @@ const MainShell: React.FC = () => {
         <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
           <button
             type="button"
-            onClick={() => {
-              setNav('hub');
-              setActiveSeriesId(null);
-            }}
+            onClick={resetToHome}
             className="flex items-center gap-2.5 text-left"
           >
             <div className="w-8 h-8 rounded-lg bg-sky-400 text-[#0f2942] font-extrabold flex items-center justify-center">
@@ -44,10 +50,7 @@ const MainShell: React.FC = () => {
           <nav className="flex items-center gap-1.5">
             <button
               type="button"
-              onClick={() => {
-                setNav('hub');
-                setActiveSeriesId(null);
-              }}
+              onClick={resetToHome}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition ${
                 nav === 'hub' ? 'bg-white/20 text-white' : 'text-slate-300 hover:bg-white/10'
               }`}
@@ -95,9 +98,23 @@ const MainShell: React.FC = () => {
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
         {nav === 'hub' &&
           (activeSeries ? (
-            <ProductStudyView series={activeSeries} onBack={() => setActiveSeriesId(null)} />
+            <ProductStudyView
+              series={activeSeries}
+              onBack={() => setActiveSeriesId(null)}
+              onBackToTop={() => {
+                setActiveSeriesId(null);
+                setSelectedTopId(null);
+                setSelectedMidId(null);
+              }}
+            />
           ) : (
-            <DashboardView onSelectSeries={(id) => setActiveSeriesId(id)} />
+            <DashboardView
+              selectedTopId={selectedTopId}
+              selectedMidId={selectedMidId}
+              onChangeTopId={setSelectedTopId}
+              onChangeMidId={setSelectedMidId}
+              onSelectSeries={(id) => setActiveSeriesId(id)}
+            />
           ))}
         {nav === 'flashcards' && <FlashcardsView />}
         {nav === 'admin' && currentUser.role === 'admin' && <AdminView />}

@@ -20,9 +20,10 @@ import { speakDualAccentTwice, speakEnglish, stopSpeaking } from '../utils/tts';
 interface Props {
   series: ProductSeries;
   onBack: () => void;
+  onBackToTop?: () => void;
 }
 
-export const ProductStudyView: React.FC<Props> = ({ series, onBack }) => {
+export const ProductStudyView: React.FC<Props> = ({ series, onBack, onBackToTop }) => {
   const { categories, recordEvent } = useHub();
   // Default first tab is Overview per 4.3.3
   const [tab, setTab] = useState<'overview' | 'video' | 'faq'>('overview');
@@ -90,17 +91,31 @@ export const ProductStudyView: React.FC<Props> = ({ series, onBack }) => {
 
   return (
     <div className="space-y-5">
-      <div className="flex items-center gap-3">
-        <button
-          type="button"
-          onClick={() => {
-            stopSpeaking();
-            onBack();
-          }}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-sm font-bold text-slate-800 transition shrink-0"
-        >
-          <ArrowLeft className="w-4 h-4" /> Back
-        </button>
+      <div className="flex flex-wrap items-center gap-3">
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => {
+              stopSpeaking();
+              onBack();
+            }}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-sm font-bold text-slate-800 transition"
+          >
+            <ArrowLeft className="w-4 h-4" /> Back
+          </button>
+          {onBackToTop && (
+            <button
+              type="button"
+              onClick={() => {
+                stopSpeaking();
+                onBackToTop();
+              }}
+              className="inline-flex items-center px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs sm:text-sm font-semibold text-slate-700 transition"
+            >
+              All 13 Groups
+            </button>
+          )}
+        </div>
         <div className="min-w-0">
           <div className="text-xs sm:text-sm font-semibold text-sky-700">{categoryName}</div>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900">{series.name}</h2>

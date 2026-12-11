@@ -14,14 +14,24 @@ import { useHub } from '../context/HubContext';
 import { ProductSeries } from '../types';
 
 interface Props {
+  selectedTopId: string | null;
+  selectedMidId: string | null;
+  onChangeTopId: (id: string | null) => void;
+  onChangeMidId: (id: string | null) => void;
   onSelectSeries: (seriesId: string) => void;
 }
 
-export const DashboardView: React.FC<Props> = ({ onSelectSeries }) => {
+export const DashboardView: React.FC<Props> = ({
+  selectedTopId,
+  selectedMidId,
+  onChangeTopId,
+  onChangeMidId,
+  onSelectSeries,
+}) => {
   const { categories, middleGroups, seriesList, recentSeriesIds, isOnline, offlineReady } = useHub();
   const [query, setQuery] = useState('');
-  const [selectedTopId, setSelectedTopId] = useState<string | null>(null);
-  const [selectedMidId, setSelectedMidId] = useState<string | null>(null);
+  const setSelectedTopId = onChangeTopId;
+  const setSelectedMidId = onChangeMidId;
   const [bannerIdx, setBannerIdx] = useState(0);
 
   const newReleases = useMemo(() => seriesList.filter((s) => s.isNew), [seriesList]);

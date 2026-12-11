@@ -685,21 +685,29 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "Temperature Range: 100°C ~ 550°C (±1.5°C accuracy at 330°C)",
-        "Plate: Schott NEXTREMA® glass-ceramic (Ø165mm 1,100W / Ø200mm 1,800W)",
-        "2 Control Modes: 10-step Standard Mode & external PT100 Precise Mode (5°C steps)",
-        "Slim 64mm housing, 99h 59m LED timer & continuous operation"
+        "Flagship Models: HP-D165 (Ø165mm, 1,100W) & HP-D200 (Ø200mm, 1,800W) — 550°C High-Temp Hi-Light Hotplates",
+        "Top Plate: Schott NEXTREMA® glass-ceramic plate (224×289mm / 259×324mm) for extreme thermal shock & chemical resistance",
+        "Temperature Range & Accuracy: 100°C ~ 550°C with ±1.5°C accuracy at 330°C",
+        "Dual Control Modes: 10-step Standard Mode & external PT100 Precise Mode (5°C increments)",
+        "Ultra-Slim Housing: 64mm low-profile body (2.13 kg / 2.56 kg) with digital LED display",
+        "Timer & Safety: 99h 59m timer with continuous operation, residual heat warning & 230V 50/60Hz",
+        "Applications: Rapid high-temp heating, strong acid digestion & thermal shock experiments"
       ],
       "models": [
         {
           "model": "HP-D165",
           "articleNo": "DH.HtpD0165",
-          "keySpec": "Ø165mm zone, 224×289mm, 1,100W, 2.13kg"
+          "keySpec": "Ø165mm Hi-Light zone, 224×289mm Schott NEXTREMA® plate, 100~550°C, 1,100W, 232×311×h64mm, 2.13kg"
         },
         {
           "model": "HP-D200",
           "articleNo": "DH.HtpD0200",
-          "keySpec": "Ø200mm zone, 259×324mm, 1,800W, 2.56kg"
+          "keySpec": "Ø200mm Hi-Light zone, 259×324mm Schott NEXTREMA® plate, 100~550°C, 1,800W, 267×346×h64mm, 2.56kg"
+        },
+        {
+          "model": "SS500 / SS510 (Opt.)",
+          "articleNo": "DH.WHP503060 / 61",
+          "keySpec": "External PT100 temp sensor (STS304 or PTFE-coated, Ø4×L250mm) for Precise Mode"
         }
       ],
       "isNew": true,
@@ -722,12 +730,12 @@
       "images": [
         {
           "filename": "mid-hp_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HP-D165 / HP-D200 (550°C Highlight)",
           "url": "/catalog-images/mid-hp_1.jpg"
         },
         {
           "filename": "mid-hp_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "HP-20D (380°C Digital Ceramic-Coated)",
           "url": "/catalog-images/mid-hp_2.jpg"
         }
       ]
@@ -741,16 +749,24 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "High-purity 200×200mm solid ceramic plate on 3.8kg die-cast aluminum body",
-        "Max 500°C (±0.3°C), 0.1°C display resolution, <10% plate uniformity deviation",
-        "4-layer insulation (BTU + ceramic paper + dual STS) & ±20.0°C self-compensation",
-        "Dual K-Type sensors: primary PID control + secondary thermal runaway cutoff"
+        "Flagship Model: HP500 / HP500S (Package with PT100 Probe + Support Rod + Clamp) — 500°C Solid Ceramic Hotplate",
+        "Top Plate: 200×200mm high-purity solid ceramic plate with <10% surface deviation & acid/chemical resistance",
+        "Temperature Precision: Max. 500°C (±0.3°C), 0.1°C display resolution, 0.5°C control & ±20.0°C user self-compensation",
+        "4-Layer Insulation: BTU + ceramic paper + dual stainless-steel plates prevent heat transfer to electronics",
+        "Dual K-Type Safety Sensors: Independent primary control sensor + dedicated overheat shut-off sensor",
+        "Body & Controller: Die-cast aluminum body (200×332×h114mm, 3.8kg) with Jog-Dial + touch buttons & Hot-Top LED",
+        "Applications: Sample drying, strong acid/organic solvent high-temp reactions & pharmaceutical QC"
       ],
       "models": [
         {
-          "model": "HP500 / HP500S",
-          "articleNo": "DH.WHP01500 / DH.WHP01501",
-          "keySpec": "Unit Only or Full Package (probe+rod+clamp)"
+          "model": "HP500 (Unit Only)",
+          "articleNo": "DH.WHP01500",
+          "keySpec": "200×200mm Solid Ceramic, Max. 500°C (±0.3°C), 4-layer insulation, dual K-type sensors, 3.8kg"
+        },
+        {
+          "model": "HP500S (Full Package)",
+          "articleNo": "DH.WHP01501",
+          "keySpec": "HP500 unit + external PT100 probe + STS304 support rod (RD200) + probe clamp (CL220)"
         }
       ],
       "isNew": true,
@@ -766,12 +782,12 @@
       "images": [
         {
           "filename": "mid-hp_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HP-D165 / HP-D200 (550°C Highlight)",
           "url": "/catalog-images/mid-hp_1.jpg"
         },
         {
           "filename": "mid-hp_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "HP-20D (380°C Digital Ceramic-Coated)",
           "url": "/catalog-images/mid-hp_2.jpg"
         }
       ]
@@ -785,20 +801,42 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "HP-20A/D (180×180mm, 600W) & HP-30A/D (260×260mm, 1,200W), up to 380°C",
-        "Analog ('A'): PWM dial for routine boiling; Digital ('D'): PID Jog-Shuttle (±0.3°C)",
-        "HPLP620 / 620R: 310×620mm ceramic-coated plate (350°C, 2,000W); 620R adds 1.5m remote"
+        "Lineup: 380°C Standard (HP-20A/20D 180×180mm 600W, HP-30A/30D 260×260mm 1,200W) & 350°C Large (HPLP620/620R 310×620mm 2,000W)",
+        "Plate Material: Ceramic-coated aluminum plate for uniform heat distribution and chemical durability",
+        "Controller Options: Analog PWM dial (HP-20A/30A), Digital PID Jog-Shuttle 0.1°C display (HP-20D/30D), Remote 1.5m controller (HPLP620R)",
+        "Safety & Calibration: ±0.3°C digital stability, user self-compensation, locking mode & CE/traceability",
+        "Applications: Routine sample heating, drying, TLC plate heating, electronic aging & multi-vessel batch heating"
       ],
       "models": [
         {
-          "model": "HP-20A / 20D / 30A / 30D",
-          "articleNo": "RD200 (20) / RD100 (30)",
-          "keySpec": "600W / 1,200W, Max 380°C"
+          "model": "HP-20A (Analog 180mm)",
+          "articleNo": "HP-20A Series",
+          "keySpec": "180×180mm Ceramic-Coated Al, Max. 380°C, 600W, PWM analog dial, 206×307×h99mm, 2.8kg"
         },
         {
-          "model": "HPLP620 / HPLP620R",
-          "articleNo": "DH.WHP03024 / DH.WHP03025",
-          "keySpec": "310×620mm, 2,000W, 1.5m remote on 620R"
+          "model": "HP-20D (Digital 180mm)",
+          "articleNo": "HP-20D Series",
+          "keySpec": "180×180mm Ceramic-Coated Al, Max. 380°C (±0.3°C), 600W, Digital PID Jog-Shuttle, 2.8kg"
+        },
+        {
+          "model": "HP-30A (Analog 260mm)",
+          "articleNo": "HP-30A Series",
+          "keySpec": "260×260mm Ceramic-Coated Al, Max. 380°C, 1,200W, PWM analog dial, 286×387×h99mm, 3.3kg"
+        },
+        {
+          "model": "HP-30D (Digital 260mm)",
+          "articleNo": "HP-30D Series",
+          "keySpec": "260×260mm Ceramic-Coated Al, Max. 380°C (±0.3°C), 1,200W, Digital PID Jog-Shuttle, 3.3kg"
+        },
+        {
+          "model": "HPLP620 (Large 310×620mm)",
+          "articleNo": "DH.WHP03024",
+          "keySpec": "310×620mm Ceramic-Coated Al, Max. 350°C, 2,000W, built-in Digital PID Jog-Shuttle"
+        },
+        {
+          "model": "HPLP620R (Large Remote)",
+          "articleNo": "DH.WHP03025",
+          "keySpec": "310×620mm Ceramic-Coated Al, Max. 350°C, 2,000W, 1.5m wired remote Digital PID controller"
         }
       ],
       "isNew": false,
@@ -814,12 +852,12 @@
       "images": [
         {
           "filename": "mid-hp_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HP-D165 / HP-D200 (550°C Highlight)",
           "url": "/catalog-images/mid-hp_1.jpg"
         },
         {
           "filename": "mid-hp_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "HP-20D (380°C Digital Ceramic-Coated)",
           "url": "/catalog-images/mid-hp_2.jpg"
         }
       ]
@@ -833,20 +871,54 @@
       "videoUrl": "https://www.youtube.com/watch?v=dqghhtyR4Wc",
       "videoScript": "From compact 2L MS-12D and 5L MS-18D (2,500 rpm tempered glass) to 20L MS-20A/D (1,500 rpm ceramic-coated Al), MS500, and 4/8-point synchronized MS-MP4 & MS-MP8 up to 1,200 rpm.",
       "overviewBullets": [
-        "MS-12D (2L) & MS-18D (5L): 5mm tempered glass plate, 100–2,500 rpm",
-        "MS-20A / MS-20D (20L): Ceramic-coated aluminum, high-torque geared motor up to 1,500 rpm",
-        "MS-MP4 (4-point) & MS-MP8 (8-point): Synchronized BLDC stirring up to 1,200 rpm"
+        "Flagship Models: MS-20D (Digital, Backlit LCD + Jog-Shuttle) & MS-20A (Analog PWM) — 180×180mm Ceramic-Coated Plate, Max. 20L (H2O), 80~1,500 rpm",
+        "Motor & Power: Permanently Brushless DC (BLDC, 10W) motor for MS-20D/A, SMPS free voltage (AC 80~240V, 50/60Hz) & die-cast aluminum body",
+        "Compact Bench Series: MS-12D (120×120mm, 2L, 100~2,500 rpm) & MS-18D (180×180mm, 5L, 100~2,500 rpm) with 5mm tempered glass top",
+        "Premium & Multi-Point: MS500 (200×200mm solid ceramic, BLAC shade motor, 20L); MS-MP4 / MS-MP8 (4/8 synchronized STS #304 positions, 0.5L/pos)",
+        "Water Treatment Special: JT-M6C 6-Paddle Digital Jar Tester (20~300 rpm, 6×1L beakers, 6 independent fluorescent lights, 10-step/6-program)",
+        "Safety & Traceability: CE certified, PL insurance, Certificate & Traceability, 99h 59m timer & locking mode (MS-20D/MS500)",
+        "Applications: Heat-sensitive microbiology/biochemistry, chemical/pharma mixing, parallel screening & flocculation testing"
       ],
       "models": [
         {
-          "model": "MS-12D / MS-18D / MS-20A / MS-20D / MS500",
-          "articleNo": "Ambient Stirrers",
-          "keySpec": "2L to 20L, 1,500–2,500 rpm"
+          "model": "MS-20D (Flagship Digital)",
+          "articleNo": "MS-20D Series",
+          "keySpec": "180×180mm Ceramic-Coated Al, Max. 20L (H2O), 80~1,500 rpm (±5%), BLDC 10W, Backlit LCD, Jog-Shuttle, 99h59m timer, free voltage"
         },
         {
-          "model": "MS-MP4 / MS-MP8",
-          "articleNo": "Multi-Point",
-          "keySpec": "4 or 8 synchronized positions up to 1,200 rpm"
+          "model": "MS-20A (Flagship Analog)",
+          "articleNo": "MS-20A Series",
+          "keySpec": "180×180mm Ceramic-Coated Al, Max. 20L (H2O), Max. 1,500 rpm, BLDC 10W, PWM linear analog dial, 3-Year Warranty"
+        },
+        {
+          "model": "MS-12D (Compact Digital)",
+          "articleNo": "MS-12D Series",
+          "keySpec": "120×120mm 5mm tempered glass, Max. 2L (H2O), 100~2,500 rpm, BLDC (6/3W), Digital PID Jog-Knob, LED"
+        },
+        {
+          "model": "MS-18D (Midi Digital)",
+          "articleNo": "MS-18D Series",
+          "keySpec": "180×180mm 5mm tempered glass, Max. 5L (H2O), 100~2,500 rpm, BLDC (12/6W), Digital PID Jog-Knob, LED"
+        },
+        {
+          "model": "MS500 (Premium Ceramic)",
+          "articleNo": "MS500 Series",
+          "keySpec": "200×200mm Solid Ceramic, Max. 20L (H2O), 80~1,500 rpm, BLAC Shade Motor, Large LCD, Jog-Dial + Touch"
+        },
+        {
+          "model": "MS-MP4 (4-Point)",
+          "articleNo": "MS-MP4 Series",
+          "keySpec": "208×215mm STS #304, 4×0.5L synchronized, 80~1,200 rpm, BLDC (16/9W), Jog-Shuttle LCD"
+        },
+        {
+          "model": "MS-MP8 (8-Point)",
+          "articleNo": "MS-MP8 Series",
+          "keySpec": "208×415mm STS #304, 8×0.5L synchronized, 80~1,200 rpm, BLDC (16/9W), Jog-Shuttle LCD"
+        },
+        {
+          "model": "JT-M6C (6-Paddle Jar Tester)",
+          "articleNo": "JT-M6C Series",
+          "keySpec": "6×1L beakers, 20~300 rpm, Geared DC + timing belt, 6 independent lights, 10-step/6-program LCD"
         }
       ],
       "isNew": true,
@@ -862,12 +934,12 @@
       "images": [
         {
           "filename": "mid-ms_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "MS-20D (Digital 20L Flagship)",
           "url": "/catalog-images/mid-ms_1.jpg"
         },
         {
           "filename": "mid-ms_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "MS-20A (Analog 20L Flagship)",
           "url": "/catalog-images/mid-ms_2.jpg"
         }
       ]
@@ -881,25 +953,42 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "MSH-20A/D (180×180mm, 600W) & MSH-30A/D (260×260mm, 1,200W): Max 380°C, 80–1,500 rpm BLDC",
-        "MSH500 / 500S: 500°C solid ceramic, spark-free BLAC motor, 20L, Dual K-Type sensors",
-        "SMHS-3 / SMHS-6: 3 or 6 independent 140×140mm zones (350°C, 400W & 80–1,500 rpm each)"
+        "Flagship Models: MSH-20D / MSH-20A (380°C, 180×180mm, 600W) & MSH500 (500°C Solid Ceramic, 200×200mm, 850W)",
+        "Stirring Performance: 80~1,500 rpm, Max. 20L (H2O) across single-position models with permanent BLDC or BLAC shade motor",
+        "Large & Multi-Point Lineup: MSH-30D/30A (260×260mm, 1,200W, 380°C) & SMHS-3 / SMHS-6 (3/6 independent 140×140mm zones, 350°C, 400W/zone)",
+        "Precision & Safety: ±0.3°C control, external PT100 probe support (SS500/SS510), Hot-Top residual heat LED & 4-layer insulation (MSH500)",
+        "Applications: Chemical synthesis, high-viscosity heated mixing, parallel reaction screening & pharma formulation"
       ],
       "models": [
         {
-          "model": "MSH-20A/D & MSH-30A/D",
-          "articleNo": "380°C Standard",
-          "keySpec": "BLDC motor, 80–1,500 rpm"
+          "model": "MSH-20D (Flagship Digital)",
+          "articleNo": "MSH-20D Series",
+          "keySpec": "180×180mm Ceramic-Coated Al, Max. 380°C (±0.3°C), 600W, 20L, 80~1,500 rpm (BLDC), Digital PID LCD, PT100 support"
         },
         {
-          "model": "MSH500 / MSH500S",
+          "model": "MSH-20A (Analog)",
+          "articleNo": "MSH-20A Series",
+          "keySpec": "180×180mm Ceramic-Coated Al, Max. 380°C, 600W, 20L, Max. 1,500 rpm (BLDC), dual analog PWM dials"
+        },
+        {
+          "model": "MSH-30D / MSH-30A (Large)",
+          "articleNo": "MSH-30 Series",
+          "keySpec": "260×260mm Ceramic-Coated Al, Max. 380°C, 1,200W, 20L, 80~1,500 rpm (BLDC), Digital PID / Analog"
+        },
+        {
+          "model": "MSH500 / MSH500S (500°C)",
           "articleNo": "DH.WMH01500 / 00500",
-          "keySpec": "500°C Solid Ceramic, BLAC spark-free"
+          "keySpec": "200×200mm Solid Ceramic, Max. 500°C, 850W, 20L, 80~1,500 rpm (BLAC), 4-layer insulation, dual K-sensors"
         },
         {
-          "model": "SMHS-3 / SMHS-6",
-          "articleNo": "DH.WMH03503 / 03506",
-          "keySpec": "3 or 6 independent heating & stirring zones"
+          "model": "SMHS-3 (3-Point Independent)",
+          "articleNo": "DH.WMH03503",
+          "keySpec": "3× 140×140mm Ceramic, Max. 350°C (400W×3), 80~1,500 rpm/ea, 3 independent LCDs & Jog-Shuttles"
+        },
+        {
+          "model": "SMHS-6 (6-Point Independent)",
+          "articleNo": "DH.WMH03506",
+          "keySpec": "6× 140×140mm Ceramic (3×2), Max. 350°C (400W×6), 80~1,500 rpm/ea, 6 independent controls, 3× PT100 ports"
         }
       ],
       "isNew": false,
@@ -915,12 +1004,12 @@
       "images": [
         {
           "filename": "mid-msh_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "MSH-20D (380°C Digital Hotplate Stirrer)",
           "url": "/catalog-images/mid-msh_1.jpg"
         },
         {
           "filename": "mid-msh_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "MSH500 (500°C Solid Ceramic)",
           "url": "/catalog-images/mid-msh_2.jpg"
         }
       ]
@@ -934,20 +1023,38 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "HS-50A / HS-120A (Analog) & HS-30D/T / HS-100D/T (Digital): 10–20L, 5,000–10,000 mPas, 85–145 Ncm",
-        "OVS-S05 Premium BLDC: Max 3,000 rpm, 100L, 50,000 mPas / 200 Ncm, Torque/Viscosity/Temp display",
-        "Push-Through shaft (Ø8mm HS / Ø10mm OVS) adjusts impeller height without moving motor"
+        "Flagship Lineup: HS-A (Analog), HS-D / HS-T (Digital & Remote) & OVS-S05 (Premium BLDC High-Speed)",
+        "Speed & Capacity: Up to 3,000 rpm; 10L–20L (HS series, 5,000–10,000 mPas) up to 100L / 50,000 mPas / 200 Ncm (OVS-S05)",
+        "Push-Through Shaft Design: Raise/lower impeller shaft (Ø8mm HS / Ø10mm OVS) without moving the motor head",
+        "OVS-S05 Smart Telemetry: Real-time Torque (Ncm), Viscosity (mPas) & Temp (°C via K-type probe) on LCD + optional remote",
+        "Safety & Traceability: Soft start, overload/overheat motor protection, 99h 59m timer (digital) & serial-number traceability",
+        "Applications: Low-to-medium viscosity emulsification, fine dispersion, chemical & cosmetic blending"
       ],
       "models": [
         {
-          "model": "HS-50A / 120A / 30D / 100D / 30T / 100T",
-          "articleNo": "S721 / S723",
-          "keySpec": "Up to 3,000 rpm, 10–20L"
+          "model": "OVS-S05 (BLDC High-Speed)",
+          "articleNo": "OVS-S05 Series",
+          "keySpec": "200~3,000 rpm, Max. 100L (H2O), 50,000 mPas / 200 Ncm, BLDC 2:1, Push-Through Ø10mm, torque/viscosity/temp display"
         },
         {
-          "model": "OVS-S05",
-          "articleNo": "CL200 / KA1177",
-          "keySpec": "BLDC 2:1, 100L, 50,000 mPas / 200 Ncm"
+          "model": "HS-50A (Analog 10L)",
+          "articleNo": "HS-50A Series",
+          "keySpec": "200~3,000 rpm, Max. 10L, 5,000 mPas / 85 Ncm, Direct DC motor, chuck Ø3~10mm, Push-Through Ø8mm"
+        },
+        {
+          "model": "HS-120A (Analog 20L)",
+          "articleNo": "HS-120A Series",
+          "keySpec": "200~3,000 rpm, Max. 20L, 10,000 mPas / 145 Ncm, Direct DC motor, analog dial"
+        },
+        {
+          "model": "HS-30D / HS-30T (Digital 10L)",
+          "articleNo": "HS-30D / 30T",
+          "keySpec": "200~3,000 rpm (1 rpm control), Max. 10L, 5,000 mPas, Digital PID Jog-Shuttle, 99h59m timer (T = Remote)"
+        },
+        {
+          "model": "HS-100D / HS-100T (Digital 20L)",
+          "articleNo": "HS-100D / 100T",
+          "keySpec": "200~3,000 rpm (1 rpm control), Max. 20L, 10,000 mPas, Digital PID Jog-Shuttle, overload protection (T = Remote)"
         }
       ],
       "isNew": false,
@@ -963,12 +1070,12 @@
       "images": [
         {
           "filename": "mid-ovs-hs_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HS-D / HS-T High-Speed Overhead",
           "url": "/catalog-images/mid-ovs-hs_1.jpg"
         },
         {
           "filename": "mid-ovs-hs_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "OVS-S05 BLDC High-Speed",
           "url": "/catalog-images/mid-ovs-hs_2.jpg"
         }
       ]
@@ -982,20 +1089,32 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "HT-50DX / 120DX & Remote HT-50T/120T/140T: 3.5:1 worm gear, 40–100L, up to 120,000 mPas / 300 Ncm",
-        "OVS-T16 (14:1, 200,000 mPas / 700 Ncm) & OVS-G30 (60:1 planetary, 350,000 mPas / 800 Ncm)",
-        "Real-time Torque (Ncm), Viscosity (mPas) & Temp (°C) LCD; 230V & 120V options"
+        "Flagship Lineup: HT-DX (Worm-Gear 3.5:1), HT-T (Remote Reactor Control) & Planetary BLDC OVS-T16 / OVS-G30",
+        "Extreme Viscosity & Torque: 60,000~120,000 mPas (HT series, up to 300 Ncm) to 200,000 mPas / 700 Ncm (OVS-T16) & 350,000 mPas / 800 Ncm (OVS-G30)",
+        "Gear Architecture: 3.5:1 worm gear (HT), 2.6:1 / 14:1 gear (OVS-T16), and 11:1 / 60:1 planetary gear (OVS-G30)",
+        "Chuck & Shaft Support: Wide chuck grip Ø6~12mm (HT) or Ø6~14mm (OVS), Push-Through Ø10mm & Flex-Coupling up to Ø16mm",
+        "Applications: High-viscosity resins, polymers, creams, pastes, adhesives & reactor module systems"
       ],
       "models": [
         {
-          "model": "HT-50DX / HT-120DX / HT-140T",
-          "articleNo": "S736 Impeller",
-          "keySpec": "60,000–120,000 mPas, 180–300 Ncm"
+          "model": "OVS-T16 (BLDC High-Torque)",
+          "articleNo": "OVS-T16 Series",
+          "keySpec": "50~2,000 rpm, Max. 100L, 200,000 mPas / 700 Ncm, BLDC Gear (2.6:1 / 14:1), Chuck Ø6~14mm, real-time torque/viscosity"
         },
         {
-          "model": "OVS-T16 / OVS-G30",
-          "articleNo": "S732 / KA1177",
-          "keySpec": "BLDC, 200,000–350,000 mPas, 700–800 Ncm"
+          "model": "OVS-G30 (Ultra High-Torque)",
+          "articleNo": "OVS-G30 Series",
+          "keySpec": "10~550 rpm, Max. 100L, 350,000 mPas / 800 Ncm, Planetary Gear (11:1 / 60:1), Chuck Ø6~14mm, Large LCD"
+        },
+        {
+          "model": "HT-50DX / HT-120DX",
+          "articleNo": "HT-DX Series",
+          "keySpec": "50~1,000 / 800 rpm, 40L / 60L, 60,000 / 90,000 mPas (180 / 210 Ncm), 3.5:1 Worm-Geared, 120DX adds Temp display"
+        },
+        {
+          "model": "HT-50T / HT-120T / HT-140T",
+          "articleNo": "HT-T Remote Series",
+          "keySpec": "50~1,000 / 800 rpm, 40L / 60L / 100L, 60k~120k mPas (up to 300 Ncm), Remote Controller (140T incl. Temp display)"
         }
       ],
       "isNew": true,
@@ -1011,12 +1130,12 @@
       "images": [
         {
           "filename": "mid-ovs-ht_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HT-DX / HT-T High-Torque Overhead",
           "url": "/catalog-images/mid-ovs-ht_1.jpg"
         },
         {
           "filename": "mid-ovs-ht_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "OVS-T16 / OVS-G30 Planetary BLDC",
           "url": "/catalog-images/mid-ovs-ht_2.jpg"
         }
       ]
@@ -1030,20 +1149,37 @@
       "videoUrl": "https://www.youtube.com/watch?v=I7JH91itTK0",
       "videoScript": "Compare aggressive 3,000–3,300 rpm Vortex-M and VM-30 (12-tube pop-off cup) against gentle 40 rpm MixR-40 / MixR-T6 Tube Rollers that prevent red blood cell hemolysis.",
       "overviewBullets": [
-        "Vortex-M (3,000 rpm) & VM-30 (3,300 rpm, 12-tube pop-off cup head) for rapid mixing",
-        "MixR-40 (fixed 40 rpm) & MixR-T6 (10–70 rpm digital): 360° horizontal rolling prevents blood hemolysis",
-        "MixM-100 Compact Tube Rocker: 24 rpm gentle 2.3° tilt"
+        "Vortex Mixers: Vortex-M (3,000 rpm fixed, 4.5mm orbit, IP43, 5W BLDC, ≤Ø30mm tubes) & VM-30 (0~3,300 rpm variable, 4.0mm orbit, Ø76mm + cup head, 3-pos switch)",
+        "Tube Rollers: MixR-40 (5 rollers, 40 rpm fixed, 0~60m timer, cold-room safe) & MixR-T6 (6 rollers, 10~70 rpm variable, 4kg load, 30W DC)",
+        "Compact Tube Rocker: MixM-100 (24 rpm fixed, 23° rocking tilt, rubber cushion for 30×1.5ml / 15×15ml / 8×50ml / 3×Ø100mm dishes)",
+        "Non-Stop Loading: MixM-100 lets users load/unload tubes without stopping the rocker",
+        "Applications: Hematology anti-coagulation, PCR/microtube vortexing, liquid-solid suspensions & cold-chamber mixing"
       ],
       "models": [
         {
-          "model": "Vortex-M / VM-30",
-          "articleNo": "Vortex Mixers",
-          "keySpec": "3,000–3,300 rpm orbital mixing"
+          "model": "Vortex-M (Mini Vortex)",
+          "articleNo": "Vortex-M Series",
+          "keySpec": "3,000 rpm fixed, 4.5mm orbital, BLDC 5W, Max. Ø30mm (80ml) tube, IP43, zinc-aluminum base"
         },
         {
-          "model": "MixR-40 / MixR-T6 / MixM-100",
-          "articleNo": "Tube Mixers",
-          "keySpec": "Hemolysis-free 360° rolling & 2.3° rocking"
+          "model": "VM-30 (Multifunction Vortex)",
+          "articleNo": "VM-30 Series",
+          "keySpec": "0~3,300 rpm variable, 4.0mm orbital, Brushless AC, Ø76mm platform + cup head, 3-position continuous/touch switch"
+        },
+        {
+          "model": "MixR-40 (5-Roller Hematology)",
+          "articleNo": "MIXR-40 Series",
+          "keySpec": "40 rpm fixed, 360° rolling, 5 rollers (15/50ml ×8), AC synchronous, 0~60min timer, incubator/cold-room safe"
+        },
+        {
+          "model": "MixR-T6 (6-Roller Digital)",
+          "articleNo": "MIXR-T6 Series",
+          "keySpec": "10~70 rpm variable, 360° rolling, 6 rollers (Max. 4kg), DC 30W, blood/viscous sample mixing"
+        },
+        {
+          "model": "MixM-100 (Compact Tube Rocker)",
+          "articleNo": "MIXM-100 Series",
+          "keySpec": "24 rpm fixed, 23° rocking angle, 1.5ml×30 / 15ml×15 / 50ml×8 / Ø100mm dish×3, non-stop tube loading"
         }
       ],
       "isNew": false,
@@ -1059,12 +1195,12 @@
       "images": [
         {
           "filename": "mid-mixers_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "MixR-40 Hematology Tube Roller",
           "url": "/catalog-images/mid-mixers_1.jpg"
         },
         {
           "filename": "mid-mixers_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "Vortex-M / VM-30 Vortex Mixers",
           "url": "/catalog-images/mid-mixers_2.jpg"
         }
       ]
@@ -1078,20 +1214,42 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "MixM-1500: Dedicated 96 & 384-well microplate orbital shaker (up to 1,500 rpm)",
-        "SHKO-300 (analog), SHK-2.0 (digital orbital/reciprocating) & SHO-2D/SHR-2D (10kg load, 350mm)",
-        "RK-1D / RK-2D Programmable Rockers (6°/9°) & RT-10 Rotator (0°–90° tumbling)"
+        "Microplate & Compact Orbital: MixM-1500 (0~1,500 rpm single / 1,000 rpm double microplate, 4.5mm orbit, 18W BLDC) & SHKO-300 (40~300 rpm 10-step, 285×285mm rubber mat)",
+        "Programmable Orbital & Reciprocating: SHK2.O / SHK2.R (255×255mm, 10kg load, 45W BLDC) & Large SHO-2D / SHR-2D (350×350mm, 10kg load, 40W BLDC) — 10~300 rpm, 10 steps / 6 programs",
+        "Platform Rockers & 3D Rotator: RK-1D (290×200mm) & RK-2D (300×300mm) wave rocking (±6°/±9°, 5~50 rpm); RT-10 Rotator (0~90° tumbling, 5~60 rpm, 60×1.5ml or 250ml flasks)",
+        "Controller & Durability: Digital PID Jog-Shuttle, backlit LCD, 99h 59m timer, soft-start & low-noise brushless motors",
+        "Applications: Cell/microbe culture, gel staining/destaining, blot washing, hybridization & immunoprecipitation (IP)"
       ],
       "models": [
         {
-          "model": "MixM-1500 / SHKO-300 / SHK-2.0",
-          "articleNo": "Orbital/Recip.",
-          "keySpec": "Microplates & 285mm bench platforms"
+          "model": "MixM-1500 (Microplate Shaker)",
+          "articleNo": "MIXM-1500 Series",
+          "keySpec": "0~1,500 rpm (1 plate) / 1,000 rpm (2 plates), 4.5mm orbit, BLDC 18W, 96/384-well & tube adapters"
         },
         {
-          "model": "SHO-2D / SHR-2D / RK-1D/2D / RT-10",
-          "articleNo": "Heavy / Rockers",
-          "keySpec": "10kg incubator shakers & 0–90° rotator"
+          "model": "SHKO-300 (Analog Orbital)",
+          "articleNo": "SHKO-300 Series",
+          "keySpec": "40~300 rpm (10 levels), 285×285mm rubber mat platform included, BLDC 20W, 0~60min timer"
+        },
+        {
+          "model": "SHK2.O / SHK2.R (Compact Digital)",
+          "articleNo": "SHK2.O / SHK2.R",
+          "keySpec": "10~300 rpm PID (10 steps, 6 programs), 255×255mm (10kg load), BLDC 45W, incubator-fit compact"
+        },
+        {
+          "model": "SHO-2D / SHR-2D (Large Digital)",
+          "articleNo": "SHO-2D / SHR-2D",
+          "keySpec": "10~300 rpm PID (10 steps, 6 programs), 350×350mm (10kg load), BLDC 40W, Jog-Shuttle LCD"
+        },
+        {
+          "model": "RK-1D / RK-2D (Digital Rockers)",
+          "articleNo": "RK-1D / RK-2D",
+          "keySpec": "5~50 rpm (1 rpm control), ±6°/±9° wave tilt, 290×200mm (RK-1D) / 300×300mm (RK-2D), DC 14W"
+        },
+        {
+          "model": "RT-10 (Digital Rotator)",
+          "articleNo": "RT-10 Series",
+          "keySpec": "5~60 rpm, 0°~90° adjustable tumbling angle, 60×1.5ml / 250ml flask disk (Opt. WRT100), 35W"
         }
       ],
       "isNew": false,
@@ -1107,12 +1265,12 @@
       "images": [
         {
           "filename": "mid-shakers_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "MixM-1500 / SHKO-300 Orbital",
           "url": "/catalog-images/mid-shakers_1.jpg"
         },
         {
           "filename": "mid-shakers_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "SHO-2D / SHR-2D Digital Shakers",
           "url": "/catalog-images/mid-shakers_2.jpg"
         }
       ]
@@ -1126,20 +1284,27 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "SKS-208: 1,400/min vertical vibrating sieve shaker holding up to eight Ø200mm sieves",
-        "CISA BA-200N / RP-200N (Spain): 3D electromagnetic spiral pulses for dry & wet sieving without crushing APIs",
-        "JTM6C Digital Jar Tester: 20–300 rpm, 6×1L beakers, 6 bottom fluorescent lights for flocculation"
+        "Mechanical Sieve Shaker: SKS-208 Digital Vibrating Sieve (1,400 vib/min, 3mm amplitude, up to 8 tiers of Ø100/200/203×h50mm sieves, 120~150W)",
+        "Spanish CISA® 3D Electromagnetic Sieve Shakers: BA200N (2.0mm max amplitude) & RP200N (2.5mm max amplitude) for Ø60~203mm sieves (8~15 tiers)",
+        "Dry & Wet Sieving: CISA® 3D spiral-vertical motion handles ultra-fine API powders and supports optional wet-sieving kit with 4 programs",
+        "6-Paddle Jar Tester: JT-M6C (20~300 rpm, 6×1L beakers, geared DC + timing belt, 6 independent fluorescent lights, 10-step/6-program)",
+        "Applications: Soil/aggregate/powder particle size grading, pharmaceutical API sieving & water treatment coagulant optimization"
       ],
       "models": [
         {
-          "model": "SKS-208 / CISA BA-200N / RP-200N",
-          "articleNo": "Sieve Shakers",
-          "keySpec": "Vertical vibrating vs 3D electromagnetic dry/wet"
+          "model": "SKS-208 (Vibrating Sieve)",
+          "articleNo": "SKS-208 Series",
+          "keySpec": "1,400/min vertical vibration (3mm), accepts Ø100~203mm sieves (up to 8 layers), 120~150W, dry powder classification"
         },
         {
-          "model": "JTM6C",
-          "articleNo": "Jar Tester",
-          "keySpec": "6 paddles, 20–300 rpm, 6 under-lit lamps"
+          "model": "CISA® BA200N / RP200N (3D)",
+          "articleNo": "BA200N / RP200N",
+          "keySpec": "3D electromagnetic pulse (2.0 / 2.5mm amplitude), Ø60~203mm (8~15 layers), dry & wet sieving, 4 programs, noiseless"
+        },
+        {
+          "model": "JT-M6C (6-Paddle Jar Tester)",
+          "articleNo": "JT-M6C Series",
+          "keySpec": "20~300 rpm, 6×1L beakers, 6 independent light sources, 10-step/6-program digital feedback, geared DC"
         }
       ],
       "isNew": false,
@@ -1155,12 +1320,12 @@
       "images": [
         {
           "filename": "mid-sieve-jar_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "SKS-208 Vibrating Sieve Shaker",
           "url": "/catalog-images/mid-sieve-jar_1.jpg"
         },
         {
           "filename": "mid-sieve-jar_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "CISA BA-200N / JT-M6C",
           "url": "/catalog-images/mid-sieve-jar_2.jpg"
         }
       ]
@@ -1174,15 +1339,28 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "300W input / 160W output low-noise motor up to 27,000 rpm (1–2,500 ml)",
-        "HG-15A (analog body dial) vs HG-15D (remote microprocessor digital controller)",
-        "SET-A (HT1018, 10–1,000ml) & SET-B (HT1025, 50–2,500ml) with CL200 clamp & ST110/120 stand"
+        "Models: HG-15A (Direct Analog Stepless Controller) & HG-15D (Remote Digital Microprocessor Controller with Backlit LCD)",
+        "Identical Core Power: 300W input / 160W output high-speed low-noise motor, 2,000~27,000 rpm (no load), 1~2,500ml working range",
+        "Principle: High-speed Rotor-Stator mechanical shear tears liquid & tissue samples rapidly",
+        "Interchangeable Dispersing Tools (STS + PTFE): HT1008 (1~50ml), HT1010 (1~100ml), HT1018 (10~1,000ml, SET-A), HT1025 (50~2,500ml, SET-B)",
+        "Package Options: Unit Only or Full Package-Set (Motor + HT1018/HT1025 Tool + Stand + Clamp)",
+        "Applications: Rapid liquid dispersion, tissue homogenization, emulsion & suspension preparation"
       ],
       "models": [
         {
-          "model": "HG-15A / HG-15D (-SET-A / -SET-B)",
-          "articleNo": "HT1008 / 1010 / 1018 / 1025",
-          "keySpec": "2,000–27,000 rpm, 1–2,500 ml"
+          "model": "HG-15A / SET-A / SET-B",
+          "articleNo": "HG-15A Series",
+          "keySpec": "Direct analog stepless control, 2,000~27,000 rpm, 300W (160W out), 1~2,500ml (SET-A w/ HT1018, SET-B w/ HT1025)"
+        },
+        {
+          "model": "HG-15D / SET-A / SET-B",
+          "articleNo": "HG-15D Series",
+          "keySpec": "Remote digital microprocessor LCD, 2,000~27,000 rpm, 300W (160W out), 1~2,500ml (SET-A w/ HT1018, SET-B w/ HT1025)"
+        },
+        {
+          "model": "HT1008 / 1010 / 1018 / 1025",
+          "articleNo": "HT Dispersing Tools",
+          "keySpec": "STS + PTFE rotor-stator tools: 1~50ml (1008), 1~100ml (1010), 10~1,000ml (1018), 50~2,500ml (1025)"
         }
       ],
       "isNew": true,
@@ -1198,12 +1376,12 @@
       "images": [
         {
           "filename": "mid-hg_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HG-15A Direct Homogenizer",
           "url": "/catalog-images/mid-hg_1.jpg"
         },
         {
           "filename": "mid-hg_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "HG-15D Remote Digital Homogenizer",
           "url": "/catalog-images/mid-hg_2.jpg"
         }
       ]
@@ -1217,14 +1395,22 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "HS-30E: 200–5,000 rpm, 85 Ncm torque, analog phase control (Unit or Package w/ ST110 & CL200)",
-        "UK-Made Cowie® Tissue Grinders (2–50 ml): Borosilicate glass mortar + PTFE pestle (Standard or Serrated)"
+        "Drive Unit: HS-30E Homogenizing Stirrer — 200~5,000 rpm, 85 Ncm high-torque, analog phase control with Certificate & Traceability",
+        "Principle: Gentle physical grinding (vs 27,000 rpm shearing) ideal for soft animal/plant tissues & intact organelle isolation",
+        "UK-Made Cowie® Tissue Grinders: Borosilicate glass mortar + PTFE pestle head (standard or serrated) + Ø6.5mm STS rod (23~27cm)",
+        "Working Capacity: 2ml ~ 50ml tissue grinder sets (Mortar & Pestle ordered separately by volume)",
+        "Packages: HS-30E Unit Only or Package Set (HS-30E + CL200 Clamp + ST110 Stand & Rod; Tissue Grinder separate)"
       ],
       "models": [
         {
-          "model": "HS-30E + Cowie® Tissue Grinder",
-          "articleNo": "ST110 / CL200",
-          "keySpec": "2–50 ml, Ø6.5mm STS pestle rod"
+          "model": "HS-30E (Unit / Package Set)",
+          "articleNo": "HS-30E Series",
+          "keySpec": "200~5,000 rpm, 85 Ncm, analog phase control, Certificate & Traceability; Package adds CL200 clamp + ST110 stand"
+        },
+        {
+          "model": "Cowie® Tissue Grinders (UK)",
+          "articleNo": "Cowie® 2~50ml",
+          "keySpec": "Borosilicate glass mortar + PTFE pestle (standard/serrated) + Ø6.5mm STS rod (23~27cm), 2~50ml"
         }
       ],
       "isNew": false,
@@ -1240,12 +1426,12 @@
       "images": [
         {
           "filename": "mid-hs30e_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HS-30E Homogenizing Stirrer",
           "url": "/catalog-images/mid-hs30e_1.jpg"
         },
         {
           "filename": "mid-hs30e_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "Cowie® PTFE/Glass Tissue Grinder",
           "url": "/catalog-images/mid-hs30e_2.jpg"
         }
       ]
@@ -1259,15 +1445,27 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "UH-300 (0.1–300ml, Ø6mm), UH-500 (0.1–500ml, Ø6mm) & UH-1000 (1–1,000ml, Ø20mm horn)",
-        "Sound Proof Box with liftable operating table, 4.3\" TFT touch, 0–100°C temp sensor & voice alarms",
-        "Applications: Cell pulverization, nanoparticle dispersion, emulsification & degassing"
+        "Models & Capacity: UH-300 (0.1~300ml), UH-500 (0.1~500ml), UH-1000 (1~1,000ml) Full Sets",
+        "Ultrasonic Cavitation: 19.5~25 kHz high-intensity ultrasound creates micro-bubbles to disrupt tough cell walls & nanoparticles",
+        "Included Sound Proof Box: Liftable operating table inside acoustic enclosure minimizes lab noise & eases sample positioning",
+        "Smart Control & Safety: 4.3\" capacitive TFT touchscreen, 0.1~999s timer, auto data storage, 0~100°C temp sensor & voice alarm",
+        "Applications: Cell lysis, nanoparticle dispersion, emulsification, extraction, defoaming, degassing & sonochemistry"
       ],
       "models": [
         {
-          "model": "UH-300 / UH-500 / UH-1000",
-          "articleNo": "Sound Proof Box Included",
-          "keySpec": "0.1–1,000 ml, 19.5–25 kHz"
+          "model": "UH-300 Full Set",
+          "articleNo": "UH-300 Series",
+          "keySpec": "0.1~300ml, 19.5~25 kHz, 4.3\" TFT touchscreen, Sound Proof Box + liftable table + probe + voice alarm"
+        },
+        {
+          "model": "UH-500 Full Set",
+          "articleNo": "UH-500 Series",
+          "keySpec": "0.1~500ml, 19.5~25 kHz, 4.3\" TFT touchscreen, Sound Proof Box + temp sensor + 0.1~999s timer"
+        },
+        {
+          "model": "UH-1000 Full Set",
+          "articleNo": "UH-1000 Series",
+          "keySpec": "1~1,000ml, 19.5~25 kHz, 4.3\" TFT touchscreen, Sound Proof Box + heavy-duty probe + auto data storage"
         }
       ],
       "isNew": true,
@@ -1283,12 +1481,12 @@
       "images": [
         {
           "filename": "mid-uh_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "UH-300 / 500 / 1000 Ultrasonic",
           "url": "/catalog-images/mid-uh_1.jpg"
         },
         {
           "filename": "mid-uh_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "Sound Proof Box & Probe Set",
           "url": "/catalog-images/mid-uh_2.jpg"
         }
       ]
@@ -1302,14 +1500,32 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "0.2 ~ 2.0 ml (and up to 50 ml) microtube rotors: 6-place 5,500 rpm, 12-place 13,500 rpm, 24-place 17,000 rpm",
-        "Available in 24-place Refrigerated 17,000 rpm to neutralize rotor air-friction heat"
+        "Mini 6-Place (5,500 rpm / 1,775×g): CF-5 (press-open lid, on/off switch) & CF-6 (adds rapid stop brake & rubberized base) for 6×0.2~2.0ml / 16×0.2ml",
+        "Pro 12-Place (13,500 rpm / 12,225×g): CF-10 (MC Nylon rotor, electronic lid lock) & CF-12 (die-cast Al lid, autoclavable PP rotor, soft brake)",
+        "High-Speed 24-Place (17,000 rpm / 27,237×g): CFH-24 (Ambient) & CFH-24R (-20°C~+40°C, reaches 4°C in 5 min) with 5\" Full Touch TFT LCD & up to 4×50ml",
+        "Motor & Safety: Brushless DC (90W–500W AC BLDC), electronic lid lock, imbalance/over-speed protection",
+        "Applications: Daily PCR spin-down, DNA/RNA/protein extraction, heat-sensitive RNA & molecular biology"
       ],
       "models": [
         {
-          "model": "Microcentrifuges 6 / 12 / 24-Place",
-          "articleNo": "Cat. P.84–87",
-          "keySpec": "5,500–17,000 rpm, Ambient & Refrigerated"
+          "model": "CF-5 / CF-6 (Mini 6-Place)",
+          "articleNo": "CF-5 / CF-6",
+          "keySpec": "5,500 rpm (1,775×g), 6×0.2~2.0ml / 16×0.2ml, DC 8W; CF-6 adds rapid-stop brake & rubberized base"
+        },
+        {
+          "model": "CF-10 / CF-12 (Pro 12-Place)",
+          "articleNo": "CF-10 / CF-12",
+          "keySpec": "13,500 rpm (12,225×g), 12×0.2~2.0ml, BLDC 90W, air-cooled; CF-12 adds die-cast Al lid & autoclavable PP rotor"
+        },
+        {
+          "model": "CFH-24 (24-Place High-Speed)",
+          "articleNo": "CFH-24 Series",
+          "keySpec": "17,000 rpm (27,237×g), 24×0.2~2.0ml (up to 4×50ml), AC BLDC 500W, 5\" TFT touchscreen"
+        },
+        {
+          "model": "CFH-24R (Refrigerated 24-Place)",
+          "articleNo": "CFH-24R Series",
+          "keySpec": "17,000 rpm (27,237×g), -20°C~+40°C (reaches 4°C in 5 min), 5\" TFT touchscreen, RNA/protein protection"
         }
       ],
       "isNew": false,
@@ -1325,12 +1541,12 @@
       "images": [
         {
           "filename": "mid-cef-micro_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "CF-5 / CF-6 / CF-10 Microcentrifuges",
           "url": "/catalog-images/mid-cef-micro_1.jpg"
         },
         {
           "filename": "mid-cef-micro_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "CFH-24 / CFH-24R High-Speed",
           "url": "/catalog-images/mid-cef-micro_2.jpg"
         }
       ]
@@ -1344,14 +1560,27 @@
       "videoUrl": "https://www.youtube.com/watch?v=POfjUsoXkKI",
       "videoScript": "DAIHAN Micro-Hematocrit Centrifuge CEF-MHT spins 24 capillary tubes at 12,000 rpm to measure red blood cell volume, alongside 4,000 rpm clinical models for 7/10/15/50 ml tubes.",
       "overviewBullets": [
-        "CEF-MHT Micro-Hematocrit: 12,000 rpm holding 24 capillary tubes for RBC hematocrit measurement",
-        "Clinical 4,000 rpm models for 7, 10, 15 & 50 ml blood/urine collection tubes"
+        "Micro-Hematocrit: CEF-MHT — 12,000 rpm (13,500×g) for 24× capillary tubes, dedicated blood hematocrit measurement",
+        "Compact Clinical: CEF-15 — 4,000 rpm (1,980×g) for 12×7/10ml or 8×15ml tubes, portable ultra-low noise design",
+        "General Clinical: CEF-50 — 4,000 rpm (2,220×g) for 6×50ml conical or 24×7ml tubes, microcomputer control",
+        "Motor & Control: Maintenance-free BLDC motors with stable speed accuracy & optional rotor configurations",
+        "Applications: Hospital/clinic diagnostics, urine/serum separation, immunology & hematocrit testing"
       ],
       "models": [
         {
-          "model": "CEF-MHT / Clinical 4,000 rpm",
-          "articleNo": "Cat. P.88–90",
-          "keySpec": "24 capillaries at 12,000 rpm / 1.5–50ml at 4,000 rpm"
+          "model": "CEF-MHT (Micro-Hematocrit)",
+          "articleNo": "CEF-MHT Series",
+          "keySpec": "12,000 rpm (13,500×g), 24 capillary tubes, BLDC motor, hematocrit & blood separation (rotor opt.)"
+        },
+        {
+          "model": "CEF-15 (Compact Clinical)",
+          "articleNo": "CEF-15 Series",
+          "keySpec": "4,000 rpm (1,980×g), 7/10ml ×12 or 15ml ×8, BLDC, ultra-low noise portable clinical centrifuge"
+        },
+        {
+          "model": "CEF-50 (50ml Clinical)",
+          "articleNo": "CEF-50 Series",
+          "keySpec": "4,000 rpm (2,220×g), 1.5~50ml (50ml ×6, 7ml ×24), BLDC, microcomputer control"
         }
       ],
       "isNew": false,
@@ -1367,12 +1596,12 @@
       "images": [
         {
           "filename": "mid-cef-clin_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "CEF-MHT Micro-Hematocrit (24-Place)",
           "url": "/catalog-images/mid-cef-clin_1.jpg"
         },
         {
           "filename": "mid-cef-clin_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "CEF-15 / CEF-50 Clinical",
           "url": "/catalog-images/mid-cef-clin_2.jpg"
         }
       ]
@@ -1386,14 +1615,37 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "General Purpose: 0.2–100 ml 16,500 rpm Hi-Speed & 1.5–500 ml 4,000 rpm Hi-Volume",
-        "Refrigerated: 18,000 rpm (0.2–100 ml), 12,000 rpm (0.2–250 ml), 4,300 rpm (250 ml) & 5,000 rpm (1,000 ml)"
+        "Ambient High-Speed / High-Volume: CEF-100H (16,500 rpm, 18,930×g, 4×100ml, 9 accel/decel profiles) & CEF-500 (4,000 rpm, 3,200×g, 4×500ml or 8×96-well plates)",
+        "Refrigerated Benchtop: CEF-100HR (18,000 rpm, 23,755×g, -20°C~+40°C, R134a) & CEF-250R (4,300 rpm, 3,582×g, -5°C~+35°C, 4×250ml or 8×96-well)",
+        "Floor-Standing Ultra-Volume: CEF-1000R (5,000 rpm, 4,100×g, -20°C~+40°C, R404a, 4×1,000ml / 6×300ml, 10 accel/decel profiles)",
+        "Smart Operation: Automatic data storage & real-time RPM/RCF conversion",
+        "Applications: Proteomics, bioprocess cell harvesting, fermentation broth separation, blood banks & water treatment"
       ],
       "models": [
         {
-          "model": "Hi-Speed & Hi-Volume Refrigerated",
-          "articleNo": "Cat. P.91–97",
-          "keySpec": "Up to 18,000 rpm or 1,000 ml bottles"
+          "model": "CEF-100H (High-Speed 100ml)",
+          "articleNo": "CEF-100H Series",
+          "keySpec": "16,500 rpm (18,930×g), 0.2~100ml (100ml ×4), ambient, BLDC, 9 accel/decel profiles"
+        },
+        {
+          "model": "CEF-100HR (Refrigerated 100ml)",
+          "articleNo": "CEF-100HR Series",
+          "keySpec": "18,000 rpm (23,755×g), 0.2~100ml (100ml ×4), -20°C~+40°C (R134a), BLDC"
+        },
+        {
+          "model": "CEF-500 (Swing-Out 500ml)",
+          "articleNo": "CEF-500 Series",
+          "keySpec": "4,000 rpm (3,200×g), 4×500ml buckets or 8×96-well plates, ambient, real-time RPM/RCF"
+        },
+        {
+          "model": "CEF-250R (Refrigerated Swing)",
+          "articleNo": "CEF-250R Series",
+          "keySpec": "4,300 rpm (3,582×g), 4×250ml buckets or 8×96-well plates, -5°C~+35°C (R134a), BLDC"
+        },
+        {
+          "model": "CEF-1000R (Floor 1,000ml)",
+          "articleNo": "CEF-1000R Series",
+          "keySpec": "5,000 rpm (4,100×g), 4×1,000ml / 4×500ml / 6×300ml, -20°C~+40°C (R404a), 10 accel/decel"
         }
       ],
       "isNew": false,
@@ -1409,12 +1661,12 @@
       "images": [
         {
           "filename": "mid-cef-refrig_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "CEF-100HR High-Speed Refrigerated",
           "url": "/catalog-images/mid-cef-refrig_1.jpg"
         },
         {
           "filename": "mid-cef-refrig_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "CEF-250R / 1000R Swing-Out",
           "url": "/catalog-images/mid-cef-refrig_2.jpg"
         }
       ]
@@ -1428,15 +1680,33 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "Max 70°C with ±0.2°C accuracy at 37°C (highest thermal accuracy) & 3-side heating zone",
-        "IG (Gravity): Natural convection prevents media drying & cross-contamination on open petri dishes",
-        "IF (Forced): Fan circulation delivers rapid 3-minute temperature recovery after door opening"
+        "Forced-Air Convection (IF / SIF): 50L, 105L, 150L — R.T.+5°C~70°C (±0.2°C at 37°C), 17-min heat-up & <3-min recovery after 30s door open",
+        "Gravity-Air Convection (IG / SIG): 32L, 50L, 105L, 150L — R.T.+5°C~70°C (±0.2°C), fanless zero-draft prevents media dry-out & spore scattering",
+        "3-Side Heating Zone (300W): Bottom + left + right heating ensures superior spatial temperature uniformity",
+        "4-Room Multi-Chamber Tower (WIM-4 / WIM-R4 / WIM-RL4): 4×125L (500L total) independent chambers (R4: 0~60°C cooling; RL4: +36W×2 lamps/room)",
+        "Controller Tiers: Standard Jog-Dial LCD (RS232C) vs Smart-Lab™ 4\" Full-Touch TFT (Fuzzy-PID, Wi-Fi WiRe™ App, USB logging)",
+        "Applications: E. coli/bacteria mass culture, fungi/mold incubation, multi-temperature screening & GLP/GMP validation"
       ],
       "models": [
         {
-          "model": "ThermoStable™ IG / IF / Multi-Room",
-          "articleNo": "Cat. P.188–193",
-          "keySpec": "±0.2°C at 37°C, 3-side heating"
+          "model": "IF-50 / IF-105 / IF-150",
+          "articleNo": "IF Forced-Air Series",
+          "keySpec": "50/105/150L, R.T.+5~70°C (±0.2°C), 3-side heating + fan, 3-min recovery, Jog-Dial LCD, 2 PE shelves"
+        },
+        {
+          "model": "SIF-50 / SIF-105 / SIF-150",
+          "articleNo": "SIF Smart Forced-Air",
+          "keySpec": "50/105/150L, R.T.+5~70°C, 4\" Smart-Lab™ touchscreen, Fuzzy-PID, WiRe™ Wi-Fi App, USB data logging"
+        },
+        {
+          "model": "IG-32 / 50 / 105 / 150 (SIG Smart)",
+          "articleNo": "IG / SIG Gravity Series",
+          "keySpec": "32~150L, R.T.+5~70°C (±0.2°C), fanless gravity convection (anti-dry-out), 25-min heat-up, SIG adds Smart-Lab™"
+        },
+        {
+          "model": "WIM-4 / WIM-R4 / WIM-RL4",
+          "articleNo": "WIM 4-Room (500L)",
+          "keySpec": "4×125L independent chambers; WIM-4 (R.T.+5~70°C), WIM-R4 (0~60°C 1/4HP/room), WIM-RL4 (+2×36W lamps/room)"
         }
       ],
       "isNew": false,
@@ -1452,12 +1722,12 @@
       "images": [
         {
           "filename": "mid-inc-gp_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "ThermoStable™ IG / IF (3-Side Heating)",
           "url": "/catalog-images/mid-inc-gp_1.jpg"
         },
         {
           "filename": "mid-inc-gp_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "SIF Smart-Lab™ Touch Incubator",
           "url": "/catalog-images/mid-inc-gp_2.jpg"
         }
       ]
@@ -1471,14 +1741,42 @@
       "videoUrl": "https://www.youtube.com/watch?v=61tE82qJdwc",
       "videoScript": "DAIHAN Mini CO2 Incubator (20L) and Low Temperature BOD Incubator maintain exact CO2 or 20°C cooled environments for cell culture and water-quality BOD testing.",
       "overviewBullets": [
-        "20L Mini CO2 Incubator & Shaking Incubators (Benchtop, Front-Door, Top-Door, Multi-Stack)",
-        "Low-Temp BOD Incubators with cooling compressors to hold strict 20°C even in warm summer labs"
+        "Personal Mini Peltier Series (20L, <20dB): IC-20 / ICS-20 (4~45°C, 0~10% CO2 Dual-NDIR) & IR-20 / IRS-20 (4~45°C, 2-step 37°C→4°C hold); attachable SHK2.ODI orbital shaker",
+        "Air-Jacketed CO2 Incubators: ICA-100 (101L) & ICA-150 (150L) — R.T.+5~50°C (±0.1°C), 0~20% CO2 NDIR, 254nm UV + 0.3µm HEPA (99.97%), seamless #304 STS",
+        "Low-Temp B.O.D Incubators (IR / SIR): 150L, 250L, 420L, 700L — 0°C~60°C (±0.2°C), R-404A compressor, inner glass door, 3 wire shelves",
+        "Shaking Incubators: IS-20/20R (101L benchtop), IS-30/30R (127L front-door), IS-10/10R/10RL (229L top-door) & WIS-ML02/ML04 (2/4-stack) — 30~250 rpm, 25mm orbit",
+        "Applications: Mammalian/stem cell culture, E. coli/protein expression, 20°C BOD water testing & yeast culture"
       ],
       "models": [
         {
-          "model": "Mini CO2 / BOD / Shaking Incubators",
-          "articleNo": "Cat. P.185–203",
-          "keySpec": "CO2, 20°C BOD & refrigerated shaking"
+          "model": "IC-20 / ICS-20 (Mini CO2)",
+          "articleNo": "IC-20 / ICS-20",
+          "keySpec": "20L ABS chamber, 4~45°C (±0.2°C), 0~10% CO2 (Dual NDIR), Peltier (<20dB); ICS-20 incl. SHK2.ODI shaker"
+        },
+        {
+          "model": "ICA-100 / ICA-150 (Air-Jacket CO2)",
+          "articleNo": "ICA-100 / ICA-150",
+          "keySpec": "101L / 150L seamless STS #304, R.T.+5~50°C, 0~20% CO2 NDIR, 254nm UV + 0.3µm HEPA, 10-step/999-cycle"
+        },
+        {
+          "model": "IR-20 / IRS-20 (Mini Low-Temp)",
+          "articleNo": "IR-20 / IRS-20",
+          "keySpec": "20L, 4~45°C Peltier, 2-step auto (37°C culture → 4°C storage); IRS-20 incl. SHK2.ODI orbital shaker"
+        },
+        {
+          "model": "IR / SIR-150, 250, 420, 700 (BOD)",
+          "articleNo": "IR / SIR Series",
+          "keySpec": "150~700L, 0~60°C (±0.2°C), R-404A forced-air, 3 PE shelves (48kg); SIR adds 4\" Smart-Lab™ WiRe™ touch"
+        },
+        {
+          "model": "IS-20/20R, IS-30/30R, IS-10/10R/10RL",
+          "articleNo": "IS Shaking Series",
+          "keySpec": "101L / 127L / 229L, +5~60°C (R: 10~60°C R-404A), 30~250 rpm (25mm), Universal Platform, door-open stop"
+        },
+        {
+          "model": "WIS-ML02 / WIS-ML04 (Multi-Stack)",
+          "articleNo": "WIS-ML Series",
+          "keySpec": "2-stack / 4-stack Universal Platforms, 10~60°C (±0.2°C), 30~250 rpm, 1/2 or 3/4 HP compressor, RS232C"
         }
       ],
       "isNew": false,
@@ -1494,12 +1792,12 @@
       "images": [
         {
           "filename": "mid-inc-co2_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "IC-20 / ICS-20 Mini CO2 Incubator",
           "url": "/catalog-images/mid-inc-co2_1.jpg"
         },
         {
           "filename": "mid-inc-co2_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "ICA-100 / 150 & IR/SIR BOD",
           "url": "/catalog-images/mid-inc-co2_2.jpg"
         }
       ]
@@ -1513,14 +1811,33 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "STH-E / STH / THC: -20°C ~ +80°C stability & environmental testing with Smart-Lab™ WiRe™ control",
-        "Plant Growth Chambers: Programmable temp, up to 95% RH & 15,000 lux sunrise/sunset lighting"
+        "STH-E (Economy Smart, Plain Door): 155/305/420/800L, -20°C~+80°C (±0.3°C), 30~95% RH (±2%), external 10L HDPE water bottle",
+        "STH (Standard Smart, Viewing Window): 155/305/420/800L, -20°C~+100°C (±0.3°C), 30~98% RH (±2%), sliding 21L auto-supplement tank",
+        "THC (Ultra-Low Temp Precision): 155/400/800L, -40°C~+100°C dual compressor, 30~98% RH, 22L auto-tank + water recirculation + cable port",
+        "Smart Plant Growth Chambers (GC-450 / GC-1000): 432L (12,000 Lux, 14×55W lamps) & 864L (15,000 Lux, 28×55W lamps), 10~60°C, 30~95% RH, Lux meter incl.",
+        "Controller: 7\" Full-Touch TFT Smart-Lab™ controller with WiRe™ mobile remote monitoring & CFC-Free R-404A refrigeration",
+        "Applications: ICH stability/reliability testing, -40°C extreme environmental stress, plant tissue culture & smart-farm simulation"
       ],
       "models": [
         {
-          "model": "STH-E / STH / THC / Plant Growth",
-          "articleNo": "Cat. P.194–199",
-          "keySpec": "-20~+80°C Humidity & 15,000 lux Plant Growth"
+          "model": "STH-E155 / E305 / E420 / E800",
+          "articleNo": "STH-E Series",
+          "keySpec": "155~800L, -20~+80°C (±0.3°C), 30~95% RH, plain outer + glass inner door, external 10L HDPE bottle, 7\" touch"
+        },
+        {
+          "model": "STH-155 / 305 / 420 / 800",
+          "articleNo": "STH Series",
+          "keySpec": "155~800L, -20~+100°C (±0.3°C), 30~98% RH, anti-condensation viewing window, internal 21L auto-tank, WiRe™"
+        },
+        {
+          "model": "THC-155 / THC-400 / THC-800",
+          "articleNo": "THC Series",
+          "keySpec": "155/400/800L, -40~+100°C (dual compressor), 30~98% RH, 22L auto-tank + recirculation, cable port, E-stop"
+        },
+        {
+          "model": "GC-450 / GC-1000 (Plant Growth)",
+          "articleNo": "GC-450 / GC-1000",
+          "keySpec": "432L (0~12,000 Lux, 14×55W) / 864L (0~15,000 Lux, 28×55W), 10~60°C, 30~95% RH, 7\" touch + Lux meter"
         }
       ],
       "isNew": true,
@@ -1536,12 +1853,12 @@
       "images": [
         {
           "filename": "mid-inc-sth_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "STH / STH-E Smart Temp/Humidity",
           "url": "/catalog-images/mid-inc-sth_1.jpg"
         },
         {
           "filename": "mid-inc-sth_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "GC-450 / GC-1000 Plant Growth",
           "url": "/catalog-images/mid-inc-sth_2.jpg"
         }
       ]
@@ -1555,15 +1872,38 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "33L Manual Silica Gel & Auto-Dry (DeADLL/LH, ~25% RH) + 33L UV-Amber (DeADLL.UV, ≤520nm)",
-        "207–604L Aluminum Auto-Dry (15–60% RH, 20kg/shelf, casters)",
-        "Gas-Exchangeable N2/Ar (DeBG2, DeBG1K, DeSS, DeWS 640L, 4-room DeW4S 604L) & -1 Torr Vacuum (DeVS/VM/VL/VLH)"
+        "Manual General Purpose (33L): DeLL (Short 450×330×350mm) & DeLH (Tall 330×330×480mm) — ABS frame, 3mm PMMA, silica gel tray (~30~40% RH)",
+        "Auto-Dry Compact (33L) & UV-Amber: DeADLL / DeADLH (~25% RH, 3W continuous solid silica-gel regeneration) & .UV Amber PMMA (<520nm UV block)",
+        "Large Auto-Dry Cabinets: 207L / 320L / 604L (Analog DeADA / Digital DeADD) — 15~60% RH digital control, Al frame, 5mm PMMA, 20kg/shelf SUS, casters",
+        "Gas Exchange (N2/Ar Purge): DeBG2 (164L), DeBG1K (207L), DeSS (320L), DeWS (640L), DeW4S (604L 4-Room) — 1~5% RH via Ø6mm one-touch gas valves",
+        "Vacuum PMMA Desiccators (-1 Torr / 133 Pa): DeVS (7L), DeVM (9.2L), DeVL (12L), DeVLH (30L) — 20~30mm thick PMMA, Ø8mm dual valves & 0~1 bar gauge",
+        "Applications: Reagents, optical lenses, semiconductors/wafers, Li-ion battery materials, UV-sensitive dyes & resin degassing"
       ],
       "models": [
         {
-          "model": "DeADLL / DeW4S / DeVLH",
-          "articleNo": "Cat. P.100–102",
-          "keySpec": "7L–640L Auto-Dry, UV, N2-Purge & Vacuum"
+          "model": "DeLL / DeLH (Manual 33L)",
+          "articleNo": "DeLL / DeLH",
+          "keySpec": "33L Short/Tall, ABS frame, 3mm PMMA, silica gel tray, digital thermo-hygrometer (2kg/shelf)"
+        },
+        {
+          "model": "DeADLL / DeADLH (+ .UV Amber)",
+          "articleNo": "DeAD 33L Series",
+          "keySpec": "33L Auto-Dry (~25% RH, 3W heater regen); .UV models use 3mm Amber PMMA blocking ≤520nm UV"
+        },
+        {
+          "model": "DeAD-207 / 320 / 604L (Large)",
+          "articleNo": "DeADA / DeADD Series",
+          "keySpec": "207/320/604L, 15~60% RH (Digital), Al frame, 5mm PMMA, STS shelves (20kg/ea), casters"
+        },
+        {
+          "model": "DeBG2 / BG1K / SS / WS / W4S",
+          "articleNo": "Gas-Purge Series",
+          "keySpec": "164~640L (W4S = 4-room 604L), N2/Ar Ø6mm purge valves (1~5% RH), Al frame, 5mm PMMA, 20kg/shelf"
+        },
+        {
+          "model": "DeVS / DeVM / DeVL / DeVLH",
+          "articleNo": "Vacuum 7~30L",
+          "keySpec": "7 / 9.2 / 12 / 30L, 20~30mm thick PMMA, -1 Torr (133 Pa), Ø8mm dual vacuum valves & dial gauge"
         }
       ],
       "isNew": false,
@@ -1579,12 +1919,12 @@
       "images": [
         {
           "filename": "mid-dessica_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "DeLL / DeLH / DeADLL PMMA Desiccator",
           "url": "/catalog-images/mid-dessica_1.jpg"
         },
         {
           "filename": "mid-dessica_1.jpg",
-          "label": "Catalog Photo 2",
+          "label": "Large Auto-Dry / Gas-Purge Cabinet",
           "url": "/catalog-images/mid-dessica_1.jpg"
         }
       ]
@@ -1598,20 +1938,33 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "ON/SON (Gravity, ~230°C, 8–12m recovery, ±0.5°C/±1.2°C) vs OF/SOF (Forced, ~250°C, 6–8m, ±0.3°C/±1.0°C)",
-        "3-side heating zone, double-latch door lock, '-W' viewing window & Smart-Lab™ 4\" touch + WiRe™ app",
-        "WOC-560/800 Clean Ovens (HEPA-H13, 60–250°C) & OV/SOV-20/30/70 Vacuum Ovens (10–750 mmHg, N2 purge)"
+        "Forced-Air Ovens (OF / SOF, 50~305L): R.T.~250°C, 3-side heating zone, ±0.3°C fluctuation / ±1.0°C variation, 6~8 min recovery after 30s door open",
+        "Gravity-Air Ovens (ON / SON, 32~155L): R.T.~230°C, 3-side heating zone, ±0.5°C fluctuation / ±1.2°C variation, fanless prevents powder blow-off",
+        "Viewing Window (-W) & Smart (-S) Tiers: -W models add tempered glass window; SOF/SON/SOV add 4\" Smart-Lab™ Touch, Fuzzy-PID, WiRe™ App & USB logging",
+        "Clean Air Ovens (WOC-560 / WOC-800): 560L / 800L, 60~250°C (±1.0°C) with HEPA-H13 filtration for semiconductor, pharma & electronics",
+        "Gas-Exchange Vacuum Ovens (OV / SOV, 20/30/70L): R.T.+10~200°C, 10~750 mmHg, inert gas purge, 2 aluminum shelves & dual glass+PC safety window",
+        "Certifications: UL, CUL, CE & 3-Year Warranty across core oven lines"
       ],
       "models": [
         {
-          "model": "ON / SON / OF / SOF (32~305L)",
-          "articleNo": "Cat. P.234–241",
-          "keySpec": "230°C/250°C, 3-side heating, double latch"
+          "model": "OF / SOF-50, 105, 155, 305 (+W)",
+          "articleNo": "OF / SOF Series",
+          "keySpec": "50~305L, R.T.~250°C forced-air, 3-side heating, 6~8 min recovery, ±0.3°C; SOF adds 4\" Smart-Lab™ WiRe™"
         },
         {
-          "model": "WOC-560 / WOC-800 / OV/SOV-20/30/70",
-          "articleNo": "Cat. P.242–245",
-          "keySpec": "HEPA-H13 Cleanroom & Vacuum Gas-Exchange"
+          "model": "ON / SON-32, 50, 105, 155 (+W)",
+          "articleNo": "ON / SON Series",
+          "keySpec": "32~155L, R.T.~230°C gravity-air, 3-side heating, 8~12 min recovery, ±0.5°C; SON adds 4\" Smart-Lab™"
+        },
+        {
+          "model": "WOC-560 / WOC-800 (Clean Air)",
+          "articleNo": "WOC-560 / 800",
+          "keySpec": "560L / 800L, 60~250°C (±1.0°C), HEPA-H13 clean air convection, Jog-Shuttle Digital Fuzzy, locking mode"
+        },
+        {
+          "model": "OV / SOV-20, 30, 70 (Vacuum)",
+          "articleNo": "OV / SOV Series",
+          "keySpec": "20/30/70L, R.T.+10~200°C, 10~750 mmHg, inert gas exchange, 2 Al shelves, dual glass+PC safety window"
         }
       ],
       "isNew": true,
@@ -1627,12 +1980,12 @@
       "images": [
         {
           "filename": "mid-ovens_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "SOF Smart Forced-Air Oven (250°C)",
           "url": "/catalog-images/mid-ovens_1.jpg"
         },
         {
           "filename": "mid-ovens_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "OV / SOV Gas-Exchange Vacuum Oven",
           "url": "/catalog-images/mid-ovens_2.jpg"
         }
       ]
@@ -1646,20 +1999,27 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "DRYG-105/155 (Gravity) & DRYF-105/155 (Forced): 50–90°C (±1.0°C), 30-min heat-up, 304 STS, viewing window",
-        "105L benchtop (no casters, 1,100–1,150W) vs 155L with 4 casters (1,200–1,300W)",
-        "DRYL-39 Labware Dryer: 1.5kW blower + MERV pre-filter blowing air up 39 pegs (Glass 75°C / Plastic 50°C / Ambient)"
+        "Multi-Purpose Drying Chambers (DRYG / DRYF): 105L & 155L, 50°C~90°C (±1.0°C accuracy, ±1.5°C uniformity), STS304 chamber & 2 wire shelves",
+        "DRYG (Gravity) vs DRYF (Forced): DRYG is fanless for light powders; DRYF uses circulation fan (30-min heat-up to 90°C) for fast wet glassware drying",
+        "39-Peg Labware Dryer (DRYL-39): 1.5kW heating blower with 39 STS pegs in 4 sizes for narrow-neck flasks, cylinders & test tubes",
+        "Hygienic Air Filtration & Modes (DRYL-39): MERV pre-filter (1 installed + 2 spares) + 3 modes: Glass (75°C), Plastic (50°C) & Ambient; 1~120m / 8h timer",
+        "Applications: Glassware/plasticware drying, light powder conditioning, curing, pre-heating & aging"
       ],
       "models": [
         {
-          "model": "DRYG-105/155 & DRYF-105/155",
-          "articleNo": "Cat. P.105",
-          "keySpec": "50–90°C, 304 STS chamber"
+          "model": "DRYG-105 / DRYG-155 (Gravity)",
+          "articleNo": "DRYG-105 / 155",
+          "keySpec": "105L / 155L, 50~90°C (±1.0°C), fanless gravity air, 1,100 / 1,200W, STS304, 155L has 4 casters"
         },
         {
-          "model": "DRYL-39",
-          "articleNo": "Cat. P.106",
-          "keySpec": "39 pegs in 4 sizes, 3 temp modes, MERV filter"
+          "model": "DRYF-105 / DRYF-155 (Forced)",
+          "articleNo": "DRYF-105 / 155",
+          "keySpec": "105L / 155L, 50~90°C (±1.0°C), forced-air fan (30m to 90°C), 1,150 / 1,300W, 99h59m timer"
+        },
+        {
+          "model": "DRYL-39 (39-Peg Labware Dryer)",
+          "articleNo": "DRYL-39 Series",
+          "keySpec": "39 STS pegs (4 sizes), blown filtered air (1+2 MERV pre-filters), 75°C Glass / 50°C Plastic / Ambient, 1.5kW"
         }
       ],
       "isNew": false,
@@ -1675,12 +2035,12 @@
       "images": [
         {
           "filename": "mid-dryers_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "DRYG / DRYF Drying Chamber (90°C)",
           "url": "/catalog-images/mid-dryers_1.jpg"
         },
         {
           "filename": "mid-dryers_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "DRYL-39 39-Peg Labware Dryer",
           "url": "/catalog-images/mid-dryers_2.jpg"
         }
       ]
@@ -1694,20 +2054,42 @@
       "videoUrl": "https://www.youtube.com/watch?v=-ikgaR4tDLI",
       "videoScript": "Compare WB (6–22L), WCB internal/external circulation (±0.2°C, 5 L/min), WCB-11H/22H immersion heads, 250°C WHB oil baths (50mm ceramic fiber), WEB-4/6/8 extraction baths, and SB-18/30/45 shaking baths.",
       "overviewBullets": [
-        "WB-6/11/22 (±1.0°C) vs WCB-6/11/22 (5 L/min pump, ±0.2°C) vs WCB-11H/22H immersion heads",
-        "WHB-6/11/22 Oil Baths: Up to 250°C, 50mm ceramic fiber insulation & drain valves on all sizes",
-        "WEB-4/6/8 Extraction (Soxhlet/COD, concentric rings) & SB-18/30/45 Shaking (20–250 rpm, up to 2L flasks)"
+        "General & Internal Circulation Water Baths: WB (6/11/22L, ±1.0°C uniformity) & WCB (6/11/22L, ±0.2°C uniformity, 5 L/min internal/external pump + low-water cut-off)",
+        "Immersion Circulator Head: WCB-11H / WCB-22H (R.T.+5~100°C, 5 L/min) — clamp onto any existing tank for cost-effective circulation",
+        "High-Temp Oil Bath (WHB-6/11/22): R.T.+5~250°C (±1.5°C), 50mm ceramic fiber insulation, drain valve standard on all sizes",
+        "Extraction & Shaking Baths: WEB-4/6/8 (4/6/8-place concentric ring covers for Soxhlet/COD, 250~500ml flasks) & SB-18/30/45 (20~250 rpm reciprocating, up to 2L flasks)",
+        "Standard Features: STS304 bath, flat lid (optional dome lid), Digital Fuzzy Jog-Shuttle LCD, ±10.0°C user calibration & 3-Year Warranty"
       ],
       "models": [
         {
-          "model": "WB / WCB / WCB-H / WHB (6~22L)",
-          "articleNo": "Cat. P.48–51",
-          "keySpec": "100°C Water & 250°C Oil Baths"
+          "model": "WB-6 / WB-11 / WB-22",
+          "articleNo": "WB Series",
+          "keySpec": "6/11/22L, R.T.+5~100°C (±0.1°C), natural convection, 800W~2kW, STS flat lid incl., drain on 22L"
         },
         {
-          "model": "WEB-4/6/8 & SB-18/30/45 & WVB-30",
-          "articleNo": "Cat. P.52–55",
-          "keySpec": "Extraction, Shaking & 5-Viscometer Bath"
+          "model": "WCB-6 / WCB-11 / WCB-22",
+          "articleNo": "WCB Series",
+          "keySpec": "6/11/22L, R.T.+5~100°C (±0.1°C, ±0.2°C unif.), 5 L/min internal/external pump, low-level auto-stop"
+        },
+        {
+          "model": "WCB-11H / WCB-22H (Heads)",
+          "articleNo": "WCB-H Series",
+          "keySpec": "11L / 22L immersion circulator head, R.T.+5~100°C, 5 L/min, 1kW / 2kW, low-water protection"
+        },
+        {
+          "model": "WHB-6 / WHB-11 / WHB-22 (Oil)",
+          "articleNo": "WHB Oil Series",
+          "keySpec": "6/11/22L, R.T.+5~250°C (±1.5°C), 50mm ceramic fiber insulation, 1.5~2.5kW, drain valve standard"
+        },
+        {
+          "model": "WEB-4 / WEB-6 / WEB-8",
+          "articleNo": "WEB Extraction",
+          "keySpec": "4/6/8-place concentric ring cover sets + holding frame, R.T.+5~100°C (±0.2°C), 250~500ml flasks"
+        },
+        {
+          "model": "SB-18 / SB-30 / SB-45 (Shaking)",
+          "articleNo": "SB Shaking Series",
+          "keySpec": "18/30/45L, R.T.+5~100°C (±0.1°C), 20~250 rpm reciprocating, Universal Spring Rack (up to 2L flasks)"
         }
       ],
       "isNew": false,
@@ -1723,12 +2105,12 @@
       "images": [
         {
           "filename": "mid-wb_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "WCB Internal Circulation Water Bath",
           "url": "/catalog-images/mid-wb_1.jpg"
         },
         {
           "filename": "mid-wb_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "SB Reciprocating Shaking Water Bath",
           "url": "/catalog-images/mid-wb_2.jpg"
         }
       ]
@@ -1742,14 +2124,37 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "CHI5-30~50-30 Classical (-30°C~RT, 30 L/min) & Heavy-Duty CHI-20/30/50 (27m lift, 3.3 bar, E-stop)",
-        "CH (+5~250°C, 16 L/min), CR (-25~+150°C, 25 L/min) & CL (-35~+150°C, CFC-free)"
+        "Classical Chillers (CHI5-30 ~ CHI50-30): -30°C ~ R/T (±1°C), 5~50L filling volume, 0.55~3.75kW refrigeration, 20~30 L/min (8~12m lift), includes 0.7m & 1m insulated STS hoses",
+        "Premium High-Lift Chillers (CHI-20/30/50): -20°C ~ R/T (±0.2°C), 17/29/47L, 30 L/min @ 3.3 bar & 27m max lift, E-stop, pressure gauges & recessed ISO RC 1/2\" ports",
+        "Refrigerated/Heating Bath Circulators: CL (-35°C~+150°C) & CR (-25°C~+150°C) in 8/12/22/30L — 25 L/min (5-step, 4m lift), RS232C, R-404A & STS flat lid",
+        "High-Temp Bath Circulator (CH-8/12/22/30): R.T.+5°C~+250°C (±0.1°C), 16 L/min (5-step, 2.8m lift), external heating line circulation",
+        "Applications: Cooling 1~100L rotary evaporators, jacketed glass reactors, condensers & viscometers"
       ],
       "models": [
         {
-          "model": "CHI5-30~50-30 / CHI-20/30/50 / CH / CR / CL",
-          "articleNo": "Cat. P.56–62",
-          "keySpec": "-35°C~+250°C, up to 27m lift"
+          "model": "CHI5-30 ~ CHI50-30 (Classical)",
+          "articleNo": "CHIXX-30 Series",
+          "keySpec": "5/10/20/30/50L, -30°C~R/T (±1°C), 20~30 L/min (8~12m lift), 0.7m & 1m insulated STS hoses incl., 1~100L evap."
+        },
+        {
+          "model": "CHI-20 / CHI-30 / CHI-50 (High-Lift)",
+          "articleNo": "CHI-XX Series",
+          "keySpec": "17/29/47L, -20°C~R/T (±0.2°C), 30 L/min @ 3.3 bar, Max. 27m lift, E-stop + dual gauges (CHI-50: 3-phase 380V)"
+        },
+        {
+          "model": "CL-8 / CL-12 / CL-22 / CL-30",
+          "articleNo": "CL Series (-35°C)",
+          "keySpec": "8~30L, -35°C~+150°C (±0.1°C), 25 L/min (5-step, 4m lift), R-404A 1/2~1HP, RS232C, casters"
+        },
+        {
+          "model": "CR-8 / CR-12 / CR-22 / CR-30",
+          "articleNo": "CR Series (-25°C)",
+          "keySpec": "8~30L, -25°C~+150°C (±0.1°C), 25 L/min (5-step, 4m lift), R-404A 1/3~3/4HP, RS232C, economical"
+        },
+        {
+          "model": "CH-8 / CH-12 / CH-22 / CH-30",
+          "articleNo": "CH Series (+250°C)",
+          "keySpec": "8~30L, R.T.+5~+250°C (±0.1°C), 16 L/min (5-step, 2.8m lift), 1~2.5kW heater, flat lid & ball valve"
         }
       ],
       "isNew": false,
@@ -1765,12 +2170,12 @@
       "images": [
         {
           "filename": "mid-chiller_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "CHI-20/30/50 & CHIXX-30 Chillers",
           "url": "/catalog-images/mid-chiller_1.jpg"
         },
         {
           "filename": "mid-chiller_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "CL / CR / CH Bath Circulators",
           "url": "/catalog-images/mid-chiller_2.jpg"
         }
       ]
@@ -1784,14 +2189,22 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "10L 304 stainless bath with 2 Glass Cold Traps & CFC-free R-404A refrigeration",
-        "WCT-40 (-40°C ~ -20°C) & WCT-80 (-80°C ~ -65°C) trap corrosive vapors before vacuum pumps"
+        "Models: WCT-40 (-40°C) & WCT-80 (-80°C) Digital Precision Cold Trap Baths",
+        "Purpose (Distinct from Chillers): Installed in-line between vacuum chambers (ovens, evaporators, freeze dryers) and vacuum pumps — NOT for circulating external fluid",
+        "Vapor Condensation & Pump Protection: Freezes moisture, volatile solvents & corrosive vapors before they damage vacuum pump oil or seals",
+        "Construction: STS #304 housing with dual-wall borosilicate glass cold trap condenser",
+        "Applications: Rotary vacuum evaporator exhaust protection, vacuum drying ovens & solvent recovery"
       ],
       "models": [
         {
-          "model": "WCT-40 / WCT-80",
-          "articleNo": "Cat. P.117–119",
-          "keySpec": "10L, -40°C / -80°C, 2 Glass Traps"
+          "model": "WCT-40 (-40°C Cold Trap)",
+          "articleNo": "WCT-40 Series",
+          "keySpec": "-40°C ultra-low vapor trap, STS #304 body + dual glass trap, digital precision temp control, vacuum pump protection"
+        },
+        {
+          "model": "WCT-80 (-80°C Cold Trap)",
+          "articleNo": "WCT-80 Series",
+          "keySpec": "-80°C deep-freeze vapor trap, captures low-boiling solvents & corrosive vapors ahead of vacuum pumps"
         }
       ],
       "isNew": false,
@@ -1807,12 +2220,12 @@
       "images": [
         {
           "filename": "mid-coldtrap_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "WCT-40 (-40°C) Cold Trap Bath",
           "url": "/catalog-images/mid-coldtrap_1.jpg"
         },
         {
           "filename": "mid-coldtrap_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "WCT-80 (-80°C) Cold Trap Bath",
           "url": "/catalog-images/mid-coldtrap_2.jpg"
         }
       ]
@@ -1826,15 +2239,37 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "HB-48 (single, ~150°C, ±0.1°C at 37°C) & HB-96D (dual independent chambers)",
-        "HB-M24 (15–100°C) & HB-MR24 (0.1–100°C): 200–1,500 rpm 3mm orbital + tool-free magnet swap",
-        "HB-R48: Dual Peltier elements for silent cooling down to -5°C ~ 95°C"
+        "Static Heating Blocks: HB-48 (Single 90×120mm block) & HB-96D (Independent Dual 2-chamber with acrylic lid) — R.T.+5~150°C (±0.1°C at 37°C), molded heater & PPS insulation",
+        "Heating & High-Speed Mixing: HB-M24 (15~100°C, ±0.5°C, 200~1,500 rpm) & HB-MR24 (0.1~100°C Heating+Cooling+Mixing, 3mm orbit) with tool-free Magnetic Adhesion blocks",
+        "Peltier Heating & Cooling: HB-R48 (-5°C~95°C, ±0.1°C) with dual Peltier elements for rapid sub-zero cooling",
+        "Interchangeable Anodized Blocks: 0.2ml PCR (96-well), 0.5ml (63-hole), 1.5/2.0ml (48-hole incl.), 12/13/15mm tubes, 15ml (15-hole) & 50ml (8-hole) + BLE101 extractor",
+        "Applications: Enzyme reactions, serum inactivation, DNA denaturation, ligation & clinical sample prep"
       ],
       "models": [
         {
-          "model": "HB-48 / HB-96D / HB-M24 / HB-MR24 / HB-R48",
-          "articleNo": "Cat. P.156–159",
-          "keySpec": "-5°C~150°C, 24-hole & 90×120mm blocks"
+          "model": "HB-48 / HB-48-SET",
+          "articleNo": "HB-48 Series",
+          "keySpec": "R.T.+5~150°C (±0.1°C@37°C), 1 modular block (90×120mm), molded heater, PPS insulation, Jog-Dial LCD, 99h59m"
+        },
+        {
+          "model": "HB-96D / HB-96D-SET (Dual)",
+          "articleNo": "HB-96D Series",
+          "keySpec": "R.T.+5~150°C (±0.1°C), 2 independent heating chambers, dual controllers, acrylic lid + block pliers"
+        },
+        {
+          "model": "HB-M24 (Heat + Mix)",
+          "articleNo": "HB-M24 Series",
+          "keySpec": "15~100°C (±0.5°C), 200~1,500 rpm, tool-free magnet block swap, 24×1.5/2.0ml block incl., TFT display"
+        },
+        {
+          "model": "HB-MR24 (Heat + Cool + Mix)",
+          "articleNo": "HB-MR24 Series",
+          "keySpec": "0.1~100°C (±0.5°C), 200~1,500 rpm (3mm orbit), heating+cooling+mixing all-in-one, magnet block swap"
+        },
+        {
+          "model": "HB-R48 / HB-R48-SET (Peltier)",
+          "articleNo": "HB-R48 Series",
+          "keySpec": "-5°C~95°C (±0.1°C), dual Peltier cooling, modular 90×120mm block, acrylic lid + block pliers"
         }
       ],
       "isNew": false,
@@ -1850,12 +2285,12 @@
       "images": [
         {
           "filename": "mid-hb_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "HB-48 / HB-96D Dry Bath Blocks",
           "url": "/catalog-images/mid-hb_1.jpg"
         },
         {
           "filename": "mid-hb_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "HB-M24 / HB-MR24 / HB-R48",
           "url": "/catalog-images/mid-hb_2.jpg"
         }
       ]
@@ -1869,15 +2304,37 @@
       "videoUrl": "https://www.youtube.com/watch?v=nRmAfvJ-rzs",
       "videoScript": "DAIHAN Heating Mantles & Controllers cover 50ml–100L beakers, round flasks, and bottom-outlet reaction vessels at 450°C or 650°C, plus 3/6-place Soxhlet/Kjeldahl mantles and WHM-C10A/D controllers.",
       "overviewBullets": [
-        "Beaker, Round-Flask & Reaction Vessel Mantles (50ml–100L, 450°C Basic & 650°C Hi-Temp)",
-        "Aluminum, Fabric-Housed, Built-in Stirring (50–1,200 rpm) & Bottom Outlet-type",
-        "3 & 6-Place Multiuse Mantles + WHM-C10A (1.2kW) & WHM-C10D (2kW, 700°C) Controllers"
+        "Vessel Coverage: Beaker (100ml~10L), Round-Bottom Flask (50ml~100L), Cylindrical/Round Reaction Vessels (100ml~100L, incl. Bottom-Outlet) & 3/6-Place Extraction Mantles",
+        "Temperature & Stirring: Max. 450°C (650°C high-temp round flask up to 10L); Stirring-type models add 50~1,200 rpm magnetic stirring (L38mm octagonal bar for beaker / L25mm oval bar for flask)",
+        "Housing & Element: Acid-resistant Ni-Cr coiled heating element, non-magnetic aluminum case (≤5~6L) / powder-coated steel (≥10L), or flexible Fabric-Housed",
+        "Built-In vs Remote Control: Remote models include integrated K-type sensor for external WHM-C10A (Analog ≤1.2kW) or WHM-C10D (Digital 700°C ±1°C ≤2kW)",
+        "Applications: Soxhlet/Kjeldahl extraction, reflux, distillation, high-temp synthesis & pilot reactor heating"
       ],
       "models": [
         {
-          "model": "Mantles & WHM-C10A / WHM-C10D",
-          "articleNo": "Cat. P.160–170",
-          "keySpec": "50ml–100L, 450/650/700°C"
+          "model": "Beaker Mantles (Basic / Stir / Remote)",
+          "articleNo": "Beaker 100ml~10L",
+          "keySpec": "Max. 450°C, 80~1,400W; Built-in (100~5L, stir 50~1,200 rpm + L38mm bar), Remote (100~10L), Fabric (50ml~3L)"
+        },
+        {
+          "model": "Round Flask Mantles (450/650°C)",
+          "articleNo": "Flask 50ml~100L",
+          "keySpec": "450°C (50ml~100L) & 650°C Hi-Temp (100ml~10L); Built-in stir incl. L25mm oval bar; Fabric base/top-cover opt."
+        },
+        {
+          "model": "Reaction Vessel & Bottom-Outlet",
+          "articleNo": "Reaction 100ml~100L",
+          "keySpec": "450°C, Plain or Bottom-Outlet (hole 7.2×4cm / 12×7cm), 100ml~100L, K-type sensor integrated"
+        },
+        {
+          "model": "3 & 6-Place Extraction Mantles",
+          "articleNo": "Multi 250~1,000ml",
+          "keySpec": "Max. 450°C (720~1,440W), STS304 top + support rod (750mm) & hooks; 6-place 250/300ml has Flat vs Round options"
+        },
+        {
+          "model": "WHM-C10A / WHM-C10D Controllers",
+          "articleNo": "WHM-C10A / C10D",
+          "keySpec": "C10A: Analog 5~100% up to 1.2kW; C10D: Digital PID Jog-Shuttle up to 700°C (±1°C), 2kW, K-type, timer/lock"
         }
       ],
       "isNew": false,
@@ -1893,12 +2350,12 @@
       "images": [
         {
           "filename": "mid-mantle_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "Beaker & Flask Heating Mantles (450/650°C)",
           "url": "/catalog-images/mid-mantle_1.jpg"
         },
         {
           "filename": "mid-mantle_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "3/6-Place & WHM-C10D Controller",
           "url": "/catalog-images/mid-mantle_2.jpg"
         }
       ]
@@ -1912,15 +2369,28 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "EVA02-D29 (DIN-29/32) / EVA02-A24 (ASTM-24/40, 0.1–2L, 2.5L bath) & EVA05-D29 (3–5L, 5.5L bath)",
-        "10–300 rpm auto-reverse rotation, 10-step angle (1°–50°) & 1,600cm² condenser (23 ml/min)",
-        "195mm programmable electric lift with automatic raise on power failure"
+        "Models: EVA02-D29 (0.1~2L, DIN 29/32), EVA02-A24 (0.1~2L, ASTM 24/40) & EVA05-D29 (3~5L, DIN 29/32)",
+        "High-Efficiency Vertical Condenser: 1,600 cm² cooling surface (up to 23 ml/min evaporation rate) with grease-free PTFE + Viton O-ring sealing",
+        "Motorized Auto-Lifting (195mm): Programmable height setting, digital height display & automatic lift-up on power failure to protect samples",
+        "Precise Rotation & Immersion: 10~300 rpm with auto-reverse (CW/CCW) & 10-step immersion angle (1°~50°)",
+        "Detachable Digital Heating Bath: Up to 200°C (2.5L bath for EVA02 / 5.5L bath for EVA05) with independent digital controller",
+        "Applications: Solvent distillation, crystallization, powder drying, concentration & mixed-solvent separation"
       ],
       "models": [
         {
-          "model": "EVA02-D29 / EVA02-A24 / EVA05-D29",
-          "articleNo": "Cat. P.110–113",
-          "keySpec": "0.1–5L, DURAN glass, power-fail auto-lift"
+          "model": "EVA02-D29 (0.1~2L DIN)",
+          "articleNo": "EVA02-D29",
+          "keySpec": "0.1~2L flask (DIN 29/32), 10~300 rpm auto-reverse, 2.5L bath up to 200°C, 1,600cm² condenser, 195mm power-fail auto-lift"
+        },
+        {
+          "model": "EVA02-A24 (0.1~2L ASTM)",
+          "articleNo": "EVA02-A24",
+          "keySpec": "0.1~2L flask (ASTM 24/40), 10~300 rpm auto-reverse, 2.5L bath up to 200°C, 1,600cm² condenser, 195mm auto-lift"
+        },
+        {
+          "model": "EVA05-D29 (3~5L DIN)",
+          "articleNo": "EVA05-D29",
+          "keySpec": "3~5L DURAN flask (DIN 29/32, 3L receiving), 10~300 rpm, 5.5L bath up to 200°C, 1,600cm² condenser, 195mm auto-lift"
         }
       ],
       "isNew": true,
@@ -1936,12 +2406,12 @@
       "images": [
         {
           "filename": "mid-eva_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "EVA02-D29 / A24 Rotary Evaporator",
           "url": "/catalog-images/mid-eva_1.jpg"
         },
         {
           "filename": "mid-eva_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "EVA05-D29 (3~5L Auto-Lift)",
           "url": "/catalog-images/mid-eva_2.jpg"
         }
       ]
@@ -1955,20 +2425,37 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "WEV-1001V (Vertical) & WEV-1001L (Diagonal): 0.5–2L, 6.5L 100°C PID bath, 1,300cm² (20 ml/min)",
-        "WEV-1005 (5L, 2/4 L/h), WEV-1010 (10L, 3.2/6.5 L/h), WEV-1020 (20L, 5/11 L/h) & WEV-1050 (50L, 19 L/h, 14,500cm²)",
-        "Patented PTFE/fluorine dual seal & continuous vacuum switching valve"
+        "Benchtop Standard (WEV-1001V Vertical / WEV-1001L Diagonal): 0.5~2L flasks (incl. 0.5L + 1L), 10~180 rpm, 6.5L PID bath (100°C), 1,300 cm² condenser (20 ml/min)",
+        "Mid-to-Large Scale (WEV-1005 / 1010 / 1020): 5L / 10L / 20L flasks, 20~130 rpm, electric-lift 99°C STS bath, 2,700 / 6,500 / 11,500 cm² condensers (up to 11 L/h alcohol)",
+        "Pilot 50L Flagship (WEV-1050): 50L flask, 20~110 rpm, electric+manual lift STS bath, 14,500 cm² condenser (19 L/h)",
+        "Continuous Collection & Vacuum Seal: Patented PTFE + Fluorine rubber dual seal, vacuum switching valve for continuous draining & PTFE discharge valve",
+        "Applications: Academic/QC routine concentration, chemical synthesis & pilot-scale solvent recovery"
       ],
       "models": [
         {
           "model": "WEV-1001V / WEV-1001L",
-          "articleNo": "DH.WEV01001V / L",
-          "keySpec": "0.5–2L, Vertical or Diagonal"
+          "articleNo": "WEV-1001 Series",
+          "keySpec": "0.5~2L (1×0.5L + 1×1L incl.), 10~180 rpm, 6.5L PID bath (100°C), 1,300cm² Vertical(V) or Diagonal(L), 20 ml/min"
         },
         {
-          "model": "WEV-1005 / 1010 / 1020 / 1050",
-          "articleNo": "DH.WEV01050",
-          "keySpec": "5–50L, 2–19 L/h evaporation"
+          "model": "WEV-1005 (5L Large)",
+          "articleNo": "WEV-1005",
+          "keySpec": "5L flask, 20~130 rpm, electric-lift 99°C STS bath, 2,700cm² condenser (Water 2 L/h, Alcohol 4 L/h), vacuum switch valve"
+        },
+        {
+          "model": "WEV-1010 (10L Large)",
+          "articleNo": "WEV-1010",
+          "keySpec": "10L flask, 20~130 rpm, electric-lift 99°C STS bath, 6,500cm² condenser (Water 3.2 L/h, Alcohol 6.5 L/h)"
+        },
+        {
+          "model": "WEV-1020 (20L Large)",
+          "articleNo": "WEV-1020",
+          "keySpec": "20L flask, 20~130 rpm, electric-lift 99°C STS bath, 11,500cm² condenser (Water 5 L/h, Alcohol 11 L/h)"
+        },
+        {
+          "model": "WEV-1050 (50L Pilot)",
+          "articleNo": "WEV-1050",
+          "keySpec": "50L flask, 20~110 rpm, electric+manual lift 99°C STS bath, 14,500cm² condenser (19 L/h), PTFE discharge valve"
         }
       ],
       "isNew": false,
@@ -1984,12 +2471,12 @@
       "images": [
         {
           "filename": "mid-wev_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "WEV-1001V / 1001L Benchtop Evaporator",
           "url": "/catalog-images/mid-wev_1.jpg"
         },
         {
           "filename": "mid-wev_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "WEV-1005 ~ 1050 Pilot-Scale",
           "url": "/catalog-images/mid-wev_2.jpg"
         }
       ]
@@ -2003,20 +2490,37 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "DuoFreez™ (-95°C, Fre400–800): Independent dual freezing holds -80°C if one fails",
-        "UniFreez™ (-86°C) & Personal Fre25/80-86/80-86U: Single inverter (~20% saving), Filter-Free & Vacuum Breaker",
-        "Fre400–800-B45 (-45°C) & WLF-320/420/620 (-35°C) Bio Freezers"
+        "-95°C DuoFreez™ (Fre400/500-E95/B95 & Fre700/800-E90/B90): 393/503/714/812L — Independent Dual Freezing System (if 1 fails, the other holds -80°C!)",
+        "-86°C UniFreez™ (Fre400~800-E86/B86/E80/B80): 393~812L — Single high-efficiency VSD Inverter Compressor (~20% energy saving) & 4 or 5 inner doors",
+        "Personal Compact -86°C & -45°C: Fre25-86 (25L), Fre80-86 / Fre80-86U (82L Upright / Under-Bench, UL/CUL/GD) & Fre400~800-B45 (-45°C~-15°C w/ built-in recorder)",
+        "-35°C Bio Freezer (WLF-320 / 420 / 620): 330/420/600L (-35°C~-15°C), triple inner doors, fast-freezing creates micro-ice crystals protecting cell membranes",
+        "Smart-Lab™ & Safety: 7\" touchscreen + WiRe™ App, CFC-free mixed gas, Filter-Free condenser, Automatic Vacuum Breaker & Medical (-B) built-in chart recorder"
       ],
       "models": [
         {
-          "model": "DuoFreez Fre400~800-E95/B95 & UniFreez E86/B86",
-          "articleNo": "393–812L",
-          "keySpec": "-95°C Dual vs -86°C Single Inverter"
+          "model": "Fre400/500/700/800-E95 (B95)",
+          "articleNo": "DuoFreez™ -95°C",
+          "keySpec": "393/503/714/812L, -95°C (-90°C on 700/800), Dual Backup Compressor (holds -80°C on failure), 7\" touch, -B has recorder"
         },
         {
-          "model": "Fre25-86 / Fre80-86U / B45 / WLF-320~620",
-          "articleNo": "25–600L",
-          "keySpec": "Personal ULT & -35°C Bio Freezers"
+          "model": "Fre400/500/700/800-E86 (B86)",
+          "articleNo": "UniFreez™ -86°C",
+          "keySpec": "393/503/714/812L, -86°C (-80°C on 700/800), Inverter (~20% energy save), filter-free, auto vacuum breaker"
+        },
+        {
+          "model": "Fre25-86 / Fre80-86 / Fre80-86U",
+          "articleNo": "Personal -86°C",
+          "keySpec": "25L / 82L (Upright or Under-Bench U), -86°C~-65°C, CE/UL/CUL/GD certified, CFC-free"
+        },
+        {
+          "model": "Fre400/500/700/800-B45",
+          "articleNo": "UniFreez™ -45°C",
+          "keySpec": "393/503/714/812L, -45°C~-15°C, built-in chart recorder + auto vacuum breaker standard"
+        },
+        {
+          "model": "WLF-320 / WLF-420 / WLF-620",
+          "articleNo": "WLF -35°C Bio",
+          "keySpec": "330 / 420 / 600L, -35°C~-15°C, Digital Fuzzy Jog-Shuttle, fast freezing, triple inner doors, R-404A"
         }
       ],
       "isNew": false,
@@ -2032,12 +2536,12 @@
       "images": [
         {
           "filename": "mid-ult_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "DuoFreez™ (-95°C Dual Compressor)",
           "url": "/catalog-images/mid-ult_1.jpg"
         },
         {
           "filename": "mid-ult_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "UniFreez™ (-86°C Inverter)",
           "url": "/catalog-images/mid-ult_2.jpg"
         }
       ]
@@ -2051,15 +2555,32 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "Ref.L (150–1,300L): Unique 0°C ~ 10°C general lab storage with Dual Eva-Defrost",
-        "Ref.B (Blood Bank, 2–10°C): Dual Mainboards, 7-day circular chart recorder & full drawer shelves",
-        "Ref.P (Vaccine/Pharm, 2–10°C): Dual Mainboards + mixed shelves/drawers; Ref100.P/290.P PID w/ heated glass"
+        "SMART Lab Refrigerators (Ref.L 150/300/600/1300L): Unique 0°C~10°C range, Dual Eva-Defrost, height-adjustable perforated STS shelves, 7\" Smart-Lab™ + WiRe™",
+        "SMART Blood Bank (Ref.B 150/300/600/1300L, Medical): 2°C~10°C (4°C±2°C), Dual Main Controller Boards (backup redundancy), built-in 7-day chart recorder & 100% STS drawer shelves",
+        "SMART Vaccine & Pharm (Ref.P 150/300/600/1300L, Medical): 2°C~10°C, Dual Main Controller Boards, mix of perforated & drawer shelves (600/1300L)",
+        "Compact PID Vaccine & Pharm (Ref100.P / Ref290.P, Medical): 105L benchtop / 295L floor-standing, 2°C~10°C, 60mm PU insulation, heated anti-condensation glass door, Teflon wire shelves",
+        "Safety & Warranty: CFC-free R-404A, door lock, high/low/power-fail battery alarms, 3-Year Warranty & traceability"
       ],
       "models": [
         {
-          "model": "Ref150~1300.L / .B / .P & Ref100.P / 290.P",
-          "articleNo": "Cat. P.282–285",
-          "keySpec": "0–10°C Lab & 2–10°C Medical Refrigerators"
+          "model": "Ref150.L / 300.L / 600.L / 1300.L",
+          "articleNo": "Ref.L Series (0~10°C)",
+          "keySpec": "150/280/600/1300L, 0~10°C, 7\" Smart-Lab™ WiRe™, Dual Eva-Defrost, perforated STS shelves, glass door"
+        },
+        {
+          "model": "Ref150.B / 300.B / 600.B / 1300.B",
+          "articleNo": "Ref.B Blood Bank",
+          "keySpec": "150/280/600/1300L, 2~10°C (4°C±2°C), Medicaluse, Dual Mainboard backup, built-in 7-day chart recorder, 100% STS drawers"
+        },
+        {
+          "model": "Ref150.P / 300.P / 600.P / 1300.P",
+          "articleNo": "Ref.P SMART Pharm",
+          "keySpec": "150/280/600/1300L, 2~10°C, Medicaluse, Dual Mainboard backup, 7\" Smart-Lab™, mixed STS + drawer shelves"
+        },
+        {
+          "model": "Ref100.P / Ref290.P (Compact)",
+          "articleNo": "Ref.P Standard",
+          "keySpec": "105L benchtop / 295L floor, 2~10°C, PID LED, 60mm PU insulation, heated glass door, Teflon wire shelves/basket"
         }
       ],
       "isNew": false,
@@ -2075,12 +2596,12 @@
       "images": [
         {
           "filename": "mid-ref_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "Ref.L SMART Lab Refrigerator (0~10°C)",
           "url": "/catalog-images/mid-ref_1.jpg"
         },
         {
           "filename": "mid-ref_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "Ref.B Blood Bank & Ref.P Vaccine",
           "url": "/catalog-images/mid-ref_2.jpg"
         }
       ]
@@ -2094,14 +2615,37 @@
       "videoUrl": "https://www.youtube.com/watch?v=vvK_J4Uxlz0",
       "videoScript": "DAIHAN 25 & 40 Lit Programmable Bench-top Front Door Steam Sterilizers and 47–100L Top-Loading Vertical Autoclaves deliver validated high-pressure steam sterilization.",
       "overviewBullets": [
-        "25 & 40L Programmable Bench-top Front-Door Steam Sterilizers",
-        "47–100L Top-Loading Vertical & 90L Front-Door Autoclaves"
+        "Front-Door Class-B Benchtop (Ste25.B / Ste40.B): 25L / 40L STS304 square chamber, 110~135°C (0.4~2.3 bar), pre/post-vacuum (EN13060-2), 5L auto-tank, thermal printer (1,000 cycles)",
+        "Direct-Water Medical (MCL-30V / 50V / 80V): 30/50/80L Class-B (121~134°C), direct tap-water hookup (no tank cleaning), 11 self-diagnosis functions",
+        "Floor-Standing 90L Class-B (Ste90.F): EN285 standard, built-in steam generator, water ejector vacuum (1,800 L/h), 0.3µm HEPA filter, thermal printer & motorized vertical door",
+        "Vertical Top-Loading (STE-AM / STE-ALD / STE-ALN): 47/59/79/100L, 135°C, 7\" Touch TFT, 6 modes, Ø3.0mm thick tank; ALD adds vacuum pump (240 mbar, 35 L/min) for drying",
+        "Fuzzy Vertical (MaXterile™ 47/60/80/100 & -R): Up to 132°C (±0.5°C), patented steam condensing, sliding lever door locks >80°C; -R models include thermal printer"
       ],
       "models": [
         {
-          "model": "25/40L Benchtop & 47–100L Vertical",
-          "articleNo": "Cat. P.299–304",
-          "keySpec": "Programmable steam autoclaves"
+          "model": "Ste25.B / Ste40.B (Benchtop)",
+          "articleNo": "Ste.B Class-B",
+          "keySpec": "25L / 40L square STS304, 110~135°C (2.3 bar), EN13060-2 pre/post-vacuum, 5L auto-tank, HEPA, printer"
+        },
+        {
+          "model": "MCL-30V / 50V / 80V (Direct-Water)",
+          "articleNo": "MCL-V Series",
+          "keySpec": "30/50/80L square, 121~134°C, Class-B forced vacuum dry, direct water line (no tank), 80V incl. cart"
+        },
+        {
+          "model": "Ste90.F (90L Floor Class-B)",
+          "articleNo": "Ste90.F",
+          "keySpec": "90L square STS304, 110~135°C, EN285, built-in steam generator, 1,800 L/h vacuum, 0.3µm HEPA, thermal printer"
+        },
+        {
+          "model": "STE-ALD / ALN / AM (47~100L)",
+          "articleNo": "STE Vertical 7\" Touch",
+          "keySpec": "47/59/79/100L, 135°C, 7\" TFT touchscreen, 6 modes, electronic lock; ALD/AM incl. vacuum drying"
+        },
+        {
+          "model": "MaXterile™ 47/60/80/100 (& -R)",
+          "articleNo": "MaXterile™ Series",
+          "keySpec": "47/60/80/100L, up to 132°C, Digital Fuzzy Jog-Dial, steam condenser, >80°C door lock (-R incl. printer)"
         }
       ],
       "isNew": false,
@@ -2117,12 +2661,12 @@
       "images": [
         {
           "filename": "mid-autoclave_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "Ste.B Benchtop Class-B Autoclave",
           "url": "/catalog-images/mid-autoclave_1.jpg"
         },
         {
           "filename": "mid-autoclave_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "MaXterile™ / STE-ALD Vertical",
           "url": "/catalog-images/mid-autoclave_2.jpg"
         }
       ]
@@ -2136,20 +2680,37 @@
       "videoUrl": "https://www.youtube.com/watch?v=lWUa_WqWP20",
       "videoScript": "DAIHAN Dry Heat Sterilizer SteD (17, 32, 50L) uses forced air and 3-side heating up to 230°C with one-touch 190°C/160°C cycles, 50-minute rapid cooling to 50°C, and a built-in thermal printer.",
       "overviewBullets": [
-        "SteD (17, 32, 50L): Forced air only, 3-side heating zone, up to 230°C",
-        "One-Touch Cycles (190°C 3-min / 160°C 1-hr), 50-min Rapid Cooling to 50°C & built-in thermal printer",
-        "18L Low-Temp Plasma Sterilizer for heat/moisture-sensitive endoscopes & plastics"
+        "Dry-Heat Sterilizers (SteD-17 / SteD-30 / SteD-50): 17/32/50L, R.T.+5°C~230°C (±0.1°C), 3-side heating + forced-air, fast cooling (~50 min down to 50°C), thermal printer & 3 modes (190°C 3m / 160°C 1h / Custom)",
+        "Low-Temp H2O2 Plasma (Ste020.P): 18L square chamber, 50~60°C, 50% H2O2 100ml cartridge, Quick 30m / Standard 40m / Intense 50m, 7\" touch, zero toxic residue",
+        "2-in-1 Plasma / EO Gas (MDU-30V / 50V / 80V): 30/50/80L, 40~70°C, independent H2O2 plasma (~1h) & EO gas (10~15h) piping",
+        "IR Loop & UV Sanitizers: HM-15 / HM-35 (825°C ceramic IR, 5~7s flameless loop sterilization); KRS-600T~700T (130°C dry-heat + UV-C); KRS-985/0505 & KRS-401T/402T (UV-C)",
+        "Applications: Heat-tolerant glassware/powders (SteD), heat/moisture-sensitive endoscopes & optics (Ste020.P), BSC loops (HM) & clinic sanitization"
       ],
       "models": [
         {
-          "model": "SteD-17 / SteD-32 / SteD-50",
-          "articleNo": "Cat. P.305",
-          "keySpec": "230°C Forced Air, Rapid Cooling & Printer"
+          "model": "SteD-17 / SteD-30 / SteD-50",
+          "articleNo": "SteD Dry-Heat",
+          "keySpec": "17/32/50L, R.T.+5~230°C (±0.1°C), 3-side forced-air, ~50m fast cool to 50°C, thermal printer, 2 STS shelves"
         },
         {
-          "model": "18L Plasma Sterilizer",
-          "articleNo": "Cat. P.306",
-          "keySpec": "Low-temp H2O2 vapor for endoscopes"
+          "model": "Ste020.P (18L Plasma)",
+          "articleNo": "Ste020.P",
+          "keySpec": "18L square, 50~60°C, 50% H2O2 cartridge, 30/40/50m cycles, 7\" touch, auto-interlock, zero toxic residue"
+        },
+        {
+          "model": "MDU-30V / 50V / 80V (2-in-1)",
+          "articleNo": "MDU-V Series",
+          "keySpec": "30/50/80L, 40~70°C, dual H2O2 Plasma (~1h) & EO Gas (10~15h) independent lines (80V incl. cart)"
+        },
+        {
+          "model": "HM-15 / HM-35 (IR Loop)",
+          "articleNo": "HM-15 / HM-35",
+          "keySpec": "825°C±25°C ceramic IR flameless sterilizer, 5~7s incineration, Ø15mm (loops) / Ø35mm (scissors/forceps)"
+        },
+        {
+          "model": "KRS-600T~700T / 401T~402T (UV)",
+          "articleNo": "KRS UV Series",
+          "keySpec": "UV-C 253.7nm + dry-heat (up to 130°C on 600T~700T, 25~60L; 80°C on 401T/402T, 41/70L; ambient 985/0505)"
         }
       ],
       "isNew": false,
@@ -2165,12 +2726,12 @@
       "images": [
         {
           "filename": "mid-sted_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "SteD Dry-Heat Sterilizer (230°C)",
           "url": "/catalog-images/mid-sted_1.jpg"
         },
         {
           "filename": "mid-sted_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "Ste020.P Low-Temp Plasma (60°C)",
           "url": "/catalog-images/mid-sted_2.jpg"
         }
       ]
@@ -2184,20 +2745,47 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "Semi-Micro & Analytical: Kern® ABP 100-5M / 200-5DM (0.01 mg, up to 220g, Auto Int-CAL, OLED, GLP/ISO)",
-        "Counting & Lab Scales: Kern® CKE 36K0.1 / 65K0.2 (36–65 kg, 0.1–0.2 g, 340×240mm STS plate)",
-        "Moisture Analyzers, Medical/Healthcare Scales & E1/F1 Calibration Weights"
+        "Semi-Micro 0.01 mg (Single-Cell, Auto Int-CAL): ABP.5M (135/220g, OLED, US FDA 21 CFR Part 11, USB/RS-232, opt. ionizer) & ABT (101/220g, 14mm LCD, Dosing Assist)",
+        "Analytical 0.1 mg: ADB/ADJ (compact 230×310mm, 120/210g), ACS/ACJ (metal housing, up to 320g, g↔ct 1,600ct) & ABP.4M (~2s ultra-fast stabilization, OLED, FDA Part 11)",
+        "Lab Precision 1~10 mg: PCD (1.2m remote display for fume hoods), PCB (0.85kg portable, 20h AA battery, KUP port), EWJ (4h auto-CAL, USB) & PNS/PNJ (robust Tuning Fork sensor)",
+        "General, Heavy-Duty & Pocket: EMB (0.75kg 2-key), EMB.V (4-step graphic density), 572 (12~24kg @ 0.05~0.1g die-cast metal), TGC/CM (18mm pocket) & CKE (36~65kg counting)",
+        "Moisture & Medical/Special: DAB (110g, 1mg/0.01%, 400W halogen quartz + top window, 15 methods), FOB.NL (IP67 STS HACCP), EOB (vet Hold), MBC/MPD (ISO 13485 medical)"
       ],
       "models": [
         {
-          "model": "Kern® ABP 100-5M / 200-5DM",
-          "articleNo": "KE.ABP100.5M",
-          "keySpec": "0.01 mg Semi-Micro, Auto Int-CAL"
+          "model": "Kern® ABP.5M / ABP.4M (Premium)",
+          "articleNo": "KE.ABP100~300",
+          "keySpec": "0.01mg (135/220g) & 0.1mg (120~320g), Single-Cell, Auto Int-CAL, OLED, FDA 21 Part 11, ~2s (4M), opt. ionizer"
         },
         {
-          "model": "Kern® CKE 36K0.1 / 65K0.2",
-          "articleNo": "KE.CKE.36K0.1",
-          "keySpec": "36–65 kg Counting Scale, 0.1–0.2g"
+          "model": "Kern® ABT (Semi-Micro/Analytical)",
+          "articleNo": "KE.ABT100~220",
+          "keySpec": "0.01mg (101/82g) & 0.1mg (120/220g), Single-Cell, Auto Int-CAL, RS-232, GLP/ISO, opt. density kit"
+        },
+        {
+          "model": "Kern® ADB / ADJ & ACS / ACJ (0.1mg)",
+          "articleNo": "KE.AD / KE.AC",
+          "keySpec": "ADB/ADJ (120/210g compact); ACS/ACJ (120~320g metal housing, g↔ct); J-models have Auto Int-CAL"
+        },
+        {
+          "model": "Kern® PCD / PCB / EWJ / PNS / PNJ",
+          "articleNo": "Precision 1~10mg",
+          "keySpec": "300~3,600g: PCD (1.2m fume-hood cable), PCB (AA battery), EWJ (4h Auto-CAL/USB), PNS/PNJ (Tuning Fork)"
+        },
+        {
+          "model": "Kern® EMB / 572 / CKE / TGC / CM",
+          "articleNo": "General & Heavy",
+          "keySpec": "EMB (2kg/0.01g, .V density), 572 (12~24kg/0.05g metal), CKE (36~65kg/0.1g counting), TGC/CM (pocket)"
+        },
+        {
+          "model": "Kern® DAB100.3 (Moisture Analyzer)",
+          "articleNo": "KE.DAB100.3",
+          "keySpec": "110g, 1mg (0.01% MC), 400W halogen quartz, 40~199°C, top observation window, 5 modes / 15 memories, GLP"
+        },
+        {
+          "model": "Kern® FOB.NL / EOB / MBC / MPD",
+          "articleNo": "Special & Medical",
+          "keySpec": "FOB.NL (IP67 STS 8/15kg), EOB (35/60kg vet Hold), MBC (Class III baby), MPD (ISO 13485 250kg floor)"
         }
       ],
       "isNew": true,
@@ -2213,12 +2801,12 @@
       "images": [
         {
           "filename": "mid-bal-kern_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "Kern® ACS/ACJ 0.1mg Analytical",
           "url": "/catalog-images/mid-bal-kern_1.jpg"
         },
         {
           "filename": "mid-bal-kern_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "Kern® DAB Moisture Analyzer (400W)",
           "url": "/catalog-images/mid-bal-kern_2.jpg"
         }
       ]
@@ -2232,20 +2820,47 @@
       "videoUrl": "",
       "videoScript": "",
       "overviewBullets": [
-        "0.1 mg Analytical (up to 220g/210g), 1 mg Precision (up to 620g) & 0.01 g Top-Loading (up to 6,100g)",
-        "Heavy-Duty Counting & Platform Scales (32kg–200kg) with RS232 & piece counting",
-        "1 mg Halogen Moisture Analyzer (up to 110g) for rapid % moisture determination"
+        "0.1 mg Analytical Balances (Korea): WBA-220 (Ext-CAL, 200g weight incl.) & WBA-220A (Auto Int-CAL) — 220g, EMF sensor, ≤3s stabilization, Cal. Certi & Traceability incl.",
+        "1 mg / 10 mg Precision Balances: WBA-320 / 620 / 620A (1mg, 320~620g, 4-stage anti-shock, Cal. Certi) & BALD BAL-310D/DS, 3100D/DS (1/10mg, rechargeable, DS 4-side PC shield)",
+        "High-Capacity Lab Balances (0.01~0.1 g): WBA-3200 / 6200 (3.2/6.2kg @ 0.01g, ≤3s, Cal. Certi) & BA610 / 3.1K / 6.1K (sub-scale dual display, animal/check/density, battery)",
+        "Industrial, Waterproof & Medical Scales: BAS/BAP (610g~6.1kg), T-2810K/30K (IPx2, 5,000mAh), Bah32P/60P (32~60kg @ 0.1~0.5g, 100h battery), BAB60/150 (150kg @ 1s) & BAC-M501 (200kg chair scale)",
+        "Premium Moisture Analyzer (BAL-110M): 110g, 1mg / 0.01%, Halogen + PT100 (40~199°C), German HBM load cell, 5\" color touchscreen real-time curve, 20 programs, 50 pans + 100g weight incl."
       ],
       "models": [
         {
-          "model": "DAIHAN® 0.1mg / 1mg / 0.01g Balances",
-          "articleNo": "Cat. P.16–29",
-          "keySpec": "Draft shield, internal/external CAL"
+          "model": "DAIHAN™ WBA-220 / WBA-220A (0.1mg)",
+          "articleNo": "DH.WBA0220 / 220A",
+          "keySpec": "220g, 0.1mg, EMF sensor, ≤3s, RS-232C, Cal. Certi & Traceability incl. (220: Ext + 200g wt; 220A: Auto Int-CAL)"
         },
         {
-          "model": "DAIHAN® 32–200kg Scales & 1mg Moisture",
-          "articleNo": "Cat. P.30–39",
-          "keySpec": "Counting, platform & 110g moisture"
+          "model": "DAIHAN™ WBA-320 / 620 / 620A (1mg)",
+          "articleNo": "DH.WBA0320~620A",
+          "keySpec": "320g / 620g, 1mg, EMF, glass shield, 4-stage anti-shock, Cal. Certi incl. (620A: Auto Int-CAL)"
+        },
+        {
+          "model": "DAIHAN™ BAL-310D/DS & 3100D/DS",
+          "articleNo": "DH.Bal8052~8055",
+          "keySpec": "310g (1mg) / 3,100g (10mg), rechargeable battery, RS-232C; DS models incl. 4-side PC shield w/ Ø30mm top port"
+        },
+        {
+          "model": "DAIHAN™ WBA-3200 / 6200 & BA-Series",
+          "articleNo": "DH.WBA3200 / Bal8013",
+          "keySpec": "WBA: 3.2/6.2kg @ 0.01g (Cal. Certi); BA610/3.1K/6.1K: 0.01~0.1g, dual display, animal/check/density, battery"
+        },
+        {
+          "model": "DAIHAN™ Bah32P/60P, BAH, BAB60/150",
+          "articleNo": "Bench & Platform",
+          "keySpec": "Bah32P/60P (32/60kg @ 0.1/0.5g, 100h battery), BAH15L/30L (15/30kg), BAB60/150 (60/150kg 1s STS), T-2810K/30K (IPx2)"
+        },
+        {
+          "model": "DAIHAN™ BAL-110M (Moisture Analyzer)",
+          "articleNo": "DH.Bal0110M",
+          "keySpec": "110g, 1mg (0.01%), Halogen + PT100 (40~199°C), German HBM sensor, 5\" touch real-time curve, 50 pans + 100g wt"
+        },
+        {
+          "model": "DAIHAN™ BAC-M501 (Medical Chair)",
+          "articleNo": "DH.Bal8047",
+          "keySpec": "200kg (50g), folding armrests/footrests + casters, BMI + Hold, 40h battery for hospital/rehab wards"
         }
       ],
       "isNew": true,
@@ -2261,12 +2876,12 @@
       "images": [
         {
           "filename": "mid-bal-daihan_1.jpg",
-          "label": "Catalog Photo 1",
+          "label": "DAIHAN® WBA-220A 0.1mg Analytical",
           "url": "/catalog-images/mid-bal-daihan_1.jpg"
         },
         {
           "filename": "mid-bal-daihan_2.jpg",
-          "label": "Catalog Photo 2",
+          "label": "DAIHAN® BAL-110M Moisture Analyzer",
           "url": "/catalog-images/mid-bal-daihan_2.jpg"
         }
       ]

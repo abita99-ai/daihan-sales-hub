@@ -3,37 +3,15 @@ import * as XLSX from 'xlsx';
 import { AnalyticsEvent, ProductImage } from '../types';
 
 async function imageToBlob(img: ProductImage): Promise<{ name: string; blob: Blob }> {
+  if (img.url) {
+    const res = await fetch(img.url);
+    return { name: img.filename, blob: await res.blob() };
+  }
   if (img.dataUrl) {
     const res = await fetch(img.dataUrl);
     return { name: img.filename, blob: await res.blob() };
   }
   const svgStr = img.svg || '';
-  // Render SVG to high-res PNG for universal marketing compatibility (Canva/PPT/SNS)
-  try {
-    const svgBlob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
-    const url = URL.createObjectURL(svgBlob);
-    const imageEl = new Image();
-    await new Promise<void>((resolve, reject) => {
-      imageEl.onload = () => resolve();
-      imageEl.onerror = () => reject(new Error('Image load failed'));
-      imageEl.src = url;
-    });
-    const canvas = document.createElement('canvas');
-    canvas.width = 1600;
-    canvas.height = 1040;
-    const ctx = canvas.getContext('2d');
-    if (ctx) {
-      ctx.drawImage(imageEl, 0, 0, canvas.width, canvas.height);
-      URL.revokeObjectURL(url);
-      const pngBlob = await new Promise<Blob>((resolve) =>
-        canvas.toBlob((b) => resolve(b || svgBlob), 'image/png')
-      );
-      return { name: img.filename.replace(/\.svg$/i, '.png'), blob: pngBlob };
-    }
-    URL.revokeObjectURL(url);
-  } catch {
-    // Fallback to raw SVG
-  }
   return { name: img.filename, blob: new Blob([svgStr], { type: 'image/svg+xml' }) };
 }
 
@@ -55,12 +33,12 @@ export async function downloadSingleImage(img: ProductImage): Promise<void> {
 
 export async function downloadImagesZip(seriesId: string, images: ProductImage[]): Promise<void> {
   const zip = new JSZip();
-  for (const img of images.slice(0, 4)) {
+  for (const img of images.slice(0, 2)) {
     const { name, blob } = await imageToBlob(img);
     zip.file(name, blob);
   }
   const content = await zip.generateAsync({ type: 'blob' });
-  triggerDownload(content, `${seriesId}_marketing_images.zip`);
+  triggerDownload(content, `${seriesId}_catalog_images.zip`);
 }
 
 export function exportAnalyticsToExcel(events: AnalyticsEvent[]): void {

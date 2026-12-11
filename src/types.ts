@@ -6,7 +6,7 @@ export interface UserProfile {
   id: string;
   email: string;
   fullName: string;
-  password?: string; // Local mode only
+  password?: string;
   role: UserRole;
   tier: ResellerTier;
   country: string;
@@ -22,28 +22,40 @@ export interface Category {
   sortOrder: number;
 }
 
+export interface ProductImage {
+  filename: string;
+  label: string;
+  url?: string;
+  svg?: string;
+  dataUrl?: string;
+}
+
+export interface MiddleGroup {
+  id: string;
+  categoryId: string;
+  name: string;
+  description: string;
+  images?: ProductImage[];
+}
+
 export interface ModelItem {
   model: string;
   articleNo: string;
   keySpec: string;
 }
 
-export interface ProductImage {
-  filename: string;
-  label: string;
-  svg?: string;
-  dataUrl?: string;
-}
-
 export interface FAQItem {
   id: string;
   question: string;
+  questionKo?: string;
   answer: string;
+  answerKo?: string;
 }
 
 export interface ProductSeries {
   id: string;
   categoryId: string;
+  middleGroupId?: string;
   name: string;
   tagline: string;
   videoUrl: string;
@@ -61,6 +73,11 @@ export interface Flashcard {
   term: string;
   meaning: string;
   example: string;
+  termKo?: string;
+  meaningKo?: string;
+  exampleKo?: string;
+  frontAudioUrl?: string;
+  backAudioUrl?: string;
 }
 
 export type FlashcardStatus = 'review' | 'known';

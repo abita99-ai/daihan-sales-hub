@@ -71,8 +71,8 @@
       "name": "Sterilizers (Steam & Dry Heat)",
       "description": "Benchtop/Vertical Autoclaves & SteD Dry-Heat Sterilizers",
       "sortOrder": 12,
-      "audioKrUrl": "/group-audio/voice-a-sterilizers_kr.mp3?v=26",
-      "audioEnUrl": "/group-audio/voice-a-sterilizers_en.mp3?v=26"
+      "audioKrUrl": "/group-audio/voice-a-sterilizers_kr.mp3?v=27",
+      "audioEnUrl": "/group-audio/voice-a-sterilizers_en.mp3?v=27"
     },
     {
       "id": "balances-scales",
@@ -621,8 +621,8 @@
           "url": "/catalog-images/mid-autoclave_2.jpg"
         }
       ],
-      "audioKrUrl": "/group-audio/voice-b-mid-autoclave_kr.mp3?v=26",
-      "audioEnUrl": "/group-audio/voice-b-mid-autoclave_en.mp3?v=26"
+      "audioKrUrl": "/group-audio/voice-b-mid-autoclave_kr.mp3?v=27",
+      "audioEnUrl": "/group-audio/voice-b-mid-autoclave_en.mp3?v=27"
     },
     {
       "id": "mid-sted",
@@ -641,8 +641,8 @@
           "url": "/catalog-images/mid-sted_2.jpg"
         }
       ],
-      "audioKrUrl": "/group-audio/voice-b-mid-sted_kr.mp3?v=26",
-      "audioEnUrl": "/group-audio/voice-b-mid-sted_en.mp3?v=26"
+      "audioKrUrl": "/group-audio/voice-b-mid-sted_kr.mp3?v=27",
+      "audioEnUrl": "/group-audio/voice-b-mid-sted_en.mp3?v=27"
     },
     {
       "id": "mid-bal-kern",

@@ -45,11 +45,14 @@ export const DashboardView: React.FC<Props> = ({
   const [hoverAudioKey, setHoverAudioKey] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
+  const trackBarRef = useRef<HTMLDivElement | null>(null);
+  const draggingTrackRef = useRef(false);
+
   const fmtTime = (sec: number) => {
     const s = Math.max(0, Math.floor(sec));
     const m = Math.floor(s / 60);
     const r = s % 60;
-    return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+    return `${m}:${String(r).padStart(2, '0')}`;
   };
 
   const stopGroupAudio = () => {
@@ -58,6 +61,7 @@ export const DashboardView: React.FC<Props> = ({
       audioRef.current.currentTime = 0;
       audioRef.current = null;
     }
+    draggingTrackRef.current = false;
     setActiveAudioKey(null);
     setIsAudioPlaying(false);
     setAudioTime(0);
@@ -101,22 +105,28 @@ export const DashboardView: React.FC<Props> = ({
     audio.play().catch(() => setIsAudioPlaying(false));
   };
 
-  const seekAudioTo = (sec: number) => {
+  const seekAudioExact = (sec: number) => {
     const a = audioRef.current;
     if (!a) return;
     const maxD = a.duration || audioDuration || 0;
-    const snapped = Math.max(0, Math.min(maxD, Math.round(sec / 10) * 10));
-    a.currentTime = snapped;
-    setAudioTime(snapped);
+    const clamped = Math.max(0, Math.min(maxD, sec));
+    a.currentTime = clamped;
+    setAudioTime(clamped);
   };
 
   const seekAudioBy = (delta: number) => {
     const a = audioRef.current;
     if (!a) return;
-    const maxD = a.duration || audioDuration || 0;
-    const next = Math.max(0, Math.min(maxD, (a.currentTime || 0) + delta));
-    a.currentTime = next;
-    setAudioTime(next);
+    seekAudioExact((a.currentTime || 0) + delta);
+  };
+
+  const handleBarPointer = (clientX: number) => {
+    const bar = trackBarRef.current;
+    const maxD = audioRef.current?.duration || audioDuration || 0;
+    if (!bar || maxD <= 0) return;
+    const rect = bar.getBoundingClientRect();
+    const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+    seekAudioExact(ratio * maxD);
   };
 
   const renderHoverTranscript = (btnKey: string, cues?: TranscriptCue[], langLabel?: string) => {
@@ -129,7 +139,7 @@ export const DashboardView: React.FC<Props> = ({
     return (
       <div className="pointer-events-none absolute right-0 top-full mt-2 z-50 w-[min(90vw,28rem)] rounded-2xl bg-slate-950/95 text-white border border-sky-400/40 shadow-2xl p-3.5 text-left backdrop-blur-sm">
         <div className="flex items-center justify-between text-[11px] font-bold text-sky-300 border-b border-white/10 pb-1.5 mb-2">
-          <span>{langLabel} • {anchor <= 0 ? 'Preview (00:00 ~ 00:20)' : `±10초 구간 (${fmtTime(winStart)} ~ ${fmtTime(winEnd)})`}</span>
+          <span>{langLabel} • {anchor <= 0 ? 'Preview (0:00 ~ 0:20)' : `±10초 구간 (${fmtTime(winStart)} ~ ${fmtTime(winEnd)})`}</span>
           <span className="text-slate-400">{fmtTime(anchor)}</span>
         </div>
         <div className="space-y-1.5">
@@ -162,122 +172,126 @@ export const DashboardView: React.FC<Props> = ({
   const renderHeaderAudioButtons = (
     prefix: string,
     krUrl?: string,
-    enUrl?: string,
+    enUsUrl?: string,
+    enInUrl?: string,
     krCues?: TranscriptCue[],
-    enCues?: TranscriptCue[]
+    enUsCues?: TranscriptCue[],
+    enInCues?: TranscriptCue[]
   ) => {
-    if (!krUrl && !enUrl) return null;
-    const krKey = `${prefix}-kr`;
-    const enKey = `${prefix}-en`;
-    const krActive = activeAudioKey === krKey;
-    const enActive = activeAudioKey === enKey;
-    const showScrubber = krActive || enActive;
-    const maxSec = Math.max(10, Math.ceil((audioDuration || 0) / 10) * 10);
-    const tickCount = Math.min(40, Math.max(1, Math.floor(maxSec / 10)));
+    const tracks = [
+      { key: `${prefix}-kr`, url: krUrl, cues: krCues, idle: '국문 음성', active: isAudioPlaying ? '일시정지 (KR)' : '계속재생 (KR)', badge: '국문 음성', hover: '국문 내레이션', tone: 'sky' },
+      { key: `${prefix}-us`, url: enUsUrl, cues: enUsCues, idle: 'EN · US(여)', active: isAudioPlaying ? 'Pause (US)' : 'Resume (US)', badge: 'EN • US Female', hover: 'English (US Female)', tone: 'emerald' },
+      { key: `${prefix}-in`, url: enInUrl, cues: enInCues, idle: 'EN · IN(남)', active: isAudioPlaying ? 'Pause (IN)' : 'Resume (IN)', badge: 'EN • Indian Male', hover: 'English (Indian Male)', tone: 'teal' },
+    ].filter((t) => Boolean(t.url));
+
+    if (tracks.length === 0) return null;
+    const activeTrack = tracks.find((t) => t.key === activeAudioKey) || null;
+    const progressPct = audioDuration > 0 ? Math.min(100, Math.max(0, (audioTime / audioDuration) * 100)) : 0;
+    const tickCount = audioDuration > 0 ? Math.min(36, Math.max(1, Math.floor(audioDuration / 10))) : 12;
 
     return (
       <div className="flex flex-col items-stretch sm:items-end gap-2.5 shrink-0 w-full sm:w-auto">
         <div className="flex items-center justify-end gap-2 flex-wrap">
-          {krUrl && (
-            <div
-              className="relative"
-              onMouseEnter={() => setHoverAudioKey(krKey)}
-              onMouseLeave={() => setHoverAudioKey(null)}
-            >
-              <button
-                type="button"
-                onClick={() => toggleGroupAudio(krKey, krUrl)}
-                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${
-                  krActive
-                    ? 'bg-sky-400 text-[#0f2942] border-sky-300 shadow-sm'
-                    : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
-                }`}
+          {tracks.map((tr) => {
+            const isActive = activeAudioKey === tr.key;
+            const activeCls =
+              tr.tone === 'sky'
+                ? 'bg-sky-400 text-[#0f2942] border-sky-300 shadow-sm'
+                : 'bg-emerald-400 text-[#0f2942] border-emerald-300 shadow-sm';
+            return (
+              <div
+                key={tr.key}
+                className="relative"
+                onMouseEnter={() => setHoverAudioKey(tr.key)}
+                onMouseLeave={() => setHoverAudioKey(null)}
               >
-                {krActive ? (
-                  isAudioPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />
-                ) : (
-                  <Volume2 className="w-4 h-4" />
-                )}
-                <span>{krActive ? (isAudioPlaying ? '일시정지 (KR)' : '계속재생 (KR)') : '국문 음성'}</span>
-              </button>
-              {renderHoverTranscript(krKey, krCues, '국문 내레이션')}
-            </div>
-          )}
-
-          {enUrl && (
-            <div
-              className="relative"
-              onMouseEnter={() => setHoverAudioKey(enKey)}
-              onMouseLeave={() => setHoverAudioKey(null)}
-            >
-              <button
-                type="button"
-                onClick={() => toggleGroupAudio(enKey, enUrl)}
-                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${
-                  enActive
-                    ? 'bg-emerald-400 text-[#0f2942] border-emerald-300 shadow-sm'
-                    : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
-                }`}
-              >
-                {enActive ? (
-                  isAudioPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />
-                ) : (
-                  <Volume2 className="w-4 h-4" />
-                )}
-                <span>{enActive ? (isAudioPlaying ? 'Pause (EN)' : 'Resume (EN)') : 'EN Audio'}</span>
-              </button>
-              {renderHoverTranscript(enKey, enCues, 'English (2×: US-F + IN-M)')}
-            </div>
-          )}
+                <button
+                  type="button"
+                  onClick={() => toggleGroupAudio(tr.key, tr.url)}
+                  className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${
+                    isActive ? activeCls : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+                  }`}
+                >
+                  {isActive ? (
+                    isAudioPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />
+                  ) : (
+                    <Volume2 className="w-4 h-4" />
+                  )}
+                  <span>{isActive ? tr.active : tr.idle}</span>
+                </button>
+                {renderHoverTranscript(tr.key, tr.cues, tr.hover)}
+              </div>
+            );
+          })}
         </div>
 
-        {/* 10-second step seek bar directly below speaker buttons */}
-        {showScrubber && (
-          <div className="bg-white/10 border border-white/20 rounded-xl px-3 py-2 w-full sm:w-80 space-y-1.5">
+        {/* Clickable full-range (0:00 ~ end) progress bar + 뒤로 / 앞으로 buttons */}
+        {activeTrack && (
+          <div className="bg-white/10 border border-white/20 rounded-xl px-3 py-2.5 w-full sm:w-96 space-y-2">
+            <div className="flex items-center justify-between text-[11px] font-mono text-sky-200">
+              <span className="font-sans font-bold text-white">{activeTrack.badge}</span>
+              <span>
+                현재 <strong className="text-white">{fmtTime(audioTime)}</strong> | 전체 0:00 ~ {fmtTime(audioDuration)}
+              </span>
+            </div>
+
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => seekAudioBy(-10)}
-                className="inline-flex items-center gap-0.5 px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-bold text-white transition shrink-0"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-bold text-white transition shrink-0"
                 title="10초 뒤로"
               >
-                <RotateCcw className="w-3 h-3" /> 10s
+                <RotateCcw className="w-3 h-3" /> 뒤로
               </button>
 
-              <div className="relative flex-1 flex items-center">
-                <input
-                  type="range"
-                  min={0}
-                  max={maxSec}
-                  step={10}
-                  value={Math.min(maxSec, audioTime)}
-                  onChange={(e) => seekAudioTo(Number(e.target.value))}
-                  aria-label="Audio 10-second timeline scrubber"
-                  className="w-full accent-sky-400 cursor-pointer h-1.5 relative z-10"
-                />
-                {/* 10s interval visual tick marks */}
-                <div className="pointer-events-none absolute inset-x-1 top-1/2 -translate-y-1/2 flex justify-between opacity-45">
-                  {Array.from({ length: tickCount + 1 }).map((_, idx) => (
-                    <span key={idx} className="w-px h-2 bg-white/70" />
-                  ))}
+              <div
+                ref={trackBarRef}
+                role="slider"
+                tabIndex={0}
+                aria-label="전체 음성 구간 이동 바"
+                aria-valuemin={0}
+                aria-valuemax={Math.floor(audioDuration)}
+                aria-valuenow={Math.floor(audioTime)}
+                onPointerDown={(e) => {
+                  draggingTrackRef.current = true;
+                  e.currentTarget.setPointerCapture(e.pointerId);
+                  handleBarPointer(e.clientX);
+                }}
+                onPointerMove={(e) => {
+                  if (draggingTrackRef.current) handleBarPointer(e.clientX);
+                }}
+                onPointerUp={() => {
+                  draggingTrackRef.current = false;
+                }}
+                className="relative flex-1 h-6 flex items-center cursor-pointer select-none touch-none"
+              >
+                <div className="w-full h-2.5 rounded-full bg-white/20 relative overflow-hidden">
+                  <div
+                    className={`h-full rounded-full ${activeTrack.tone === 'sky' ? 'bg-sky-400' : 'bg-emerald-400'}`}
+                    style={{ width: `${progressPct}%` }}
+                  />
+                  {/* 10s visual markers across 0:00 ~ duration */}
+                  <div className="pointer-events-none absolute inset-0 flex justify-between px-0.5 opacity-45">
+                    {Array.from({ length: tickCount + 1 }).map((_, idx) => (
+                      <span key={idx} className="w-px h-full bg-white/60" />
+                    ))}
+                  </div>
                 </div>
+                <div
+                  className="pointer-events-none absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-white shadow border-2 border-sky-500"
+                  style={{ left: `${progressPct}%` }}
+                />
               </div>
 
               <button
                 type="button"
                 onClick={() => seekAudioBy(10)}
-                className="inline-flex items-center gap-0.5 px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-bold text-white transition shrink-0"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-[11px] font-bold text-white transition shrink-0"
                 title="10초 앞으로"
               >
-                10s <RotateCw className="w-3 h-3" />
+                앞으로 <RotateCw className="w-3 h-3" />
               </button>
-            </div>
-
-            <div className="flex items-center justify-between text-[11px] font-mono text-sky-200 px-0.5">
-              <span>{krActive ? 'KR' : 'EN 2×'} • 10초 눈금</span>
-              <span>
-                {fmtTime(audioTime)} / {fmtTime(audioDuration)}
-              </span>
             </div>
           </div>
         )}
@@ -543,8 +557,10 @@ export const DashboardView: React.FC<Props> = ({
                   `top-${selectedTop.id}`,
                   selectedTop.audioKrUrl,
                   selectedTop.audioEnUrl,
+                  selectedTop.audioEnInUrl,
                   selectedTop.krCues,
-                  selectedTop.enCues
+                  selectedTop.enCues,
+                  selectedTop.enInCues
                 )}
               </div>
 
@@ -620,8 +636,10 @@ export const DashboardView: React.FC<Props> = ({
                   `mid-${selectedMid.id}`,
                   selectedMid.audioKrUrl,
                   selectedMid.audioEnUrl,
+                  selectedMid.audioEnInUrl,
                   selectedMid.krCues,
-                  selectedMid.enCues
+                  selectedMid.enCues,
+                  selectedMid.enInCues
                 )}
               </div>
 

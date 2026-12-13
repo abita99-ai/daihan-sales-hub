@@ -29,8 +29,10 @@ export interface Category {
   sortOrder: number;
   audioKrUrl?: string;
   audioEnUrl?: string;
+  audioEnInUrl?: string;
   krCues?: TranscriptCue[];
   enCues?: TranscriptCue[];
+  enInCues?: TranscriptCue[];
 }
 
 export interface ProductImage {
@@ -49,8 +51,10 @@ export interface MiddleGroup {
   images?: ProductImage[];
   audioKrUrl?: string;
   audioEnUrl?: string;
+  audioEnInUrl?: string;
   krCues?: TranscriptCue[];
   enCues?: TranscriptCue[];
+  enInCues?: TranscriptCue[];
 }
 
 export interface ModelItem {

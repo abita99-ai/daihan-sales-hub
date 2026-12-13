@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dh-sales-hub-v2.8';
+const CACHE_NAME = 'dh-sales-hub-v2.9';
 const CORE_ASSETS = ['/', '/index.html', '/manifest.webmanifest', '/icon.svg'];
 
 self.addEventListener('install', (event) => {

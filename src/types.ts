@@ -20,6 +20,8 @@ export interface Category {
   name: string;
   description: string;
   sortOrder: number;
+  audioKrUrl?: string;
+  audioEnUrl?: string;
 }
 
 export interface ProductImage {
@@ -36,6 +38,8 @@ export interface MiddleGroup {
   name: string;
   description: string;
   images?: ProductImage[];
+  audioKrUrl?: string;
+  audioEnUrl?: string;
 }
 
 export interface ModelItem {

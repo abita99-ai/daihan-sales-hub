@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ChevronRight,
@@ -7,6 +7,8 @@ import {
   PlayCircle,
   Search,
   Sparkles,
+  Volume2,
+  VolumeX,
   WifiOff,
   CheckCircle2,
 } from 'lucide-react';
@@ -33,6 +35,81 @@ export const DashboardView: React.FC<Props> = ({
   const setSelectedTopId = onChangeTopId;
   const setSelectedMidId = onChangeMidId;
   const [bannerIdx, setBannerIdx] = useState(0);
+  const [playingAudioKey, setPlayingAudioKey] = useState<string | null>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  const stopGroupAudio = () => {
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
+    }
+    setPlayingAudioKey(null);
+  };
+
+  useEffect(() => {
+    return () => stopGroupAudio();
+  }, []);
+
+  useEffect(() => {
+    stopGroupAudio();
+  }, [selectedTopId, selectedMidId]);
+
+  const toggleGroupAudio = (key: string, url?: string) => {
+    if (!url) return;
+    if (playingAudioKey === key) {
+      stopGroupAudio();
+      return;
+    }
+    stopGroupAudio();
+    const audio = new Audio(url);
+    audioRef.current = audio;
+    setPlayingAudioKey(key);
+    audio.onended = () => setPlayingAudioKey(null);
+    audio.onerror = () => setPlayingAudioKey(null);
+    audio.play().catch(() => setPlayingAudioKey(null));
+  };
+
+  const renderHeaderAudioButtons = (prefix: string, krUrl?: string, enUrl?: string) => {
+    if (!krUrl && !enUrl) return null;
+    const krKey = `${prefix}-kr`;
+    const enKey = `${prefix}-en`;
+    const krPlaying = playingAudioKey === krKey;
+    const enPlaying = playingAudioKey === enKey;
+    return (
+      <div className="flex items-center gap-2 shrink-0">
+        {krUrl && (
+          <button
+            type="button"
+            onClick={() => toggleGroupAudio(krKey, krUrl)}
+            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${
+              krPlaying
+                ? 'bg-sky-400 text-[#0f2942] border-sky-300 shadow-sm'
+                : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+            }`}
+          >
+            {krPlaying ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+            <span>{krPlaying ? '정지 (KR)' : '국문 음성'}</span>
+          </button>
+        )}
+        {enUrl && (
+          <button
+            type="button"
+            onClick={() => toggleGroupAudio(enKey, enUrl)}
+            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition ${
+              enPlaying
+                ? 'bg-emerald-400 text-[#0f2942] border-emerald-300 shadow-sm'
+                : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+            }`}
+            title="English Trainer Briefing (2× US Female + Indian Male)"
+          >
+            {enPlaying ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+            <span>{enPlaying ? 'Stop (EN)' : 'EN Audio'}</span>
+          </button>
+        )}
+      </div>
+    );
+  };
 
   const newReleases = useMemo(() => seriesList.filter((s) => s.isNew), [seriesList]);
 
@@ -282,10 +359,13 @@ export const DashboardView: React.FC<Props> = ({
                 </span>
               </div>
 
-              <div className="bg-[#0f2942] text-white rounded-2xl p-5">
-                <div className="text-xs font-bold uppercase tracking-wider text-sky-300">Step 2 • Middle Group</div>
-                <h3 className="text-xl sm:text-2xl font-bold mt-1">{selectedTop.name}</h3>
-                <p className="text-sm text-slate-200 mt-1">{selectedTop.description}</p>
+              <div className="bg-[#0f2942] text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+                <div className="min-w-0">
+                  <div className="text-xs font-bold uppercase tracking-wider text-sky-300">Step 2 • Middle Group</div>
+                  <h3 className="text-xl sm:text-2xl font-bold mt-1">{selectedTop.name}</h3>
+                  <p className="text-sm text-slate-200 mt-1">{selectedTop.description}</p>
+                </div>
+                {renderHeaderAudioButtons(`top-${selectedTop.id}`, selectedTop.audioKrUrl, selectedTop.audioEnUrl)}
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -348,12 +428,15 @@ export const DashboardView: React.FC<Props> = ({
                 </div>
               </div>
 
-              <div className="bg-gradient-to-r from-[#0f2942] to-[#1c4b75] text-white rounded-2xl p-5">
-                <div className="text-xs font-bold uppercase tracking-wider text-sky-300">
-                  Step 3 • {selectedTop.name} › {selectedMid.name}
+              <div className="bg-gradient-to-r from-[#0f2942] to-[#1c4b75] text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+                <div className="min-w-0">
+                  <div className="text-xs font-bold uppercase tracking-wider text-sky-300">
+                    Step 3 • {selectedTop.name} › {selectedMid.name}
+                  </div>
+                  <h3 className="text-xl sm:text-2xl font-bold mt-1">{selectedMid.name}</h3>
+                  <p className="text-sm text-slate-200 mt-1">{selectedMid.description}</p>
                 </div>
-                <h3 className="text-xl sm:text-2xl font-bold mt-1">{selectedMid.name}</h3>
-                <p className="text-sm text-slate-200 mt-1">{selectedMid.description}</p>
+                {renderHeaderAudioButtons(`mid-${selectedMid.id}`, selectedMid.audioKrUrl, selectedMid.audioEnUrl)}
               </div>
 
               <div className="space-y-3.5">

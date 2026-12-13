@@ -15,6 +15,13 @@ export interface UserProfile {
   createdAt: string;
 }
 
+export interface TranscriptCue {
+  start: number;
+  end: number;
+  role: 'hook' | 'section' | 'body' | 'emphasis' | 'closing';
+  text: string;
+}
+
 export interface Category {
   id: string;
   name: string;
@@ -22,6 +29,8 @@ export interface Category {
   sortOrder: number;
   audioKrUrl?: string;
   audioEnUrl?: string;
+  krCues?: TranscriptCue[];
+  enCues?: TranscriptCue[];
 }
 
 export interface ProductImage {
@@ -40,6 +49,8 @@ export interface MiddleGroup {
   images?: ProductImage[];
   audioKrUrl?: string;
   audioEnUrl?: string;
+  krCues?: TranscriptCue[];
+  enCues?: TranscriptCue[];
 }
 
 export interface ModelItem {

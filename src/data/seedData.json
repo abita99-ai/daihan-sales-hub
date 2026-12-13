@@ -71,8 +71,246 @@
       "name": "Sterilizers (Steam & Dry Heat)",
       "description": "Benchtop/Vertical Autoclaves & SteD Dry-Heat Sterilizers",
       "sortOrder": 12,
-      "audioKrUrl": "/group-audio/voice-a-sterilizers_kr.mp3?v=27",
-      "audioEnUrl": "/group-audio/voice-a-sterilizers_en.mp3?v=27"
+      "audioKrUrl": "/group-audio/voice-a-sterilizers_kr.mp3?v=28",
+      "audioEnUrl": "/group-audio/voice-a-sterilizers_en.mp3?v=28",
+      "krCues": [
+        {
+          "start": 0.0,
+          "end": 9.02,
+          "role": "hook",
+          "text": "멸균은 극단적 환경에서도 살아남는 세균 포자까지 포함해 모든 생명체를 100% 사멸시키는 공정입니다."
+        },
+        {
+          "start": 9.47,
+          "end": 18.04,
+          "role": "hook",
+          "text": "대한과학은 대상 기구의 재질과 현장에 맞춰 스팀, 건열, 그리고 저온 플라즈마 세 가지 멸균 솔루션을 제공합니다."
+        },
+        {
+          "start": 18.94,
+          "end": 23.98,
+          "role": "section",
+          "text": "첫째, 고압 가열 스팀 멸균기 오토클레이브 제품군입니다."
+        },
+        {
+          "start": 24.26,
+          "end": 35.28,
+          "role": "body",
+          "text": "밀폐 용기 내부 압력을 약 2기압, 15 psi까지 높여 물의 끓는점을 상승시키고, 121℃ 이상의 고온 증기를 세포 내부까지 침투시켜 포자까지 사멸시킵니다."
+        },
+        {
+          "start": 35.48,
+          "end": 47.53,
+          "role": "body",
+          "text": "25리터와 40리터 규격의 콤팩트한 사각 챔버 벤치탑부터 47리터~100리터 의료용 및 프리미엄 탑도어 버티칼 오토클레이브를 갖추고 있습니다."
+        },
+        {
+          "start": 47.73,
+          "end": 60.13,
+          "role": "body",
+          "text": "여기에 스탠다드 제품인 47·60·80·100리터 상부 개폐 수직형 원형 챔버 MaXterile 시리즈와 90리터 대형 바닥 거치형 전면 도어 사각 챔버 모델까지 모두 대응합니다."
+        },
+        {
+          "start": 60.68,
+          "end": 72.18,
+          "role": "emphasis",
+          "text": "핵심 포인트: 내열 유리초자나 액체 배지, 포장된 수술 기구를 빠르고 확실하게 멸균해야 한다면 스팀 오토클레이브가 1순위 선택지입니다."
+        },
+        {
+          "start": 73.28,
+          "end": 79.59,
+          "role": "section",
+          "text": "둘째, 수증기 없이 고온 건조 공기로 멸균하는 건열 멸균기 제품군입니다."
+        },
+        {
+          "start": 79.87,
+          "end": 89.54,
+          "role": "body",
+          "text": "160~180℃ 이상의 건조 공기로 단백질을 산화시켜 멸균하므로, 습기에 녹슬거나 손상되는 메스, 유리 기구, 가루 시료에 사용합니다."
+        },
+        {
+          "start": 89.74,
+          "end": 103.11,
+          "role": "body",
+          "text": "17리터·32리터·50리터 제품에 강제 송풍과 3면 가열 존을 적용해 상온+5℃~230℃에서 ±0.1℃의 뛰어난 온도 균일성과 정확도를 구현했습니다."
+        },
+        {
+          "start": 103.66,
+          "end": 114.29,
+          "role": "emphasis",
+          "text": "SteD만의 핵심 강점은 멸균 후 온도를 빠르게 낮추는 급속 냉각 시스템과 검증 기록용 열전사 프린터를 기본 내장했다는 점입니다."
+        },
+        {
+          "start": 115.39,
+          "end": 121.03,
+          "role": "section",
+          "text": "셋째, 열과 습기에 민감한 기구를 위한 저온 플라즈마 멸균기입니다."
+        },
+        {
+          "start": 121.66,
+          "end": 138.25,
+          "role": "closing",
+          "text": "진공에서 과산화수소를 기화해 플라즈마 라디칼을 발생시키며, 50~60℃ 저온 동작으로 내시경과 정밀 플라스틱 의료기기에 적합하고, 18리터 콤팩트 사각 챔버의 Ste020.P가 치과·동물병원·소방서 등 소형 병의원에 이상적입니다."
+        }
+      ],
+      "enCues": [
+        {
+          "start": 0.0,
+          "end": 10.2,
+          "role": "hook",
+          "text": "Sterilization achieves 100 percent elimination of all microorganisms, including resilient bacterial spores that survive extreme conditions."
+        },
+        {
+          "start": 10.7,
+          "end": 20.13,
+          "role": "hook",
+          "text": "Daihan Scientific provides three proven sterilization solutions tailored by material: steam, dry heat, and low-temperature plasma."
+        },
+        {
+          "start": 21.13,
+          "end": 25.16,
+          "role": "section",
+          "text": "First is our Steam Sterilizer Autoclave lineup."
+        },
+        {
+          "start": 25.46,
+          "end": 38.78,
+          "role": "body",
+          "text": "Pressurizing a sealed chamber to roughly 2 atmospheres, or 15 psi, elevates water's boiling point so superheated steam above 121°C penetrates inside cells and spores."
+        },
+        {
+          "start": 39.0,
+          "end": 49.54,
+          "role": "body",
+          "text": "The range scales from compact 25- and 40-liter square-chamber benchtop units to 47- to 100-liter medical and premium top-door vertical autoclaves."
+        },
+        {
+          "start": 49.76,
+          "end": 62.07,
+          "role": "body",
+          "text": "It also includes our standard 47-, 60-, 80-, and 100-liter circular vertical MaXterile series and the floor-standing 90-liter front-door square-chamber unit."
+        },
+        {
+          "start": 62.64,
+          "end": 72.84,
+          "role": "emphasis",
+          "text": "Key takeaway: whenever heat-tolerant glassware, liquid media, or wrapped surgical packs need rapid turnaround, start with Steam Autoclaves."
+        },
+        {
+          "start": 74.04,
+          "end": 78.39,
+          "role": "section",
+          "text": "Second is our moisture-free Dry Heat Sterilizer lineup."
+        },
+        {
+          "start": 78.69,
+          "end": 93.09,
+          "role": "body",
+          "text": "Circulating dry air at 160 to 180°C or higher oxidizes microbial proteins without steam, protecting scalpels, dental tools, glassware, and powders from rust or moisture damage."
+        },
+        {
+          "start": 93.31,
+          "end": 107.42,
+          "role": "body",
+          "text": "Offered in 17, 32, and 50 liters, forced-air circulation and a 3-side heating zone reach up to 230°C with ±0.1°C precision and high uniformity."
+        },
+        {
+          "start": 107.99,
+          "end": 116.39,
+          "role": "emphasis",
+          "text": "SteD stands out from ordinary drying ovens through its Rapid Cooling fan system and built-in thermal validation printer."
+        },
+        {
+          "start": 117.59,
+          "end": 121.5,
+          "role": "section",
+          "text": "Third is our Low-Temperature Plasma Sterilizer line."
+        },
+        {
+          "start": 122.15,
+          "end": 139.48,
+          "role": "closing",
+          "text": "Vaporizing hydrogen peroxide under vacuum at 50 to 60°C protects heat- and moisture-sensitive endoscopes and plastic devices—featuring the compact 18-liter square-chamber Ste020.P for dental, veterinary, and clinic buyers."
+        },
+        {
+          "start": 140.48,
+          "end": 151.49,
+          "role": "hook",
+          "text": "Sterilization achieves 100 percent elimination of all microorganisms, including resilient bacterial spores that survive extreme conditions."
+        },
+        {
+          "start": 151.99,
+          "end": 161.86,
+          "role": "hook",
+          "text": "Daihan Scientific provides three proven sterilization solutions tailored by material: steam, dry heat, and low-temperature plasma."
+        },
+        {
+          "start": 162.86,
+          "end": 167.25,
+          "role": "section",
+          "text": "First is our Steam Sterilizer Autoclave lineup."
+        },
+        {
+          "start": 167.55,
+          "end": 182.84,
+          "role": "body",
+          "text": "Pressurizing a sealed chamber to roughly 2 atmospheres, or 15 psi, elevates water's boiling point so superheated steam above 121°C penetrates inside cells and spores."
+        },
+        {
+          "start": 183.06,
+          "end": 195.15,
+          "role": "body",
+          "text": "The range scales from compact 25- and 40-liter square-chamber benchtop units to 47- to 100-liter medical and premium top-door vertical autoclaves."
+        },
+        {
+          "start": 195.37,
+          "end": 208.62,
+          "role": "body",
+          "text": "It also includes our standard 47-, 60-, 80-, and 100-liter circular vertical MaXterile series and the floor-standing 90-liter front-door square-chamber unit."
+        },
+        {
+          "start": 209.19,
+          "end": 220.71,
+          "role": "emphasis",
+          "text": "Key takeaway: whenever heat-tolerant glassware, liquid media, or wrapped surgical packs need rapid turnaround, start with Steam Autoclaves."
+        },
+        {
+          "start": 221.91,
+          "end": 226.62,
+          "role": "section",
+          "text": "Second is our moisture-free Dry Heat Sterilizer lineup."
+        },
+        {
+          "start": 226.92,
+          "end": 243.45,
+          "role": "body",
+          "text": "Circulating dry air at 160 to 180°C or higher oxidizes microbial proteins without steam, protecting scalpels, dental tools, glassware, and powders from rust or moisture damage."
+        },
+        {
+          "start": 243.67,
+          "end": 260.52,
+          "role": "body",
+          "text": "Offered in 17, 32, and 50 liters, forced-air circulation and a 3-side heating zone reach up to 230°C with ±0.1°C precision and high uniformity."
+        },
+        {
+          "start": 261.09,
+          "end": 271.17,
+          "role": "emphasis",
+          "text": "SteD stands out from ordinary drying ovens through its Rapid Cooling fan system and built-in thermal validation printer."
+        },
+        {
+          "start": 272.37,
+          "end": 276.76,
+          "role": "section",
+          "text": "Third is our Low-Temperature Plasma Sterilizer line."
+        },
+        {
+          "start": 277.41,
+          "end": 297.24,
+          "role": "closing",
+          "text": "Vaporizing hydrogen peroxide under vacuum at 50 to 60°C protects heat- and moisture-sensitive endoscopes and plastic devices—featuring the compact 18-liter square-chamber Ste020.P for dental, veterinary, and clinic buyers."
+        }
+      ]
     },
     {
       "id": "balances-scales",
@@ -621,8 +859,216 @@
           "url": "/catalog-images/mid-autoclave_2.jpg"
         }
       ],
-      "audioKrUrl": "/group-audio/voice-b-mid-autoclave_kr.mp3?v=27",
-      "audioEnUrl": "/group-audio/voice-b-mid-autoclave_en.mp3?v=27"
+      "audioKrUrl": "/group-audio/voice-b-mid-autoclave_kr.mp3?v=28",
+      "audioEnUrl": "/group-audio/voice-b-mid-autoclave_en.mp3?v=28",
+      "krCues": [
+        {
+          "start": 0.0,
+          "end": 5.71,
+          "role": "section",
+          "text": "첫째, MaXterile 전자동 원형 수직형 고압 스팀 멸균기 시리즈입니다."
+        },
+        {
+          "start": 5.99,
+          "end": 19.34,
+          "role": "body",
+          "text": "전자식 도어 잠금과 퍼지(Fuzzy) 제어 시스템을 적용해 47·60·80·100리터 규격, 상온+5℃~132℃, 121℃ 기준 ±0.5℃ 정밀도를 지원합니다."
+        },
+        {
+          "start": 19.54,
+          "end": 32.11,
+          "role": "body",
+          "text": "특수 증기 응축 메커니즘, 레버식 슬라이딩 도어, 조그 다이얼을 탑재했으며 80℃ 이상에서 도어 오픈 버튼이 자동 잠금되고 지연·동작 타이머와 저수위 감지, 과압 해제 밸브를 갖췄습니다."
+        },
+        {
+          "start": 32.66,
+          "end": 47.76,
+          "role": "emphasis",
+          "text": "모델 선택 포인트: 기록기형 47R·60R·80R·100R 모델은 날짜, 온도, 압력, 시간, 오류 상태를 출력해 멸균 검증이 필요한 생명공학·임상·식품 현장에 최적입니다."
+        },
+        {
+          "start": 48.86,
+          "end": 60.21,
+          "role": "section",
+          "text": "둘째, 사각 챔버 벤치탑 모델 Ste25.B(25리터)와 Ste40.B(40리터)입니다."
+        },
+        {
+          "start": 60.49,
+          "end": 71.63,
+          "role": "body",
+          "text": "110~135℃ 범위에서 부식 저항성과 작업 공간이 뛰어난 STS 사각 챔버와 내장 자동 물 저장소를 갖추어 치과 클리닉, 병원, 바이오 분야에 적합합니다."
+        },
+        {
+          "start": 71.83,
+          "end": 82.7,
+          "role": "body",
+          "text": "마이크로프로세서 컨트롤러가 선진공 공기 제거, 물 주입, 가열, 멸균, 환기, 후진공 건조, 종료 순서로 Class-B 사이클을 전자동 수행합니다."
+        },
+        {
+          "start": 83.35,
+          "end": 95.18,
+          "role": "section",
+          "text": "셋째, 47·59·79·100리터 4가지 규격의 의료형 및 프리미엄 탑도어 버티칼 오토클레이브 3종입니다."
+        },
+        {
+          "start": 95.46,
+          "end": 112.79,
+          "role": "body",
+          "text": "멸균 온도는 45~135℃이며, 먼저 진공 펌프 건조와 프린팅 리코더까지 모두 내장된 프리미엄 STE-AM(47·59·79·100)은 병원, 치과, 제약 GMP 현장에 적합합니다."
+        },
+        {
+          "start": 113.34,
+          "end": 131.6,
+          "role": "emphasis",
+          "text": "리코더가 없는 연구실 모델은 진공 펌프 유무로 나뉩니다: 기본형 STE-ALN(47N~100N)은 액체 배지와 유리초자에, 직수형 진공 건조 모델 STE-ALD(47D~100D)는 포장 파우치, 피펫 팁, 다공성 기구에 이상적입니다."
+        },
+        {
+          "start": 132.7,
+          "end": 139.47,
+          "role": "section",
+          "text": "넷째, 90리터 대형 바닥 거치형 전면 도어 사각 챔버 모델 Ste90.F입니다."
+        },
+        {
+          "start": 140.1,
+          "end": 154.62,
+          "role": "closing",
+          "text": "110~135℃ 선진공·후진공 건조, 기본 리코더, 99.97% 효율 HEPA 필터, 내장 증기 발생기와 시간당 1,800리터 워터 이젝터 진공 펌프로 대용량 자동 멸균을 수행합니다."
+        }
+      ],
+      "enCues": [
+        {
+          "start": 0.0,
+          "end": 5.86,
+          "role": "section",
+          "text": "First is Daihan Scientific's MaXterile automatic vertical autoclave series."
+        },
+        {
+          "start": 6.16,
+          "end": 21.61,
+          "role": "body",
+          "text": "Covering 47, 60, 80, and 100 liters, it runs up to 132°C with ±0.5°C accuracy at 121°C under Digital Fuzzy control."
+        },
+        {
+          "start": 21.83,
+          "end": 35.46,
+          "role": "body",
+          "text": "A patented steam condenser, lever sliding door locking automatically above 80°C, Jog-Dial control, delay and run timers, low-water detection, and overpressure safety valve are all standard."
+        },
+        {
+          "start": 36.03,
+          "end": 51.56,
+          "role": "emphasis",
+          "text": "Key selection point: Recorder R-models—47R, 60R, 80R, and 100R—print date, temperature, pressure, duration, and error status for biotech, clinical, and food validation."
+        },
+        {
+          "start": 52.76,
+          "end": 61.91,
+          "role": "section",
+          "text": "Second are our front-door square-chamber benchtop models Ste25.B at 25 liters and Ste40.B at 40 liters."
+        },
+        {
+          "start": 62.21,
+          "end": 79.89,
+          "role": "body",
+          "text": "Operating from 110 to 135°C with a corrosion-resistant stainless square chamber and internal auto-fill reservoir, they execute EN13060-2 Class-B pre-vacuum, sterilization, and post-vacuum drying automatically."
+        },
+        {
+          "start": 80.61,
+          "end": 94.03,
+          "role": "section",
+          "text": "Third are our 47-, 59-, 79-, and 100-liter medical and premium top-door vertical autoclaves from 45 to 135°C."
+        },
+        {
+          "start": 94.33,
+          "end": 106.04,
+          "role": "body",
+          "text": "Premium STE-AM47 through STE-AM100 bundle both vacuum drying and a built-in printer for dental clinics, hospitals, and strict GMP QC facilities."
+        },
+        {
+          "start": 106.61,
+          "end": 124.08,
+          "role": "emphasis",
+          "text": "Without a printer, split cleanly by vacuum drying: basic STE-ALN handles liquid media and standard glassware, whereas direct-water STE-ALD with casters and vacuum drying is built for wrapped pouches, pipette tips, and porous loads."
+        },
+        {
+          "start": 125.28,
+          "end": 130.97,
+          "role": "section",
+          "text": "Fourth is the floor-standing 90-liter front-door square-chamber Ste90.F."
+        },
+        {
+          "start": 131.62,
+          "end": 150.87,
+          "role": "closing",
+          "text": "Rated 110 to 135°C with pre- and post-vacuum drying and a standard printer, Ste90.F combines a 99.97 percent HEPA filter, built-in steam generator, and 1,800 liter-per-hour water-ejector pump for high-throughput facilities."
+        },
+        {
+          "start": 151.87,
+          "end": 157.99,
+          "role": "section",
+          "text": "First is Daihan Scientific's MaXterile automatic vertical autoclave series."
+        },
+        {
+          "start": 158.29,
+          "end": 176.67,
+          "role": "body",
+          "text": "Covering 47, 60, 80, and 100 liters, it runs up to 132°C with ±0.5°C accuracy at 121°C under Digital Fuzzy control."
+        },
+        {
+          "start": 176.89,
+          "end": 192.42,
+          "role": "body",
+          "text": "A patented steam condenser, lever sliding door locking automatically above 80°C, Jog-Dial control, delay and run timers, low-water detection, and overpressure safety valve are all standard."
+        },
+        {
+          "start": 192.99,
+          "end": 209.48,
+          "role": "emphasis",
+          "text": "Key selection point: Recorder R-models—47R, 60R, 80R, and 100R—print date, temperature, pressure, duration, and error status for biotech, clinical, and food validation."
+        },
+        {
+          "start": 210.68,
+          "end": 221.7,
+          "role": "section",
+          "text": "Second are our front-door square-chamber benchtop models Ste25.B at 25 liters and Ste40.B at 40 liters."
+        },
+        {
+          "start": 222.0,
+          "end": 241.48,
+          "role": "body",
+          "text": "Operating from 110 to 135°C with a corrosion-resistant stainless square chamber and internal auto-fill reservoir, they execute EN13060-2 Class-B pre-vacuum, sterilization, and post-vacuum drying automatically."
+        },
+        {
+          "start": 242.2,
+          "end": 256.39,
+          "role": "section",
+          "text": "Third are our 47-, 59-, 79-, and 100-liter medical and premium top-door vertical autoclaves from 45 to 135°C."
+        },
+        {
+          "start": 256.69,
+          "end": 269.91,
+          "role": "body",
+          "text": "Premium STE-AM47 through STE-AM100 bundle both vacuum drying and a built-in printer for dental clinics, hospitals, and strict GMP QC facilities."
+        },
+        {
+          "start": 270.48,
+          "end": 290.4,
+          "role": "emphasis",
+          "text": "Without a printer, split cleanly by vacuum drying: basic STE-ALN handles liquid media and standard glassware, whereas direct-water STE-ALD with casters and vacuum drying is built for wrapped pouches, pipette tips, and porous loads."
+        },
+        {
+          "start": 291.6,
+          "end": 298.13,
+          "role": "section",
+          "text": "Fourth is the floor-standing 90-liter front-door square-chamber Ste90.F."
+        },
+        {
+          "start": 298.78,
+          "end": 321.99,
+          "role": "closing",
+          "text": "Rated 110 to 135°C with pre- and post-vacuum drying and a standard printer, Ste90.F combines a 99.97 percent HEPA filter, built-in steam generator, and 1,800 liter-per-hour water-ejector pump for high-throughput facilities."
+        }
+      ]
     },
     {
       "id": "mid-sted",
@@ -641,8 +1087,120 @@
           "url": "/catalog-images/mid-sted_2.jpg"
         }
       ],
-      "audioKrUrl": "/group-audio/voice-b-mid-sted_kr.mp3?v=27",
-      "audioEnUrl": "/group-audio/voice-b-mid-sted_en.mp3?v=27"
+      "audioKrUrl": "/group-audio/voice-b-mid-sted_kr.mp3?v=28",
+      "audioEnUrl": "/group-audio/voice-b-mid-sted_en.mp3?v=28",
+      "krCues": [
+        {
+          "start": 0.0,
+          "end": 12.5,
+          "role": "section",
+          "text": "건열 멸균기 SteD 제품군은 17리터(SteD-17), 32리터(SteD-30), 50리터(SteD-50) 세 모델로 구성됩니다."
+        },
+        {
+          "start": 12.78,
+          "end": 28.22,
+          "role": "body",
+          "text": "3면 가열 존과 강제 송풍 메커니즘, 디지털 PID 및 특허 조그다이얼 제어 시스템을 결합해 최대 230℃까지 정밀한 멸균을 수행하며 치과, 병원, 생명공학용에 적합합니다."
+        },
+        {
+          "start": 28.77,
+          "end": 42.97,
+          "role": "emphasis",
+          "text": "핵심 차별 포인트: 190℃ 3분·160℃ 1시간 원터치 표준 모드, 약 50분 만에 내부를 50℃까지 낮추는 급속 냉각 팬, 그리고 열전사 프린터가 콤팩트 사각 챔버에 기본 탑재되어 있습니다."
+        },
+        {
+          "start": 44.07,
+          "end": 52.62,
+          "role": "section",
+          "text": "저온 플라즈마 멸균기 Ste020.P는 열과 습기에 민감한 금속·비금속 의료기기 및 내시경 전용 모델입니다."
+        },
+        {
+          "start": 52.9,
+          "end": 68.71,
+          "role": "body",
+          "text": "18리터 콤팩트 사각 챔버로 공간 활용도가 우수해 치과, 동물병원, 소방서 등 소형 병의원에 이상적이며, 카트리지형 50% 과산화수소 주입으로 기구 손상 없이 안전하게 멸균합니다."
+        },
+        {
+          "start": 69.26,
+          "end": 80.18,
+          "role": "closing",
+          "text": "전체 멸균 공정은 진공 형성, 과산화수소 주입, 확산, 재진공, 그리고 잔류 독성 없는 배기 순서로 30~50분 내 깔끔하게 완료됩니다."
+        }
+      ],
+      "enCues": [
+        {
+          "start": 0.0,
+          "end": 12.91,
+          "role": "section",
+          "text": "Our SteD Dry Heat Sterilizer series comprises three models: 17-liter SteD-17, 32-liter SteD-30, and 50-liter SteD-50."
+        },
+        {
+          "start": 13.21,
+          "end": 28.24,
+          "role": "body",
+          "text": "Built for dental clinics, hospitals, and biotech labs, they combine a 3-side heating zone, forced-air circulation, digital PID precision, and Jog-Dial control up to 230°C inside a compact square chamber."
+        },
+        {
+          "start": 28.81,
+          "end": 47.72,
+          "role": "emphasis",
+          "text": "Highlight three key advantages over drying ovens: quick 190°C 3-minute and 160°C 1-hour cycles, a Rapid Cooling fan dropping chamber temperature to 50°C in about 50 minutes, and an integrated thermal printer."
+        },
+        {
+          "start": 48.92,
+          "end": 57.97,
+          "role": "section",
+          "text": "Our Low-Temperature Plasma Sterilizer Ste020.P protects heat- and moisture-sensitive metal and non-metal medical instruments."
+        },
+        {
+          "start": 58.27,
+          "end": 72.91,
+          "role": "body",
+          "text": "Its compact 18-liter square chamber fits effortlessly into dental practices, veterinary clinics, and local medical offices, using cartridge-type 50 percent hydrogen peroxide injection without damaging optics or endoscopes."
+        },
+        {
+          "start": 73.48,
+          "end": 85.16,
+          "role": "closing",
+          "text": "Sterilization completes cleanly in five vacuum-safe steps: initial vacuum, hydrogen peroxide injection, diffusion, secondary vacuum, and residue-free venting."
+        },
+        {
+          "start": 86.16,
+          "end": 100.06,
+          "role": "section",
+          "text": "Our SteD Dry Heat Sterilizer series comprises three models: 17-liter SteD-17, 32-liter SteD-30, and 50-liter SteD-50."
+        },
+        {
+          "start": 100.36,
+          "end": 117.66,
+          "role": "body",
+          "text": "Built for dental clinics, hospitals, and biotech labs, they combine a 3-side heating zone, forced-air circulation, digital PID precision, and Jog-Dial control up to 230°C inside a compact square chamber."
+        },
+        {
+          "start": 118.23,
+          "end": 140.58,
+          "role": "emphasis",
+          "text": "Highlight three key advantages over drying ovens: quick 190°C 3-minute and 160°C 1-hour cycles, a Rapid Cooling fan dropping chamber temperature to 50°C in about 50 minutes, and an integrated thermal printer."
+        },
+        {
+          "start": 141.78,
+          "end": 152.34,
+          "role": "section",
+          "text": "Our Low-Temperature Plasma Sterilizer Ste020.P protects heat- and moisture-sensitive metal and non-metal medical instruments."
+        },
+        {
+          "start": 152.64,
+          "end": 168.98,
+          "role": "body",
+          "text": "Its compact 18-liter square chamber fits effortlessly into dental practices, veterinary clinics, and local medical offices, using cartridge-type 50 percent hydrogen peroxide injection without damaging optics or endoscopes."
+        },
+        {
+          "start": 169.55,
+          "end": 182.15,
+          "role": "closing",
+          "text": "Sterilization completes cleanly in five vacuum-safe steps: initial vacuum, hydrogen peroxide injection, diffusion, secondary vacuum, and residue-free venting."
+        }
+      ]
     },
     {
       "id": "mid-bal-kern",
@@ -2687,9 +3245,8 @@
       "videoScript": "DAIHAN Dry Heat Sterilizer SteD (17, 32, 50L) uses forced air and 3-side heating up to 230°C with one-touch 190°C/160°C cycles, 50-minute rapid cooling to 50°C, and a built-in thermal printer.",
       "overviewBullets": [
         "Dry-Heat Sterilizers (SteD-17 / SteD-30 / SteD-50): 17/32/50L, R.T.+5°C~230°C (±0.1°C), 3-side heating + forced-air, fast cooling (~50 min down to 50°C), thermal printer & 3 modes (190°C 3m / 160°C 1h / Custom)",
-        "Low-Temp H2O2 Plasma (Ste020.P): 18L square chamber, 50~60°C, 50% H2O2 100ml cartridge, Quick 30m / Standard 40m / Intense 50m, 7\" touch, zero toxic residue",
-        "2-in-1 Plasma / EO Gas (MDU-30V / 50V / 80V): 30/50/80L, 40~70°C, independent H2O2 plasma (~1h) & EO gas (10~15h) piping (80V incl. cart)",
-        "Applications: Heat-tolerant glassware/metal instruments/powders (SteD) & heat/moisture-sensitive endoscopes, optics and sensors (Ste020.P / MDU-V)"
+        "Low-Temp H2O2 Plasma (Ste020.P): 18L square chamber, 50~60°C, 50% H2O2 100ml cartridge, Quick 30m / Standard 40m / Intense 50m, 7\" touch, auto-interlock door, zero toxic residue",
+        "Applications: Heat-tolerant glassware/metal instruments/powders (SteD) & heat/moisture-sensitive endoscopes, optics and sensors (Ste020.P)"
       ],
       "models": [
         {
@@ -2701,11 +3258,6 @@
           "model": "Ste020.P (18L Plasma)",
           "articleNo": "Ste020.P",
           "keySpec": "18L square, 50~60°C, 50% H2O2 cartridge, 30/40/50m cycles, 7\" touch, auto-interlock, zero toxic residue"
-        },
-        {
-          "model": "MDU-30V / 50V / 80V (2-in-1)",
-          "articleNo": "MDU-V Series",
-          "keySpec": "30/50/80L, 40~70°C, dual H2O2 Plasma (~1h) & EO Gas (10~15h) independent lines (80V incl. cart)"
         }
       ],
       "isNew": false,

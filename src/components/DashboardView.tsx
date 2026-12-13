@@ -179,9 +179,9 @@ export const DashboardView: React.FC<Props> = ({
     enInCues?: TranscriptCue[]
   ) => {
     const tracks = [
-      { key: `${prefix}-kr`, url: krUrl, cues: krCues, idle: '국문 음성', active: isAudioPlaying ? '일시정지 (KR)' : '계속재생 (KR)', badge: '국문 음성', hover: '국문 내레이션', tone: 'sky' },
-      { key: `${prefix}-us`, url: enUsUrl, cues: enUsCues, idle: 'EN · US(여)', active: isAudioPlaying ? 'Pause (US)' : 'Resume (US)', badge: 'EN • US Female', hover: 'English (US Female)', tone: 'emerald' },
-      { key: `${prefix}-in`, url: enInUrl, cues: enInCues, idle: 'EN · IN(남)', active: isAudioPlaying ? 'Pause (IN)' : 'Resume (IN)', badge: 'EN • Indian Male', hover: 'English (Indian Male)', tone: 'teal' },
+      { key: `${prefix}-kr`, url: krUrl, cues: krCues, idle: 'KR', active: 'KR', badge: '국문 음성', hover: '국문 내레이션', tone: 'sky' },
+      { key: `${prefix}-us`, url: enUsUrl, cues: enUsCues, idle: 'EN(US)', active: 'EN(US)', badge: 'EN • US Female', hover: 'English (US Female)', tone: 'emerald' },
+      { key: `${prefix}-in`, url: enInUrl, cues: enInCues, idle: 'EN(IN)', active: 'EN(IN)', badge: 'EN • Indian Male', hover: 'English (Indian Male)', tone: 'teal' },
     ].filter((t) => Boolean(t.url));
 
     if (tracks.length === 0) return null;

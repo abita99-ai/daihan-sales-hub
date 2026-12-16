@@ -5,9 +5,9 @@
       "name": "Hotplates & Magnetic Stirrers",
       "description": "Hotplates, Magnetic Stirrers & Hotplate Stirrers",
       "sortOrder": 1,
-      "audioKrUrl": "/group-audio/voice-a-hotplates-stirrers_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-hotplates-stirrers_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-hotplates-stirrers_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-hotplates-stirrers_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-hotplates-stirrers_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-hotplates-stirrers_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -35,87 +35,87 @@
         },
         {
           "start": 41.06,
-          "end": 75.45,
+          "end": 75.62,
           "role": "body",
-          "text": "최대 550도까지 급속 승온 가능한 쇼트 넥스트레마(Schott NEXTREMA) 세라믹 글라스 상판을 탑재하고 가열영역 165mm 면적의 HP-D165모델과 가열영역 200mm 면적의 HP-D200 모델에서, 최대 온도 500도 가능하고 순수 솔리드 세라믹 상판재질과 BTU+세라믹페이퍼+이중 STS의 4중 단열구조를 채택 및 듀얼 K센서로 안전 구조를 갖춘 모델 HP500은 제품 단품과 세트 모델 HP500S로 구성되었고,"
+          "text": "최대 550도까지 급속 승온 가능한 쇼트 넥스트레마(Schott NEXTREMA) 세라믹 글라스 상판을 탑재하고 가열영역 Ø165mm 면적의 HP-D165모델과 가열영역 Ø 200mm 면적의 HP-D200 모델에서, 최대 온도 500도 가능하고 순수 솔리드 세라믹 상판재질과 BTU, 세라믹페이퍼, 이중 STS의 4중 단열구조를 채택 및 듀얼 K센서로 안전 구조를 갖춘 모델 HP500은 제품 단품과 세트 모델 HP500S로 구성되었습니다."
         },
         {
-          "start": 75.65,
-          "end": 104.66,
+          "start": 75.82,
+          "end": 107.16,
           "role": "body",
-          "text": "그리고 가장 대표적인 범용 모델로 최대온도 380도 세라믹 코팅 상판과 알루미늄 프레임으로 제작된 상판규격 180mmX180mm의 아날로그 PWM 다이얼 제어 모델 HP-20A와 디지털 PID Jog-Shuttle 제어방식 모델 HP-20D가 있고 대형 상판규격 260mmX260mm 의 아날로그 PWM 다이얼 제어 모델 HP-30A 와 디지털 PID Jog-Shuttle 제어방식 모델 HP-30D 이 있습니다."
+          "text": "그리고 대표적 범용 모델로 최대온도 380도 가능하고 세라믹 코팅 상판과 알루미늄 프레임으로 제작된 상판규격 180mmX180mm의 아날로그 PWM 다이얼 제어 모델 HP-20A와 디지털 PID Jog-Shuttle 제어방식 모델 HP-20D가 있으며 대형 상판규격 260mmX260mm 의 아날로그 PWM 다이얼 제어 모델 HP-30A 와 디지털 PID Jog-Shuttle 제어방식 모델 HP-30D 이 있습니다."
         },
         {
-          "start": 104.86,
-          "end": 121.23,
+          "start": 107.36,
+          "end": 123.73,
           "role": "body",
           "text": "또한 최대온도 350도 세라믹 코팅 상판310x620mm 규격의 초대형 평판과 분리형 원격 조절기 옵션을 제공하는 모델 HPLP620 및 HPLP620R까지 온도 대역과 면적별로 촘촘히 구성되어 있습니다."
         },
         {
-          "start": 121.88,
-          "end": 125.67,
+          "start": 124.38,
+          "end": 128.17,
           "role": "section",
           "text": "둘째, 비가열 Magnetic Stirrers입니다."
         },
         {
-          "start": 125.95,
-          "end": 142.83,
+          "start": 128.45,
+          "end": 147.07,
           "role": "body",
-          "text": "대표 주력 모델은 세라믹 코팅 180x180mm 규격 상판에 20리터 교반용량과 프리볼트 SMPS, 영구 BLDC 모터를 탑재하여 교반 최대속도 1,500rpm 성능의 디지털 제어 MS-20D와 아날로그 제어MS-20A입니다."
+          "text": "주력 대표 모델은 세라믹 코팅 180x180mm 규격 상판에 20리터 교반용량과 프리볼트 SMPS, 영구 BLDC 모터를 탑재하여 교반 최대속도 1,500rpm 성능의 디지털 제어 MS-20D와 아날로그 제어MS-20A입니다."
         },
         {
-          "start": 143.03,
-          "end": 159.9,
+          "start": 147.27,
+          "end": 166.93,
           "role": "body",
-          "text": "그리고 소형 강화유리 120mmX120mm 규격 상판에 최대 교반용량 2리터의 소형디지털 자력교반기 모델 MS-12D와 180mmX180mm 규격에 최대 교반용량 5리터의 미디엄 디지털자력교반기 모델 MS-18D가 있습니다."
+          "text": "그리고 소형 강화유리 120mmX120mm 규격 상판에 교반용량 최대 2리터 가능한 소형디지털 자력교반기 모델 MS-12D와 180mmX180mm 규격상판에 교반용량 최대5리터의 미디엄디지털 자력교반기 모델 MS-18D가 있습니다."
         },
         {
-          "start": 160.1,
-          "end": 172.46,
+          "start": 167.13,
+          "end": 179.39,
           "role": "body",
-          "text": "또한 HP500의 상판과 동일하게 순수 솔리드 세라믹 상판재질에 최대 교반용량 20리터 BLAC 쉐이드 모터를 적용한 고성능 디지털 자력교반기 모델 MS500가 있습니다."
+          "text": "또한 HP500의 상판과 동일한 순수 솔리드 세라믹 상판재질에 최대 교반용량 20리터 BLAC 쉐이드 모터를 적용한 고성능 디지털 자력교반기 모델 MS500가 있습니다."
         },
         {
-          "start": 173.11,
-          "end": 183.24,
+          "start": 180.04,
+          "end": 190.17,
           "role": "section",
           "text": "마지막으로 4구 또는 8구 동시 스크리닝용 멀티포인트 디지털 자력교반기 모델인 MS-MP4 모델과 MS-MP8 모델이 있습니다."
         },
         {
-          "start": 183.97,
-          "end": 189.27,
+          "start": 190.9,
+          "end": 197.26,
           "role": "section",
-          "text": "셋째, 가열과 교반을 동시에 수행하는 Hotplate Stirrers입니다."
+          "text": "셋째, 가열과 교반을 동시에 수행하는 가열자력교반기Hotplate Stirrers입니다."
         },
         {
-          "start": 189.55,
-          "end": 198.57,
+          "start": 197.54,
+          "end": 205.92,
           "role": "body",
-          "text": "Hotplate 모델 중에서 550도 하이라이트 고온가열판모델을 제외한 모든 제품에 Stirring 기능이 올라간 제품군으로 이해하면 됩니다."
+          "text": "Hotplate 모델 중에서 550도 고온가열판모델을 제외한 모든 제품에 Stirring 기능이 올라간 제품군으로 이해하면 됩니다."
         },
         {
-          "start": 198.77,
-          "end": 220.9,
+          "start": 206.12,
+          "end": 229.83,
           "role": "body",
-          "text": "먼저 표준 380도 세라믹 코팅 상판과 알루미늄 프레임으로 제작된 상판규격 180mmX180mm의 아날로그 PWM 다이얼 제어방식 모델 MSH-20A에서 디지털 PID Jog-Shuttle 제어방식 모델 MSH-20D 가 있고 대형 상판규격 260mmX260mm 모델인 MSH-30A, MSH-30D가 있습니다."
+          "text": "먼저 표준 380도 세라믹 코팅 상판과 알루미늄 프레임으로 제작된 상판규격 180mmX180mm의 아날로그 PWM 다이얼 제어방식 모델 MSH-20A에서 디지털 PID Jog-Shuttle 제어방식 모델 MSH-20D가 있고 대형 상판규격 260mmX260mm 모델인 MSH-30A, MSH-30D가 있습니다."
         },
         {
-          "start": 221.1,
-          "end": 230.8,
+          "start": 230.03,
+          "end": 240.21,
           "role": "body",
-          "text": "그리고 HP500과 동일하게 500도 온도범위에 200mmX200mm 솔리드 세라믹 상판재질의 고온용MSH500이 있습니다."
+          "text": "그리고 HP500와 동일하게 500도 온도범위에 200mmX200mm 규격의 솔리드 세라믹 상판재질의 고온용MSH500이 있습니다."
         },
         {
-          "start": 231.45,
-          "end": 247.43,
+          "start": 240.86,
+          "end": 257.49,
           "role": "section",
-          "text": "마지막으로 최대 350도 온도에 140×140 mm 세라믹 코팅 3구 독립판 구조와 6구 독립판 구조로 이루어져 독립제어가 가능한 모델 SMHS-3과 SMHS-6 멀티 가열 자력교반기가 있습니다."
+          "text": "마지막으로 최대 350도 온도에 140×140 mm 규격 세라믹 코팅 각 3구 독립판구조와 각6구 독립판구조로 이루어져 독립제어가 가능한 모델 SMHS-3과 SMHS-6 멀티 가열자력교반기가 있습니다."
         },
         {
-          "start": 248.06,
-          "end": 256.94,
+          "start": 258.12,
+          "end": 267.05,
           "role": "closing",
-          "text": "현장 상담 시에는, 목표 온도, 교반 유무, 외장 PT100 센서 필요 여부를 먼저 확인해, 가장 정확한 모델을 매칭해 보시기 바랍니다."
+          "text": "현장 상담 시에는, 목표온도, 교반유무, 외장 PT100 센서 필요여부를 먼저 확인해, 가장 정확한 모델을 매칭해 보시기 바랍니다."
         }
       ],
       "enCues": [
@@ -151,109 +151,109 @@
         },
         {
           "start": 46.32,
-          "end": 60.43,
+          "end": 61.66,
           "role": "body",
-          "text": "At the top sit the 550°C Schott NEXTREMA glass-ceramic models: HP-D165 with a 165-millimeter heating zone and HP-D200 with a 200-millimeter heating zone."
+          "text": "At the top sit the 550°C Schott NEXTREMA glass-ceramic models: HP-D165 with a diameter 165-millimeter heating zone and HP-D200 with a diameter 200-millimeter heating zone."
         },
         {
-          "start": 60.65,
-          "end": 72.29,
+          "start": 61.88,
+          "end": 73.52,
           "role": "body",
           "text": "Next is the 500°C HP500 with a pure solid ceramic top plate, four-layer insulation combining BTU, ceramic paper, and dual stainless steel,"
         },
         {
-          "start": 72.51,
-          "end": 79.74,
+          "start": 73.74,
+          "end": 80.96,
           "role": "body",
           "text": "and dual K-type safety sensors, offered both as a standalone unit and as the HP500S set."
         },
         {
-          "start": 79.96,
-          "end": 103.02,
+          "start": 81.18,
+          "end": 104.2,
           "role": "body",
           "text": "Below that are our standard 380°C ceramic-coated aluminum models: the 180 by 180 millimeter HP-20A with analog PWM dial control and HP-20D with digital PID Jog-Shuttle control, alongside the large 260 by 260 millimeter HP-30A analog and HP-30D digital units."
         },
         {
-          "start": 103.24,
-          "end": 117.14,
+          "start": 104.42,
+          "end": 118.31,
           "role": "body",
           "text": "Completing the line are the 350°C oversized 310 by 620 millimeter ceramic-coated HPLP620 model and HPLP620R model with a remote-controller option."
         },
         {
-          "start": 117.86,
-          "end": 121.34,
+          "start": 119.03,
+          "end": 122.51,
           "role": "section",
           "text": "Second are non-heating Magnetic Stirrers."
         },
         {
-          "start": 121.64,
-          "end": 136.11,
+          "start": 122.81,
+          "end": 137.33,
           "role": "body",
           "text": "Our core flagship models are the digital MS-20D and analog MS-20A, pairing a 180 by 180 millimeter ceramic-coated top plate with 20-liter stirring capacity, SMPS free-voltage input,"
         },
         {
-          "start": 136.33,
-          "end": 142.06,
+          "start": 137.55,
+          "end": 143.29,
           "role": "body",
           "text": "and a permanent BLDC motor up to 1,500 rpm."
         },
         {
-          "start": 142.28,
-          "end": 159.35,
+          "start": 143.51,
+          "end": 160.5,
           "role": "body",
           "text": "For smaller benches, we offer tempered-glass digital magnetic stirrers: the compact 120 by 120 millimeter MS-12D rated at 2-liter capacity and the medium 180 by 180 millimeter MS-18D rated at 5-liter capacity."
         },
         {
-          "start": 159.57,
-          "end": 171.35,
+          "start": 160.72,
+          "end": 172.5,
           "role": "body",
           "text": "Mirroring the HP500 plate, the MS500 high-performance digital magnetic stirrer combines a pure solid ceramic plate with a 20-liter capacity and BLAC shade motor."
         },
         {
-          "start": 171.57,
-          "end": 181.2,
+          "start": 172.72,
+          "end": 182.37,
           "role": "body",
           "text": "Finally, for parallel screening, we offer the 4-place MS-MP4 and 8-place MS-MP8 multi-point digital magnetic stirrers."
         },
         {
-          "start": 181.92,
-          "end": 186.09,
+          "start": 183.09,
+          "end": 187.27,
           "role": "section",
           "text": "Third are Hotplate Stirrers combining heating and stirring."
         },
         {
-          "start": 186.39,
-          "end": 194.62,
+          "start": 187.57,
+          "end": 196.66,
           "role": "body",
-          "text": "Think of this line as adding stirring functionality to all hotplate models except the 550°C Highlight series."
+          "text": "Think of this line as adding stirring functionality to all hotplate models except the 550°C high-temperature hotplate models."
         },
         {
-          "start": 194.84,
-          "end": 215.27,
+          "start": 196.88,
+          "end": 217.31,
           "role": "body",
           "text": "It starts with the standard 380°C ceramic-coated aluminum 180 by 180 millimeter MSH-20A analog PWM and MSH-20D digital PID Jog-Shuttle models, plus the larger 260 by 260 millimeter MSH-30A and MSH-30D."
         },
         {
-          "start": 215.49,
-          "end": 226.19,
+          "start": 217.53,
+          "end": 228.23,
           "role": "body",
           "text": "Just like HP500, the MSH500 delivers 500°C high-temperature heating on a 200 by 200 millimeter solid ceramic plate."
         },
         {
-          "start": 226.41,
-          "end": 242.32,
+          "start": 228.45,
+          "end": 244.8,
           "role": "body",
-          "text": "Completing the portfolio are the SMHS-3 and SMHS-6 multi-position hotplate stirrers, featuring three or six independently controlled 140 by 140 millimeter ceramic-coated plates up to 350°C."
+          "text": "Completing the portfolio are the SMHS-3 and SMHS-6 multi-position hotplate stirrers, featuring independent 3-place and 6-place 140 by 140 millimeter ceramic-coated top plates up to 350°C."
         },
         {
-          "start": 242.89,
-          "end": 249.09,
+          "start": 245.37,
+          "end": 251.56,
           "role": "emphasis",
           "text": "During customer consultations, check target temperature, whether stirring is required,"
         },
         {
-          "start": 250.14,
-          "end": 255.7,
+          "start": 252.61,
+          "end": 258.18,
           "role": "closing",
           "text": "and whether an external PT100 probe is needed to match the exact model."
         }
@@ -291,109 +291,109 @@
         },
         {
           "start": 53.69,
-          "end": 70.7,
+          "end": 71.93,
           "role": "body",
-          "text": "At the top sit the 550°C Schott NEXTREMA glass-ceramic models: HP-D165 with a 165-millimeter heating zone and HP-D200 with a 200-millimeter heating zone."
+          "text": "At the top sit the 550°C Schott NEXTREMA glass-ceramic models: HP-D165 with a diameter 165-millimeter heating zone and HP-D200 with a diameter 200-millimeter heating zone."
         },
         {
-          "start": 70.92,
-          "end": 83.74,
+          "start": 72.15,
+          "end": 84.96,
           "role": "body",
           "text": "Next is the 500°C HP500 with a pure solid ceramic top plate, four-layer insulation combining BTU, ceramic paper, and dual stainless steel,"
         },
         {
-          "start": 83.96,
-          "end": 92.7,
+          "start": 85.18,
+          "end": 93.92,
           "role": "body",
           "text": "and dual K-type safety sensors, offered both as a standalone unit and as the HP500S set."
         },
         {
-          "start": 92.92,
-          "end": 121.55,
+          "start": 94.14,
+          "end": 121.64,
           "role": "body",
           "text": "Below that are our standard 380°C ceramic-coated aluminum models: the 180 by 180 millimeter HP-20A with analog PWM dial control and HP-20D with digital PID Jog-Shuttle control, alongside the large 260 by 260 millimeter HP-30A analog and HP-30D digital units."
         },
         {
-          "start": 121.77,
-          "end": 137.97,
+          "start": 121.86,
+          "end": 138.06,
           "role": "body",
           "text": "Completing the line are the 350°C oversized 310 by 620 millimeter ceramic-coated HPLP620 model and HPLP620R model with a remote-controller option."
         },
         {
-          "start": 138.69,
-          "end": 142.36,
+          "start": 138.78,
+          "end": 142.46,
           "role": "section",
           "text": "Second are non-heating Magnetic Stirrers."
         },
         {
-          "start": 142.66,
-          "end": 160.08,
+          "start": 142.76,
+          "end": 159.44,
           "role": "body",
           "text": "Our core flagship models are the digital MS-20D and analog MS-20A, pairing a 180 by 180 millimeter ceramic-coated top plate with 20-liter stirring capacity, SMPS free-voltage input,"
         },
         {
-          "start": 160.3,
-          "end": 165.7,
+          "start": 159.66,
+          "end": 165.06,
           "role": "body",
           "text": "and a permanent BLDC motor up to 1,500 rpm."
         },
         {
-          "start": 165.92,
-          "end": 186.64,
+          "start": 165.28,
+          "end": 186.3,
           "role": "body",
           "text": "For smaller benches, we offer tempered-glass digital magnetic stirrers: the compact 120 by 120 millimeter MS-12D rated at 2-liter capacity and the medium 180 by 180 millimeter MS-18D rated at 5-liter capacity."
         },
         {
-          "start": 186.86,
-          "end": 199.94,
+          "start": 186.52,
+          "end": 200.08,
           "role": "body",
           "text": "Mirroring the HP500 plate, the MS500 high-performance digital magnetic stirrer combines a pure solid ceramic plate with a 20-liter capacity and BLAC shade motor."
         },
         {
-          "start": 200.16,
-          "end": 210.98,
+          "start": 200.3,
+          "end": 210.96,
           "role": "body",
           "text": "Finally, for parallel screening, we offer the 4-place MS-MP4 and 8-place MS-MP8 multi-point digital magnetic stirrers."
         },
         {
-          "start": 211.7,
-          "end": 216.69,
+          "start": 211.68,
+          "end": 216.67,
           "role": "section",
           "text": "Third are Hotplate Stirrers combining heating and stirring."
         },
         {
-          "start": 216.99,
-          "end": 226.98,
+          "start": 216.97,
+          "end": 227.89,
           "role": "body",
-          "text": "Think of this line as adding stirring functionality to all hotplate models except the 550°C Highlight series."
+          "text": "Think of this line as adding stirring functionality to all hotplate models except the 550°C high-temperature hotplate models."
         },
         {
-          "start": 227.2,
-          "end": 251.68,
+          "start": 228.11,
+          "end": 251.63,
           "role": "body",
           "text": "It starts with the standard 380°C ceramic-coated aluminum 180 by 180 millimeter MSH-20A analog PWM and MSH-20D digital PID Jog-Shuttle models, plus the larger 260 by 260 millimeter MSH-30A and MSH-30D."
         },
         {
-          "start": 251.9,
-          "end": 264.47,
+          "start": 251.85,
+          "end": 264.42,
           "role": "body",
           "text": "Just like HP500, the MSH500 delivers 500°C high-temperature heating on a 200 by 200 millimeter solid ceramic plate."
         },
         {
-          "start": 264.69,
-          "end": 283.32,
+          "start": 264.64,
+          "end": 283.68,
           "role": "body",
-          "text": "Completing the portfolio are the SMHS-3 and SMHS-6 multi-position hotplate stirrers, featuring three or six independently controlled 140 by 140 millimeter ceramic-coated plates up to 350°C."
+          "text": "Completing the portfolio are the SMHS-3 and SMHS-6 multi-position hotplate stirrers, featuring independent 3-place and 6-place 140 by 140 millimeter ceramic-coated top plates up to 350°C."
         },
         {
-          "start": 283.89,
-          "end": 290.75,
+          "start": 284.25,
+          "end": 291.11,
           "role": "emphasis",
           "text": "During customer consultations, check target temperature, whether stirring is required,"
         },
         {
-          "start": 291.8,
-          "end": 298.54,
+          "start": 292.16,
+          "end": 298.9,
           "role": "closing",
           "text": "and whether an external PT100 probe is needed to match the exact model."
         }
@@ -404,203 +404,197 @@
       "name": "Overhead Stirrers",
       "description": "High-Speed HS, High-Torque HT & BLDC OVS",
       "sortOrder": 2,
-      "audioKrUrl": "/group-audio/voice-a-overhead-stirrers_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-overhead-stirrers_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-overhead-stirrers_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-overhead-stirrers_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-overhead-stirrers_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-overhead-stirrers_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
-          "end": 12.94,
+          "end": 12.55,
           "role": "hook",
-          "text": "고객이 자력교반기를 쓰다가 마그네틱 바가 자꾸 튕겨 나가는 탈조(Spin-out) 현상을 겪거나, 꿀·레진·크림처럼 점도가 높고 용량이 20리터를 넘는다면 해답은 오버헤드 스터러입니다."
+          "text": "고객이 자력교반기를 쓰다가 마그네틱 바가 자꾸 튕겨 나가는 Spin-out탈조현상을 겪거나, 꿀, 레진, 크림처럼 점도가 높고 20리터 이상의 용량을 처리해야 한다면 해답은 오버헤드스터러입니다."
         },
         {
-          "start": 13.39,
-          "end": 27.57,
+          "start": 13.0,
+          "end": 25.48,
           "role": "hook",
-          "text": "오버헤드 스터러는 위쪽에서 모터 축과 스테인리스 임펠러를 직결 또는 기어 감속으로 회전시켜, 점성에 굴하지 않고, 강력한 기계적 토크(Ncm)를 액체 내부에 직접 전달하는 장비입니다."
+          "text": "오버헤드 스터러는 위쪽에서 모터축과 스테인리스임펠러를 직결 또는 기어감속으로 회전시켜, 점성에 굴하지 않고, 강력한 기계적토크를 액체 내부에 직접 전달하는 장비입니다."
         },
         {
-          "start": 28.02,
-          "end": 38.36,
+          "start": 25.93,
+          "end": 35.96,
           "role": "hook",
-          "text": "또한 모든 주요 모델이 관통형 푸시 스루(Push-Through) 샤프트를 지원하므로 모터 헤드를 옮기지 않고도 임펠러 높이를 간편하게 조절할 수 있습니다."
+          "text": "또한 모든 주요 모델이 관통형 Push-Through 푸쉬스루샤프트를 지원하므로 모터헤드를 옮기지 않고도 임펠러 높이를 간편하게 조절할 수 있습니다."
         },
         {
-          "start": 38.81,
-          "end": 45.41,
+          "start": 36.41,
+          "end": 43.04,
           "role": "body",
-          "text": "대한과학은 오버헤드 스터러 제품군을 점도와 회전 속도 기준으로 두 개의 중위 그룹으로 나뉩니다."
+          "text": "대한과학은 오버헤드스터러 제품군을 점도와 회전속도 기준으로 두 개의 중위 그룹으로 나뉩니다."
         },
         {
-          "start": 46.06,
-          "end": 58.95,
+          "start": 43.69,
+          "end": 55.9,
           "role": "section",
-          "text": "첫째, 저점도·중점도(최대 5,000~10,000 mPas)의 빠른 분산과 유화에 적합하며 최대 3,000 rpm성능의 고속형(High-Speed)오버헤드교반기입니다."
+          "text": "첫째, 저점도·중점도(최대 5,000~10,000mPas)의 빠른 분산과 유화에 적합하며 최대 3,000 rpm성능의 High-Speed고속형오버헤드교반기입니다."
         },
         {
-          "start": 59.23,
-          "end": 68.09,
+          "start": 56.18,
+          "end": 65.04,
           "role": "body",
           "text": "교반용량 10리터의 아날로그 고속오버헤드교반기 HS-50A 모델과 교반용량 20리터의 HS-120A모델이 있으며,"
         },
         {
-          "start": 68.29,
-          "end": 85.74,
+          "start": 65.24,
+          "end": 82.62,
           "role": "body",
-          "text": "조그셔틀과 백라이트 LCD 및 원격 제어 옵션(T형)을 갖춘 교반용량 10리터의 디지털 HS-30D와 HS-30T모델, 교반 용량이 20리터에 조그셔틀과 백라이트 LCD 및 원격 제어 옵션(T형)을 갖춘 디지털 HS-100D와 HS-100T모델이 있습니다."
+          "text": "조그셔틀과 백라이트 LCD 디지털제어(D) 및 원격 제어 옵션(T형)을 갖춘 교반용량 10리터의 디지털 HS-30D와 원격제어HS-30T모델, 교반 용량이 20리터에 디지털 및 원격 제어 옵션을 갖춘 디지털 HS-100D와 HS-100T모델이 있습니다."
         },
         {
-          "start": 85.94,
-          "end": 103.96,
+          "start": 82.82,
+          "end": 98.22,
           "role": "body",
-          "text": "그리고 BLDC 2:1 감속 모터로 점도 50,000 mPas까지 처리하면서 실시간 토크(Ncm)와 점도(mPas) 온도를 화면에 띄워주는 교반용량 100리터의 프리미엄 저점도·중점도 고속오버헤드교반기 모델 OVS-S05가 있습니다."
+          "text": "그리고 BLDC 2대1 감속 모터로 점도 50,000mPas까지 처리하면서 실시간 토크와 점도, 온도를 화면에 띄워주는 교반용량 100리터의 프리미엄 저점도·중점도 고속오버헤드교반기 모델 OVS-S05가 있습니다."
         },
         {
-          "start": 104.61,
-          "end": 114.62,
+          "start": 98.87,
+          "end": 108.26,
           "role": "section",
-          "text": "둘째, 중점도·고점도(최대 60,000~120,000 mPas)에 적합한 고토크형(High-Torque) 오버헤드교반기입니다."
+          "text": "둘째, 중점도·고점도(최대 60,000~120,000mPas)에 적합한 High-Torque고토크형 오버헤드교반기입니다."
         },
         {
-          "start": 114.9,
-          "end": 135.11,
+          "start": 108.54,
+          "end": 128.96,
           "role": "body",
-          "text": "수지, 중합체, 슬러리, 화장품 크림 교반용으로 최대속도 1,000rpm에 웜기어(3.5:1)와 백라이트 원격 제어를 적용하여 최대 교반용량 40리터, 최대 60,000mPas 처리 가능한 HT-50DX 모델과 최대 교반용량 60리터, 최대 90,000mPas 처리 가능한 HT-120DX모델이 있고,"
+          "text": "수지, 중합체, 슬러리, 화장품크림 교반용으로 최대속도 1,000rpm에 웜기어(3.5대1)와 백라이트 원격 제어를 적용하여 최대 교반용량 40리터, 최대 60,000mPas 처리 가능한 HT-50DX 모델과 최대 교반용량 60리터, 최대 90,000mPas 처리 가능한 HT-120DX모델이 있습니다."
         },
         {
-          "start": 135.31,
-          "end": 154.87,
+          "start": 129.16,
+          "end": 149.25,
           "role": "body",
-          "text": "동일 성능에 별도의 컨트롤러를 채택하는 최대 교반용량 40리터, 최대 60,000mPas 처리 가능한 HT-50T 모델, 최대 교반용량 60리터, 최대 90,000mPas 처리 가능한 HT-120T모델, 최대 교반용량 100리터, 최대 120,000mPas 처리 가능한 HT-140T 모델이 있습니다."
+          "text": "동일 성능에 별도의 컨트롤러를 채택한 최대 교반용량 40리터, 최대 60,000mPas 처리 가능한 HT-50T 모델과 최대 교반용량 60리터, 최대 90,000mPas 처리 가능한 HT-120T모델, 최대 교반용량 100리터, 최대 120,000mPas 처리 가능한 HT-140T 모델이 있습니다."
         },
         {
-          "start": 155.52,
-          "end": 184.27,
+          "start": 149.9,
+          "end": 178.68,
           "role": "section",
-          "text": "마지막으로 초고점도에 적합한 프리미엄 제품들로 BLDC 기어와 유성기어를 채택하여 최대 교반용량 100리터, 50~2,000rpm 속도, 토크700 Ncm 성능에 최대 200,000mPas 처리 가능한 OVS-T16 모델과 최대 교반용량 100리터, 50~550rpm 속도, 토크800 Ncm 성능에 최대 350,000mPas 처리 가능한 플래그십 OVS-G30 모델이 있습니다."
+          "text": "마지막으로 초고점도에 적합한 프리미엄 제품들로 BLDC 기어와 유성기어를 채택하여 최대 교반용량 100리터, 50~2,000rpm 속도, 토크700 Ncm 성능에 최대 200,000mPas 처리 가능한 OVS-T16 모델과 최대 교반용량 100리터, 50~550rpm속도, 토크800Ncm 성능에 최대 350,000mPas 처리 가능한 플래그십 OVS-G30 모델이 있습니다."
         },
         {
-          "start": 184.9,
-          "end": 195.65,
+          "start": 179.31,
+          "end": 187.51,
           "role": "closing",
-          "text": "현장에서는 시료의 최대 용량(L)과 최대 점도(mPas) 두 가지만 물어보시면 고속형과 고토크형을 즉시 가려낼 수 있습니다."
+          "text": "현장에서는 시료의 최대 용량과 최대 점도 두 가지만 물어보시면 고속형과 고토크형을 즉시 가려낼 수 있습니다."
         }
       ],
       "enCues": [
         {
           "start": 0.0,
-          "end": 13.27,
+          "end": 13.39,
           "role": "hook",
-          "text": "Whenever a customer experiences magnetic stir bar spin-out, works with high-viscosity samples such as honey, resin, or cream, or needs to stir more than 20 liters, the answer is an Overhead Stirrer."
+          "text": "Whenever a customer experiences magnetic stir bar spin-out, works with high-viscosity samples such as honey, resin, or cream, or needs to stir 20 liters or more, the answer is an Overhead Stirrer."
         },
         {
-          "start": 13.77,
-          "end": 21.07,
+          "start": 13.89,
+          "end": 21.19,
           "role": "hook",
           "text": "Overhead stirrers rotate a stainless-steel impeller directly from above— via direct drive or gear reduction—"
         },
         {
-          "start": 21.57,
-          "end": 28.43,
+          "start": 21.69,
+          "end": 27.42,
           "role": "hook",
-          "text": "delivering strong mechanical torque in newton-centimeters directly into the liquid regardless of viscosity."
+          "text": "delivering strong mechanical torque directly into the liquid regardless of viscosity."
         },
         {
-          "start": 28.93,
-          "end": 37.69,
+          "start": 27.92,
+          "end": 36.68,
           "role": "body",
           "text": "Every major model also supports a push-through shaft, allowing operators to adjust impeller height easily without repositioning the motor head."
         },
         {
-          "start": 37.91,
-          "end": 43.98,
+          "start": 36.9,
+          "end": 42.98,
           "role": "body",
           "text": "Daihan Scientific divides overhead stirrers into two middle groups by viscosity and speed."
         },
         {
-          "start": 44.7,
-          "end": 58.5,
+          "start": 43.7,
+          "end": 57.5,
           "role": "section",
           "text": "First are High-Speed Overhead Stirrers operating up to 3,000 rpm for fast dispersion and emulsification of low- to medium-viscosity fluids up to 5,000 or 10,000 millipascal-seconds."
         },
         {
-          "start": 58.8,
-          "end": 65.26,
+          "start": 57.8,
+          "end": 64.32,
           "role": "body",
           "text": "Analog models include the 10-liter HS-50A and 20-liter HS-120A."
         },
         {
-          "start": 65.48,
-          "end": 69.94,
+          "start": 64.54,
+          "end": 70.47,
           "role": "body",
-          "text": "Digital models with Jog-Shuttle control, backlit LCDs,"
+          "text": "Digital models with Jog-Shuttle control, backlit LCDs, digital control (D),"
         },
         {
-          "start": 70.16,
-          "end": 81.01,
+          "start": 70.69,
+          "end": 81.85,
           "role": "body",
-          "text": "and T-type remote control options include the 10-liter HS-30D and HS-30T, plus the 20-liter HS-100D and HS-100T."
+          "text": "and T-type remote control options include the 10-liter HS-30D and remote HS-30T, plus the 20-liter HS-100D and HS-100T."
         },
         {
-          "start": 81.23,
-          "end": 94.79,
+          "start": 82.07,
+          "end": 95.63,
           "role": "body",
           "text": "At the top sits the 100-liter premium OVS-S05, powered by a 2-to-1 geared BLDC motor handling viscosities up to 50,000 millipascal-seconds while displaying real-time torque, viscosity,"
         },
         {
-          "start": 95.01,
-          "end": 97.44,
+          "start": 95.85,
+          "end": 98.28,
           "role": "body",
           "text": "and temperature on screen."
         },
         {
-          "start": 98.16,
-          "end": 105.62,
+          "start": 99.0,
+          "end": 106.46,
           "role": "section",
           "text": "Second are High-Torque Overhead Stirrers built for medium- to high-viscosity resins, polymers, slurries,"
         },
         {
-          "start": 105.92,
-          "end": 111.87,
+          "start": 106.76,
+          "end": 112.71,
           "role": "body",
           "text": "and cosmetic creams up to 60,000 to 120,000 millipascal-seconds."
         },
         {
-          "start": 112.09,
-          "end": 129.61,
+          "start": 112.93,
+          "end": 130.5,
           "role": "body",
           "text": "Using a 3.5-to-1 worm gear up to 1,000 rpm and backlit remote control, the DX series covers the 40-liter, 60,000 millipascal-second HT-50DX and 60-liter, 90,000 millipascal-second HT-120DX,"
         },
         {
-          "start": 129.83,
-          "end": 142.41,
+          "start": 130.72,
+          "end": 143.25,
           "role": "body",
           "text": "while separate-controller models cover the 40-liter HT-50T, 60-liter HT-120T, and 100-liter, 120,000 millipascal-second HT-140T."
         },
         {
-          "start": 142.63,
-          "end": 159.07,
+          "start": 143.47,
+          "end": 159.91,
           "role": "body",
           "text": "For ultra-high-viscosity applications, our flagship BLDC and planetary-geared models take over: the 100-liter OVS-T16 running 50 to 2,000 rpm with 700 newton-centimeters up to 200,000 millipascal-seconds,"
         },
         {
-          "start": 159.29,
-          "end": 170.62,
+          "start": 160.13,
+          "end": 171.46,
           "role": "body",
           "text": "and the flagship 100-liter OVS-G30 running 50 to 550 rpm with 800 newton-centimeters up to 350,000 millipascal-seconds."
         },
         {
-          "start": 171.19,
-          "end": 180.55,
-          "role": "emphasis",
-          "text": "On sales calls, simply ask two questions— maximum sample volume in liters and maximum viscosity in millipascal-seconds—"
-        },
-        {
-          "start": 181.6,
-          "end": 185.41,
+          "start": 172.03,
+          "end": 181.91,
           "role": "closing",
-          "text": "to distinguish High-Speed from High-Torque immediately."
+          "text": "On sales calls, simply ask two questions—maximum capacity and maximum viscosity—to distinguish High-Speed from High-Torque immediately."
         }
       ],
       "enInCues": [
@@ -608,7 +602,7 @@
           "start": 0.0,
           "end": 16.03,
           "role": "hook",
-          "text": "Whenever a customer experiences magnetic stir bar spin-out, works with high-viscosity samples such as honey, resin, or cream, or needs to stir more than 20 liters, the answer is an Overhead Stirrer."
+          "text": "Whenever a customer experiences magnetic stir bar spin-out, works with high-viscosity samples such as honey, resin, or cream, or needs to stir 20 liters or more, the answer is an Overhead Stirrer."
         },
         {
           "start": 16.53,
@@ -618,105 +612,99 @@
         },
         {
           "start": 25.65,
-          "end": 33.62,
+          "end": 32.13,
           "role": "hook",
-          "text": "delivering strong mechanical torque in newton-centimeters directly into the liquid regardless of viscosity."
+          "text": "delivering strong mechanical torque directly into the liquid regardless of viscosity."
         },
         {
-          "start": 34.12,
-          "end": 43.86,
+          "start": 32.63,
+          "end": 42.37,
           "role": "body",
           "text": "Every major model also supports a push-through shaft, allowing operators to adjust impeller height easily without repositioning the motor head."
         },
         {
-          "start": 44.08,
-          "end": 50.75,
+          "start": 42.59,
+          "end": 49.26,
           "role": "body",
           "text": "Daihan Scientific divides overhead stirrers into two middle groups by viscosity and speed."
         },
         {
-          "start": 51.47,
-          "end": 66.81,
+          "start": 49.98,
+          "end": 65.32,
           "role": "section",
           "text": "First are High-Speed Overhead Stirrers operating up to 3,000 rpm for fast dispersion and emulsification of low- to medium-viscosity fluids up to 5,000 or 10,000 millipascal-seconds."
         },
         {
-          "start": 67.11,
-          "end": 74.86,
+          "start": 65.62,
+          "end": 72.94,
           "role": "body",
           "text": "Analog models include the 10-liter HS-50A and 20-liter HS-120A."
         },
         {
-          "start": 75.08,
-          "end": 79.88,
+          "start": 73.16,
+          "end": 79.74,
           "role": "body",
-          "text": "Digital models with Jog-Shuttle control, backlit LCDs,"
+          "text": "Digital models with Jog-Shuttle control, backlit LCDs, digital control (D),"
         },
         {
-          "start": 80.1,
-          "end": 93.42,
+          "start": 79.96,
+          "end": 92.56,
           "role": "body",
-          "text": "and T-type remote control options include the 10-liter HS-30D and HS-30T, plus the 20-liter HS-100D and HS-100T."
+          "text": "and T-type remote control options include the 10-liter HS-30D and remote HS-30T, plus the 20-liter HS-100D and HS-100T."
         },
         {
-          "start": 93.64,
-          "end": 109.72,
+          "start": 92.78,
+          "end": 108.69,
           "role": "body",
           "text": "At the top sits the 100-liter premium OVS-S05, powered by a 2-to-1 geared BLDC motor handling viscosities up to 50,000 millipascal-seconds while displaying real-time torque, viscosity,"
         },
         {
-          "start": 109.94,
-          "end": 112.77,
+          "start": 108.91,
+          "end": 111.74,
           "role": "body",
           "text": "and temperature on screen."
         },
         {
-          "start": 113.49,
-          "end": 121.34,
+          "start": 112.46,
+          "end": 120.31,
           "role": "section",
           "text": "Second are High-Torque Overhead Stirrers built for medium- to high-viscosity resins, polymers, slurries,"
         },
         {
-          "start": 121.64,
-          "end": 128.0,
+          "start": 120.61,
+          "end": 126.97,
           "role": "body",
           "text": "and cosmetic creams up to 60,000 to 120,000 millipascal-seconds."
         },
         {
-          "start": 128.22,
-          "end": 147.9,
+          "start": 127.19,
+          "end": 146.36,
           "role": "body",
           "text": "Using a 3.5-to-1 worm gear up to 1,000 rpm and backlit remote control, the DX series covers the 40-liter, 60,000 millipascal-second HT-50DX and 60-liter, 90,000 millipascal-second HT-120DX,"
         },
         {
-          "start": 148.12,
-          "end": 163.12,
+          "start": 146.58,
+          "end": 160.07,
           "role": "body",
           "text": "while separate-controller models cover the 40-liter HT-50T, 60-liter HT-120T, and 100-liter, 120,000 millipascal-second HT-140T."
         },
         {
-          "start": 163.34,
-          "end": 181.15,
+          "start": 160.29,
+          "end": 177.96,
           "role": "body",
           "text": "For ultra-high-viscosity applications, our flagship BLDC and planetary-geared models take over: the 100-liter OVS-T16 running 50 to 2,000 rpm with 700 newton-centimeters up to 200,000 millipascal-seconds,"
         },
         {
-          "start": 181.37,
-          "end": 194.09,
+          "start": 178.18,
+          "end": 190.87,
           "role": "body",
           "text": "and the flagship 100-liter OVS-G30 running 50 to 550 rpm with 800 newton-centimeters up to 350,000 millipascal-seconds."
         },
         {
-          "start": 194.66,
-          "end": 205.31,
-          "role": "emphasis",
-          "text": "On sales calls, simply ask two questions— maximum sample volume in liters and maximum viscosity in millipascal-seconds—"
-        },
-        {
-          "start": 206.36,
-          "end": 210.52,
+          "start": 191.44,
+          "end": 202.19,
           "role": "closing",
-          "text": "to distinguish High-Speed from High-Torque immediately."
+          "text": "On sales calls, simply ask two questions—maximum capacity and maximum viscosity—to distinguish High-Speed from High-Torque immediately."
         }
       ]
     },
@@ -725,9 +713,9 @@
       "name": "Shakers, Mixers & Sieves",
       "description": "Vortex, Rollers, Platform Shakers, Jar Tester & Sieves",
       "sortOrder": 3,
-      "audioKrUrl": "/group-audio/voice-a-shakers-mixers_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-shakers-mixers_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-shakers-mixers_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-shakers-mixers_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-shakers-mixers_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-shakers-mixers_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -737,81 +725,81 @@
         },
         {
           "start": 5.68,
-          "end": 28.75,
+          "end": 24.83,
           "role": "hook",
-          "text": "내부에 바(Bar)나 날을 넣어 전단력(Shear stress)을 가하는 교반기와 달리, 쉐이커와 믹서는 플랫폼이나 롤러, 편심 컵 헤드 전체를 선회·왕복·시소·롤링 운동시켜, 살아있는 세포나 DNA가 찢어지지 않게 보호하면서, 공기 접촉 면적을 넓혀 산소 공급과 다량 배치를 동시에 수행합니다."
+          "text": "내부에 Bar또는 Blade날을 넣어Shear stress전단력을 가하는 교반기와 달리, 쉐이커와 믹서는 플랫폼이나 롤러, 편심컵헤드 전체를 선회운동, 왕복운동, 시소운동, 롤링운동을 시켜, 살아있는 세포나 DNA가 찢어지지 않게 보호하면서, 공기 접촉 면적을 넓혀 산소 공급과 다량 배치를 동시에 수행합니다."
         },
         {
-          "start": 29.2,
-          "end": 33.88,
+          "start": 25.28,
+          "end": 29.96,
           "role": "hook",
           "text": "대한과학은 이 제품그룹 산하에 세 개의 중위 그룹이 있습니다."
         },
         {
-          "start": 34.78,
-          "end": 38.28,
+          "start": 30.86,
+          "end": 34.37,
           "role": "section",
           "text": "첫째, Vortex & Tube Mixers입니다."
         },
         {
-          "start": 38.56,
-          "end": 48.06,
+          "start": 34.65,
+          "end": 43.79,
           "role": "body",
-          "text": "마이크로튜브·시험관을 순간 와류로 섞는 궤도형으로 최대3,000 rpm 미니 볼텍스 Vortex-M과 다용도 볼텍스 VM-30이 있고,"
+          "text": "마이크로튜브·시험관을 순간 와류로 섞는 궤도형으로 최대3,000 rpm 미니볼텍스 Vortex-M과 다용도 볼텍스 VM-30이 있고,"
         },
         {
-          "start": 48.26,
-          "end": 57.58,
+          "start": 43.99,
+          "end": 53.57,
           "role": "body",
-          "text": "혈액 응고와 침전을 막는 헤마톨로지용 5롤러 믹서MixR-40 및 6롤러 디지털 튜브 롤러 믹서MixR-T6가 있습니다."
+          "text": "혈액 응고와 침전을 막는 헤마톨로지용 5롤러 믹서 MixR-40 및 6롤러 디지털 튜브 롤러 믹서 MixR-T6가 있습니다."
         },
         {
-          "start": 57.78,
-          "end": 68.29,
+          "start": 53.77,
+          "end": 64.62,
           "role": "body",
-          "text": "그리고 운전 중에도 튜브를 멈추지 않고 탈착하는 23도 경사각 락킹와 틸팅이 가능한 소형 다기능 튜브 믹서 락커 MixM-100으로 구성됩니다."
+          "text": "그리고 운전 중에도 튜브를 멈추지 않고 탈착하는 23도 경사각 락킹과 틸팅이 가능한 소형다기능 튜브믹서락커 MixM-100으로 구성됩니다."
         },
         {
-          "start": 68.94,
-          "end": 73.71,
+          "start": 65.27,
+          "end": 70.04,
           "role": "section",
           "text": "둘째, Platform, Orbital & Rocking Shakers제품군입니다."
         },
         {
-          "start": 73.99,
-          "end": 98.98,
+          "start": 70.32,
+          "end": 97.01,
           "role": "body",
-          "text": "먼저 최대 1,500 rpm 성능에 96/384-well 플레이트용 소형 기능성 궤도형 쉐이커 MixM-1500 모델과 285mm 급 고무매트 플랫폼이 포함된 아날로그 오비탈 SHKO-300, 255mm 급 플랫폼 사이즈로 인큐베이터 내부에도 들어가는 콤팩트 디지털 궤도형SHK2.O 및 왕복형 SHK2.R모델이 있습니다."
+          "text": "먼저 최대 1,500rpm 성능에 96 및 384-well 플레이트용 소형기능성 궤도형쉐이커 MixM-1500 모델과 285mm급 고무매트 플랫폼이 포함된 아날로그 오비탈쉐이커 SHKO-300 모델, 255mm급 플랫폼 사이즈로 인큐베이터 내부에도 들어가는 콤팩트 디지털궤도형SHK2.O 및 왕복형 SHK2.R모델이 있습니다."
         },
         {
-          "start": 99.18,
-          "end": 108.56,
+          "start": 97.21,
+          "end": 106.59,
           "role": "body",
-          "text": "여기에 별도의 350mm급 대형 플랫폼이 가용한 디지털 궤도형 SHO-2D 및 왕복형 쉐이커 SHR-2D 모델이 있습니다."
+          "text": "여기에 별도의 350mm급 대형 플랫폼이 가용한 디지털궤도형 SHO-2D 및 왕복형쉐이커 SHR-2D모델이 있습니다."
         },
         {
-          "start": 109.21,
-          "end": 123.95,
+          "start": 107.24,
+          "end": 122.08,
           "role": "section",
-          "text": "마지막으로 젤 염색·블로팅용 웨이브 락커 제품 모델명RK-1D와 RK-2D, 디지털 피드백 컨트롤 시스템이 탑재되었고 0~90도 회전각 조절식 로테이터 모델명 RT-10까지 모든 모션을 완비했습니다."
+          "text": "마지막으로 젤 염색, 블로팅용 웨이브락커 제품 모델명RK-1D와 RK-2D, 디지털 피드백 컨트롤 시스템이 탑재되었고 0~90도 회전각 조절식 로테이터 모델명 RT-10까지 모든 모션을 완비했습니다."
         },
         {
-          "start": 124.68,
-          "end": 128.54,
+          "start": 122.81,
+          "end": 126.67,
           "role": "section",
           "text": "셋째, Sieve Shakers & Jar Tester입니다."
         },
         {
-          "start": 128.82,
-          "end": 141.54,
+          "start": 126.95,
+          "end": 140.29,
           "role": "body",
-          "text": "8단 망체 수직 진동 SKS-208, 건·습식 3D 전자기 입도 분석용 스페인 CISA 시브쉐이커와 6개 독립 광원으로 수처리 응집제를 테스트하는 자 테스터 JT-M6C가 있습니다."
+          "text": "8단망체 수직진동 SKS-208, 건식 및 습식 3D 전자기 입도 분석용 스페인 CISA 시브쉐이커와 6개 독립광원으로 수처리 응집제를 테스트하는 자 테스터 JT-M6C가 있습니다."
         },
         {
-          "start": 142.09,
-          "end": 153.44,
+          "start": 140.84,
+          "end": 154.62,
           "role": "closing",
-          "text": "모션의 방식, 즉 와류방식, 롤링방식, 선회방식, 왕복방식, 파도방식, 체 진동 방식 중에서 어떤 방식인지와 시료 용기를 확인해, 최적 모델을 추천하면 됩니다."
+          "text": "현장에서 모션의 방식, 즉 와류방식인지 롤링방식인지 선회방식인지 왕복방식인지 파도방식인지 체 진동 방식 인지에 대한 확인과 시료 용기를 확인하여 최적 모델을 추천하면 됩니다."
         }
       ],
       "enCues": [
@@ -895,15 +883,21 @@
         },
         {
           "start": 134.08,
-          "end": 142.34,
+          "end": 142.36,
           "role": "body",
           "text": "and the 6-paddle JT-M6C jar tester with six independent bottom light sources for water-treatment flocculation testing."
         },
         {
-          "start": 142.91,
-          "end": 153.47,
+          "start": 142.58,
+          "end": 151.15,
+          "role": "body",
+          "text": "In the field, confirm which motion method is required— vortex, rolling, orbital, reciprocating, wave, or sieve vibration—"
+        },
+        {
+          "start": 151.72,
+          "end": 155.94,
           "role": "closing",
-          "text": "Identify the required motion—vortex, rolling, orbital, reciprocating, wave, or sieve vibration—and sample vessel to recommend the ideal unit."
+          "text": "along with the sample vessel to recommend the optimal model."
         }
       ],
       "enInCues": [
@@ -939,63 +933,69 @@
         },
         {
           "start": 43.44,
-          "end": 66.53,
+          "end": 66.46,
           "role": "body",
           "text": "For rapid orbital tube and test-tube vortexing, we offer the compact 3,000 rpm mini vortexer Vortex-M and the versatile multi-purpose vortexer VM-30, plus the 5-roller MixR-40 and 6-roller digital tube roller mixer MixR-T6 for hematology anti-coagulation and sediment prevention."
         },
         {
-          "start": 66.75,
-          "end": 77.45,
+          "start": 66.68,
+          "end": 77.38,
           "role": "body",
           "text": "Alongside them sits the compact multi-function MixM-100 tube rocker offering 23-degree rocking and tilting with non-stop tube loading."
         },
         {
-          "start": 78.17,
-          "end": 83.02,
+          "start": 78.1,
+          "end": 82.95,
           "role": "section",
           "text": "Second are Platform, Orbital, and Rocking Shakers."
         },
         {
-          "start": 83.32,
-          "end": 103.77,
+          "start": 83.25,
+          "end": 103.31,
           "role": "body",
           "text": "This line starts with the compact 1,500 rpm orbital microplate shaker MixM-1500 for 96- and 384-well plates, the analog orbital SHKO-300 with an included 285-millimeter rubber-mat platform,"
         },
         {
-          "start": 103.99,
-          "end": 114.0,
+          "start": 103.53,
+          "end": 113.54,
           "role": "body",
           "text": "and the 255-millimeter incubator-ready compact digital orbital SHK2.O and reciprocating SHK2.R."
         },
         {
-          "start": 114.22,
-          "end": 130.46,
+          "start": 113.76,
+          "end": 129.65,
           "role": "body",
           "text": "Larger 350-millimeter platforms are supported by the digital orbital SHO-2D and reciprocating SHR-2D, joined by the RK-1D and RK-2D wave rockers for gel staining and blotting,"
         },
         {
-          "start": 130.68,
-          "end": 137.55,
+          "start": 129.87,
+          "end": 136.52,
           "role": "body",
           "text": "and the digital feedback-controlled RT-10 rotator adjustable from 0 to 90 degrees."
         },
         {
-          "start": 138.27,
-          "end": 152.72,
+          "start": 137.24,
+          "end": 151.49,
           "role": "section",
           "text": "Third are Sieve Shakers and the Jar Tester: the 8-tier vertical vibrating SKS-208, Spanish CISA electromagnetic 3D sieve shakers for dry and wet particle sizing,"
         },
         {
-          "start": 153.02,
-          "end": 162.9,
+          "start": 151.79,
+          "end": 161.58,
           "role": "body",
           "text": "and the 6-paddle JT-M6C jar tester with six independent bottom light sources for water-treatment flocculation testing."
         },
         {
-          "start": 163.47,
-          "end": 175.16,
+          "start": 161.8,
+          "end": 171.52,
+          "role": "body",
+          "text": "In the field, confirm which motion method is required— vortex, rolling, orbital, reciprocating, wave, or sieve vibration—"
+        },
+        {
+          "start": 172.09,
+          "end": 176.63,
           "role": "closing",
-          "text": "Identify the required motion—vortex, rolling, orbital, reciprocating, wave, or sieve vibration—and sample vessel to recommend the ideal unit."
+          "text": "along with the sample vessel to recommend the optimal model."
         }
       ]
     },
@@ -1004,9 +1004,9 @@
       "name": "Homogenizers & Tissue Grinders",
       "description": "Rotor-Stator HG, HS-30E Grinder & Ultrasonic UH",
       "sortOrder": 4,
-      "audioKrUrl": "/group-audio/voice-a-homogenizers_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-homogenizers_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-homogenizers_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-homogenizers_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-homogenizers_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-homogenizers_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -1052,27 +1052,27 @@
         },
         {
           "start": 71.42,
-          "end": 88.1,
+          "end": 93.07,
           "role": "body",
-          "text": "HS-30E는 200~5,000 rpm 저·중속 고토크(85 Ncm) 모터를 사용하며, 붕규산 유리관(Mortar)과 PTFE 막대(Pestle) 조합으로 동물·식물 조직에서 세포 내 소기관을 파괴하지 않고 부드럽게 마쇄할 때 선택합니다."
+          "text": "HS-30E는 200~5,000 rpm 저·중속 고토크(85 Ncm)모터를 사용하며, ‘붕규산 유리관(Mortar)’과 ‘PTFE 막대(Pestle)조합’으로 동물·식물 조직에서 세포 내 소기관을 파괴하지 않고 부드럽게 마쇄할 때 선택합니다."
         },
         {
-          "start": 88.75,
-          "end": 97.89,
+          "start": 93.72,
+          "end": 102.86,
           "role": "section",
           "text": "셋째, 초음파 공동현상 원리의 Ultrasonic 초음파 호모지나이저 UH-300, UH-500, UH-1000 풀세트입니다."
         },
         {
-          "start": 98.17,
-          "end": 111.66,
+          "start": 103.14,
+          "end": 116.63,
           "role": "body",
-          "text": "19.5~25kHz 초음파 진동과 4.3인치 터치스크린, 승강 테이블이 내장된 방음 박스(Sound Proof Box), 음성 알람까지 기본 포함해, 세포 파쇄, 나노 입자 분산, 탈기에 최적화되어 있습니다."
+          "text": "19.5~25kHz 초음파 진동과 4.3인치 터치스크린, 승강 테이블이 내장된 방음 박스(Sound Proof Box), 음성 알람 기능을 포함되었고 세포 파쇄, 나노입자분산, 탈기에 최적화되어 있습니다."
         },
         {
-          "start": 112.21,
-          "end": 119.53,
+          "start": 117.18,
+          "end": 124.43,
           "role": "closing",
-          "text": "고객 시료가 조직 마쇄인지, 대량 유화인지, 나노 파쇄인지 먼저 구분을 한 후에 제안하면 됩니다."
+          "text": "고객 시료가 조직마쇄인지, 대량유화인지, 나노파쇄인지 먼저 구분을 한 후에 제안하면 됩니다."
         }
       ],
       "enCues": [
@@ -1114,37 +1114,37 @@
         },
         {
           "start": 56.3,
-          "end": 64.85,
+          "end": 64.82,
           "role": "section",
           "text": "Second is the physical-grinding combination of the HS-30E Tissue Grinder Stirrer and UK-made Cowie glass tissue grinders."
         },
         {
-          "start": 65.15,
-          "end": 82.07,
+          "start": 65.12,
+          "end": 82.09,
           "role": "body",
           "text": "Driven by a 200 to 5,000 rpm low-to-medium speed high-torque 85 newton-centimeter motor, HS-30E pairs a borosilicate glass mortar and PTFE pestle to gently grind animal and plant tissues without damaging intracellular organelles."
         },
         {
-          "start": 82.79,
-          "end": 93.08,
+          "start": 82.81,
+          "end": 93.13,
           "role": "section",
           "text": "Third are the Ultrasonic Homogenizers UH-300, UH-500, and UH-1000 full sets based on ultrasonic cavitation."
         },
         {
-          "start": 93.38,
-          "end": 102.65,
+          "start": 93.43,
+          "end": 102.7,
           "role": "body",
           "text": "Featuring 19.5 to 25 kilohertz vibration, a 4.3-inch touchscreen, a Sound Proof Box with a built-in liftable table,"
         },
         {
-          "start": 102.87,
-          "end": 109.78,
+          "start": 102.92,
+          "end": 109.88,
           "role": "body",
-          "text": "and voice alarm safety as standard, they excel at cell lysis, nanoparticle dispersion, and degassing."
+          "text": "and an included voice alarm function, they excel at cell lysis, nanoparticle dispersion, and degassing."
         },
         {
-          "start": 110.5,
-          "end": 118.11,
+          "start": 110.6,
+          "end": 118.2,
           "role": "section",
           "text": "First qualify whether the sample requires tissue grinding, bulk emulsification, or ultrasonic disruption."
         }
@@ -1176,49 +1176,49 @@
         },
         {
           "start": 32.82,
-          "end": 44.05,
+          "end": 43.33,
           "role": "section",
           "text": "First are the high-speed Rotor-Stator Homogenizers HG-15A and HG-15D spinning up to 27,000 rpm."
         },
         {
-          "start": 44.35,
-          "end": 62.18,
+          "start": 43.63,
+          "end": 61.46,
           "role": "body",
           "text": "Both models deliver 100 percent identical mechanical performance across 1 to 2,500 milliliters with interchangeable dispersing tools, differing only in whether the controller is unit-mounted analog or a separated remote digital controller."
         },
         {
-          "start": 62.9,
-          "end": 72.48,
+          "start": 62.18,
+          "end": 71.47,
           "role": "section",
           "text": "Second is the physical-grinding combination of the HS-30E Tissue Grinder Stirrer and UK-made Cowie glass tissue grinders."
         },
         {
-          "start": 72.78,
-          "end": 91.09,
+          "start": 71.77,
+          "end": 90.44,
           "role": "body",
           "text": "Driven by a 200 to 5,000 rpm low-to-medium speed high-torque 85 newton-centimeter motor, HS-30E pairs a borosilicate glass mortar and PTFE pestle to gently grind animal and plant tissues without damaging intracellular organelles."
         },
         {
-          "start": 91.81,
-          "end": 102.76,
+          "start": 91.16,
+          "end": 102.3,
           "role": "section",
           "text": "Third are the Ultrasonic Homogenizers UH-300, UH-500, and UH-1000 full sets based on ultrasonic cavitation."
         },
         {
-          "start": 103.06,
-          "end": 114.17,
+          "start": 102.6,
+          "end": 113.71,
           "role": "body",
           "text": "Featuring 19.5 to 25 kilohertz vibration, a 4.3-inch touchscreen, a Sound Proof Box with a built-in liftable table,"
         },
         {
-          "start": 114.39,
-          "end": 122.6,
+          "start": 113.93,
+          "end": 122.26,
           "role": "body",
-          "text": "and voice alarm safety as standard, they excel at cell lysis, nanoparticle dispersion, and degassing."
+          "text": "and an included voice alarm function, they excel at cell lysis, nanoparticle dispersion, and degassing."
         },
         {
-          "start": 123.32,
-          "end": 131.84,
+          "start": 122.98,
+          "end": 131.5,
           "role": "section",
           "text": "First qualify whether the sample requires tissue grinding, bulk emulsification, or ultrasonic disruption."
         }
@@ -1229,9 +1229,9 @@
       "name": "Centrifuges",
       "description": "Micro, Clinical, High-Speed & Refrigerated",
       "sortOrder": 5,
-      "audioKrUrl": "/group-audio/voice-a-centrifuges_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-centrifuges_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-centrifuges_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-centrifuges_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-centrifuges_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-centrifuges_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -1253,177 +1253,177 @@
         },
         {
           "start": 25.33,
-          "end": 37.49,
+          "end": 37.01,
           "role": "body",
-          "text": "대한과학은 크게는 3가지 그룹군의 제품을 공급하는 데, 첫째는 0.2~2.0ml 튜브 위주의 마이크로 원심기 그룹으로 6구의 미니 마이크로 및 12구의 프로 마이크로 원심기가 있고,"
+          "text": "대한과학은 크게는 3가지 그룹군의 제품을 공급하는 데, 첫째는 0.2~2.0ml 튜브 위주의 마이크로원심기 그룹으로 6구의 미니 마이크로 및 12구의 프로 마이크로원심기가 있고,"
         },
         {
-          "start": 37.69,
-          "end": 44.01,
+          "start": 37.21,
+          "end": 43.53,
           "role": "body",
           "text": "24구의 프리미엄 고속 일반형과 냉각형 마이크로 원심분리기 제품군입니다."
         },
         {
-          "start": 44.66,
-          "end": 54.18,
+          "start": 44.18,
+          "end": 53.7,
           "role": "section",
           "text": "두번째는 50ml 코니컬 튜브 6구까지 돌리는 범용 원심분리기와 소형 임상용 및 미세적혈구용적 원심분리기 그룹이 있고,"
         },
         {
-          "start": 54.91,
-          "end": 68.31,
+          "start": 54.43,
+          "end": 67.68,
           "role": "section",
-          "text": "세번째는 대용량 제품군인 고속 원심분리기, 다목적 원심분리기에 냉장 기능이 가미된 고속 냉장 원심분리기, 대용량 냉장 원심분리기, 초 대용량 원심분리기 제품 그룹이 있습니다."
+          "text": "세번째는 대용량 제품군인 고속원심분리기, 다목적원심분리기에 냉장 기능이 가미된 고속 냉장원심분리기, 대용량 냉장원심분리기, 초대용량 원심분리기 제품 그룹이 있습니다."
         },
         {
-          "start": 68.59,
-          "end": 96.91,
+          "start": 67.96,
+          "end": 97.1,
           "role": "body",
-          "text": "좀 더 세부적으로 살펴보면, 최고5500rpm, 최대RCF(g-force) 1,775×g 성능의 일상 스핀다운용 6구 미니마이크로 원심기의 모델명 CF-5와 급제동 브레이크를 더한 CF-6이며, 최고13500rpm, 최대RCF(g-force) 12,225×g 성능으로DNA/RNA 추출용 12구 프로 마이크로 원심분리기 모델명 CF-10과 다이캐스트 리드·멸균 로터 사양 CF-12,"
+          "text": "좀 더 세부적으로 살펴보면, 최고5500rpm, 최대RCF(g-force) 1,775×g 성능의 일상 스핀다운용 6구 미니마이크로 원심기의 모델명 CF-5와 급제동 브레이크를 더한 CF-6이며, 최고13500rpm, 최대RCF(g-force) 12,225×g 성능으로DNA/RNA 추출용 12구 프로 마이크로 원심분리기 모델명 CF-10과 다이캐스트 리드 포함 및 멸균 로터 사양 적용된 CF-12,"
         },
         {
-          "start": 97.11,
-          "end": 114.19,
+          "start": 97.3,
+          "end": 117.48,
           "role": "body",
-          "text": "그리고 최고 17,000 rpm 최대RCF(g-force) 27,237xg의 초고속 5인치 풀터치 LCD와 24구에 50ml 기준 최대4구 탑재가능한 프리미엄 초고속 원심분리기 모델명 CFH-24 및 5분 내 4도 도달 가능한 냉장형 CFH-24R이 있습니다."
+          "text": "그리고 최고 17,000rpm 최대RCF(g-force) 27,237xg의 초고속 5인치풀터치LCD와 24구에 50ml 기준 최대4구 탑재가능한 프리미엄 초고속 원심분리기 모델명 CFH-24 및 5분 이내 4도 도달 가능한 냉장형 CFH-24R이 있습니다."
         },
         {
-          "start": 114.84,
-          "end": 129.68,
+          "start": 118.13,
+          "end": 131.79,
           "role": "section",
-          "text": "둘째, Micro-Hematocrit용 제품으로 혈액 모세관 24개 전용 최고 12,000 rpm 최대RCF(g-force) 13,500xg 모델명CEF-MHT, 저소음 소형 병원 진단용 원심분리기 CEF-15,"
+          "text": "둘째, Micro-Hematocrit용 제품으로 혈액 모세관 24개 전용 최고 12,000 rpm 최대RCF(g-force) 13,500xg 모델명CEF-MHT, 저소음 소형 병원진단용 원심분리기 CEF-15,"
         },
         {
-          "start": 129.96,
-          "end": 136.96,
+          "start": 132.07,
+          "end": 139.0,
           "role": "body",
-          "text": "그리고 50ml 코니컬 튜브 6구까지 돌리는 범용 임상용 원심분리기CEF-50입니다."
+          "text": "그리고 50ml 코니컬튜브 6구까지 돌리는 범용 임상용 원심분리기CEF-50입니다."
         },
         {
-          "start": 137.61,
-          "end": 142.73,
+          "start": 139.65,
+          "end": 144.77,
           "role": "section",
           "text": "셋째, 범용 고속, 대용량 및 냉장가능 원심분리기입니다."
         },
         {
-          "start": 143.01,
-          "end": 161.17,
+          "start": 145.05,
+          "end": 165.25,
           "role": "body",
-          "text": "최고 16,500 rpm 최대RCF(g-force) 18,930xg 고속 원심분리기 모델명 CEF-100H와 다목적 원심분리기로 1.5~500ml 대용량 스윙분리, 96-well 플레이트 8개 수용 가능한 다목적 원심분리기 모델명 CEF-500이 있다."
+          "text": "최고 16,500 rpm 최대RCF(g-force) 18,930xg 고속 원심분리기 모델명 CEF-100H와 다목적 원심분리기로 1.5~500ml 대용량 스윙분리, 8개의 96-well 플레이트 수용 가능한 다목적 원심분리기 모델명 CEF-500이 있습니다."
         },
         {
-          "start": 161.37,
-          "end": 175.85,
+          "start": 165.45,
+          "end": 180.05,
           "role": "body",
-          "text": "최대 18,000 rpm 최대 RCF(g-force) 23,775xg성능의 고속 냉장 원심분리기 CEF-100HR, 1.5~250ml 대용량 저온 스윙분리, 96-well 플레이트 8개 수용 가능한 CEF-250R,"
+          "text": "최대 18,000 rpm 최대 RCF(g-force) 23,775xg성능의 고속 냉장 원심분리기 CEF-100HR, 1.5~250ml 대용량 저온 스윙분리, 8개의 96-well 플레이트 수용 가능한 CEF-250R,"
         },
         {
-          "start": 176.4,
-          "end": 187.08,
+          "start": 180.6,
+          "end": 191.64,
           "role": "closing",
-          "text": "그리고 바이오제약·발효액용 1.5~1,000ml 대용량 바닥거치 초대형 냉장 CEF-1000R까지, 14개 모델이 빈틈없이 포진해 있습니다."
+          "text": "그리고 바이오제약 및 발효액용 1.5~1,000ml 대용량 바닥거치 초대형 냉장 CEF-1000R까지 14개의 모델이 빈틈없이 포진해 있습니다."
         }
       ],
       "enCues": [
         {
           "start": 0.0,
-          "end": 7.63,
+          "end": 8.11,
           "role": "hook",
           "text": "Centrifuges spin samples at high speed to separate solid pellets from supernatants based on density differences."
         },
         {
-          "start": 8.13,
-          "end": 19.99,
+          "start": 8.61,
+          "end": 21.24,
           "role": "hook",
           "text": "In the field, always confirm three key metrics rather than RPM alone: true relative centrifugal force RCF in g-force accounting for rotor radius, sample capacity,"
         },
         {
-          "start": 20.49,
-          "end": 25.62,
+          "start": 21.74,
+          "end": 27.18,
           "role": "hook",
           "text": "and refrigeration to protect RNA and proteins from frictional heat."
         },
         {
-          "start": 26.12,
-          "end": 37.6,
+          "start": 27.68,
+          "end": 40.4,
           "role": "body",
           "text": "Daihan Scientific supplies three main product tiers: first, Microcentrifuges for 0.2 to 2.0 milliliter tubes across 6-place mini, 12-place pro,"
         },
         {
-          "start": 37.82,
-          "end": 45.14,
+          "start": 40.64,
+          "end": 48.76,
           "role": "body",
           "text": "and 24-place high-speed ambient and refrigerated units; second, compact Clinical, Micro-Hematocrit,"
         },
         {
-          "start": 45.36,
-          "end": 55.1,
+          "start": 49.0,
+          "end": 59.77,
           "role": "body",
           "text": "and General-Purpose centrifuges up to six 50-milliliter conical tubes; and third, High-Speed, Multi-Purpose Swing-Out, High-Capacity Refrigerated,"
         },
         {
-          "start": 55.32,
-          "end": 59.5,
+          "start": 60.01,
+          "end": 64.62,
           "role": "body",
           "text": "and Ultra-Large Floor-Standing Refrigerated centrifuges."
         },
         {
-          "start": 60.22,
-          "end": 89.04,
-          "role": "section",
-          "text": "Looking at individual models, microcentrifuges begin with 6-place 5,500 rpm, 1,775 g-force personal spin-down units CF-5 and rapid-brake CF-6, step up to 12-place 13,500 rpm, 12,225 g-force DNA/RNA units CF-10 and die-cast-lid, autoclavable-rotor CF-12,"
-        },
-        {
-          "start": 89.34,
-          "end": 103.26,
+          "start": 64.86,
+          "end": 84.47,
           "role": "body",
-          "text": "and peak at the 24-place 17,000 rpm, 27,237 g-force high-speed CFH-24— accommodating up to four 50-milliliter tubes with a 5-inch touchscreen—"
+          "text": "Looking closely at each model: first, for everyday spin-downs, our 6-place mini microcentrifuges run up to 5,500 rpm and 1,775 g-force, offering the standard CF-5 and the CF-6 with a rapid-stop brake."
         },
         {
-          "start": 103.48,
-          "end": 109.67,
+          "start": 84.71,
+          "end": 106.45,
           "role": "body",
-          "text": "and refrigerated CFH-24R cooling to 4°C within 5 minutes."
+          "text": "Next, for DNA and RNA extraction, our 12-place pro microcentrifuges operate up to 13,500 rpm and 12,225 g-force, featuring the standard model CF-10 and the model CF-12 equipped with a die-cast aluminum lid and an autoclavable rotor."
         },
         {
-          "start": 110.39,
-          "end": 127.55,
+          "start": 106.69,
+          "end": 133.36,
+          "role": "body",
+          "text": "At the top of the microcentrifuge range sit our 24-place ultra-high-speed models reaching 17,000 rpm and 27,237 g-force with a 5-inch full-touch LCD and capacity for up to four 50-milliliter tubes: the ambient CFH-24 and the refrigerated CFH-24R cooling down to 4°C within 5 minutes."
+        },
+        {
+          "start": 134.1,
+          "end": 152.62,
           "role": "section",
           "text": "Second are Clinical and Micro-Hematocrit models: the 24-capillary 12,000 rpm, 13,500 g-force CEF-MHT for hematocrit testing, the compact low-noise CEF-15 for clinic diagnostics,"
         },
         {
-          "start": 127.85,
-          "end": 134.33,
+          "start": 152.92,
+          "end": 160.1,
           "role": "body",
           "text": "and the general-purpose clinical CEF-50 handling up to six 50-milliliter conical tubes."
         },
         {
-          "start": 135.05,
-          "end": 138.32,
+          "start": 160.84,
+          "end": 164.34,
           "role": "section",
           "text": "Third are General-Purpose, High-Speed,"
         },
         {
-          "start": 138.62,
-          "end": 155.56,
+          "start": 164.64,
+          "end": 183.41,
           "role": "body",
           "text": "and Refrigerated systems: the 16,500 rpm, 18,930 g-force CEF-100H and multi-purpose swing-out CEF-500 handling 1.5 to 500 milliliter vessels or eight 96-well plates;"
         },
         {
-          "start": 155.78,
-          "end": 172.48,
+          "start": 183.65,
+          "end": 202.16,
           "role": "body",
           "text": "the 18,000 rpm, 23,775 g-force refrigerated CEF-100HR; the low-temperature swing-out CEF-250R handling 1.5 to 250 milliliters or eight 96-well plates;"
         },
         {
-          "start": 172.7,
-          "end": 181.87,
+          "start": 202.4,
+          "end": 212.55,
           "role": "body",
           "text": "and the floor-standing refrigerated CEF-1000R handling 1.5 to 1,000 milliliter bottles for biopharma and fermentation—"
         },
         {
-          "start": 182.44,
-          "end": 186.28,
+          "start": 213.14,
+          "end": 217.24,
           "role": "closing",
           "text": "completing a seamless 14-model portfolio."
         }
@@ -1472,62 +1472,62 @@
           "text": "and Ultra-Large Floor-Standing Refrigerated centrifuges."
         },
         {
-          "start": 66.46,
-          "end": 97.08,
-          "role": "section",
-          "text": "Looking at individual models, microcentrifuges begin with 6-place 5,500 rpm, 1,775 g-force personal spin-down units CF-5 and rapid-brake CF-6, step up to 12-place 13,500 rpm, 12,225 g-force DNA/RNA units CF-10 and die-cast-lid, autoclavable-rotor CF-12,"
-        },
-        {
-          "start": 97.38,
-          "end": 113.12,
+          "start": 65.96,
+          "end": 85.44,
           "role": "body",
-          "text": "and peak at the 24-place 17,000 rpm, 27,237 g-force high-speed CFH-24— accommodating up to four 50-milliliter tubes with a 5-inch touchscreen—"
+          "text": "Looking closely at each model: first, for everyday spin-downs, our 6-place mini microcentrifuges run up to 5,500 rpm and 1,775 g-force, offering the standard CF-5 and the CF-6 with a rapid-stop brake."
         },
         {
-          "start": 113.34,
-          "end": 120.45,
+          "start": 85.66,
+          "end": 107.7,
           "role": "body",
-          "text": "and refrigerated CFH-24R cooling to 4°C within 5 minutes."
+          "text": "Next, for DNA and RNA extraction, our 12-place pro microcentrifuges operate up to 13,500 rpm and 12,225 g-force, featuring the standard model CF-10 and the model CF-12 equipped with a die-cast aluminum lid and an autoclavable rotor."
         },
         {
-          "start": 121.17,
-          "end": 138.88,
+          "start": 107.92,
+          "end": 135.61,
+          "role": "body",
+          "text": "At the top of the microcentrifuge range sit our 24-place ultra-high-speed models reaching 17,000 rpm and 27,237 g-force with a 5-inch full-touch LCD and capacity for up to four 50-milliliter tubes: the ambient CFH-24 and the refrigerated CFH-24R cooling down to 4°C within 5 minutes."
+        },
+        {
+          "start": 136.33,
+          "end": 154.12,
           "role": "section",
           "text": "Second are Clinical and Micro-Hematocrit models: the 24-capillary 12,000 rpm, 13,500 g-force CEF-MHT for hematocrit testing, the compact low-noise CEF-15 for clinic diagnostics,"
         },
         {
-          "start": 139.18,
-          "end": 146.43,
+          "start": 154.42,
+          "end": 161.35,
           "role": "body",
           "text": "and the general-purpose clinical CEF-50 handling up to six 50-milliliter conical tubes."
         },
         {
-          "start": 147.15,
-          "end": 150.77,
+          "start": 162.07,
+          "end": 165.7,
           "role": "section",
           "text": "Third are General-Purpose, High-Speed,"
         },
         {
-          "start": 151.07,
-          "end": 170.7,
+          "start": 166.0,
+          "end": 185.2,
           "role": "body",
           "text": "and Refrigerated systems: the 16,500 rpm, 18,930 g-force CEF-100H and multi-purpose swing-out CEF-500 handling 1.5 to 500 milliliter vessels or eight 96-well plates;"
         },
         {
-          "start": 170.92,
-          "end": 189.86,
+          "start": 185.42,
+          "end": 203.42,
           "role": "body",
           "text": "the 18,000 rpm, 23,775 g-force refrigerated CEF-100HR; the low-temperature swing-out CEF-250R handling 1.5 to 250 milliliters or eight 96-well plates;"
         },
         {
-          "start": 190.08,
-          "end": 200.78,
+          "start": 203.64,
+          "end": 215.11,
           "role": "body",
           "text": "and the floor-standing refrigerated CEF-1000R handling 1.5 to 1,000 milliliter bottles for biopharma and fermentation—"
         },
         {
-          "start": 201.35,
-          "end": 205.55,
+          "start": 215.68,
+          "end": 219.88,
           "role": "closing",
           "text": "completing a seamless 14-model portfolio."
         }
@@ -1538,9 +1538,9 @@
       "name": "Incubators & Humidity Chambers",
       "description": "Gravity/Forced IG & IF, CO2, BOD & STH Chambers",
       "sortOrder": 6,
-      "audioKrUrl": "/group-audio/voice-a-incubators_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-incubators_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-incubators_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-incubators_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-incubators_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-incubators_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -1556,127 +1556,139 @@
         },
         {
           "start": 27.92,
-          "end": 47.05,
+          "end": 46.48,
           "role": "hook",
           "text": "대한과학은 배양기의 대표격으로 송풍방식에 따라 강제순환식과 자연대류식 구분과 각 각 스탠다드와 스마트방식이 있는 ‘①다용도 항온 배양기’시리즈부터 개별조절기가 장착된’②4룸 배양기’는 기본 가열형, 냉장 겸용 저온형, 조명이 부착된 생장형이 있습니다."
         },
         {
-          "start": 47.5,
-          "end": 57.82,
+          "start": 46.93,
+          "end": 57.61,
           "role": "body",
           "text": "그리고 펠티어반도체 열전소자로 가열 냉각하는 20리터 미니규격과 에어자켓 히팅구조 101리터와 150리터 규격의 ‘③CO2 배양기’가 있습니다."
         },
         {
-          "start": 58.02,
-          "end": 83.25,
+          "start": 57.81,
+          "end": 83.63,
           "role": "body",
           "text": "또한 친환경 냉매가 적용된 ‘④저온 B.O.D 배양기’ 제품군은 펠티어반도체 열전소자로 가열 냉각하는 20리터 미니규격과 강제순환식의 다양한 150리터, 250리터, 420리터, 700리터 규격에 진탕(Shaking)기능이 가미된 ‘⑤저온 진탕배양기’는 벤치탑101리터, 전면도어 127리터, 대용량 229리터 규격이 있습니다."
         },
         {
-          "start": 83.45,
-          "end": 92.4,
+          "start": 83.83,
+          "end": 92.78,
           "role": "body",
           "text": "진탕배양기는30~250rpm 궤도형 모션 방식으로 저온배양지원 및 조명시스템을 갖춘 모델로 세분화 되었습니다."
         },
         {
-          "start": 93.05,
-          "end": 120.53,
+          "start": 93.43,
+          "end": 121.58,
           "role": "section",
           "text": "마지막으로 표준형으로 온도범위 –20℃ ~ +100℃ 대형결로방지 투시창 부착된 스마트 ‘⑥항온항습기’부터 온도범위 –20℃ ~ +80℃ 경제형, 온도범위 –40℃ ~ +100℃, 듀얼냉동기와 대형결로방지 투시창 부착된 초저온 정밀형으로 나뉘는 항온 항습기 제품군과 432리터, 864리터 ‘⑦초대형 스마트 식물생장상’ 제품군으로 나누어져 있습니다."
         },
         {
-          "start": 120.81,
-          "end": 130.31,
+          "start": 121.86,
+          "end": 131.25,
           "role": "body",
           "text": "대한과학은 대표 배양기 제품군인 다용도 항온 배양기시리즈와 저온 B.O.D 배양기 제품군에 ThermoStable™ 트레이드마크를 부여하고 있습니다."
         },
         {
-          "start": 130.51,
-          "end": 134.14,
+          "start": 131.45,
+          "end": 135.07,
           "role": "body",
           "text": "좀 더 세부적인 모델 정보로 들어가겠습니다."
         },
         {
-          "start": 134.79,
-          "end": 152.74,
+          "start": 135.72,
+          "end": 161.33,
           "role": "section",
-          "text": "첫번째, 일반 ①다용도 항온 배양기시리즈는 대장균 등 세균 배양에 최적이며 도어 개방 후 3분 내 복원되는 강제순환식 모델은IF-50, IF-105, IF-150 및 4인치 터치·WiRe 앱 지원 스마트모델 SIF-50, SIF-105, SIF-150입니다."
+          "text": "첫번째, 일반 ①다용도 항온 배양기시리즈는 사용온도 범위 5℃ ~ 70℃ 와 정확도37도 기준 ±0.2℃에 대장균 등 세균 배양에 최적이며 도어 개방 후 3분 내 복원되는 강제순환식 모델은IF-50, IF-105, IF-150 및 4인치 터치·WiRe 앱 지원 스마트모델 SIF-50, SIF-105, SIF-150입니다."
         },
         {
-          "start": 153.02,
-          "end": 167.73,
+          "start": 161.61,
+          "end": 176.32,
           "role": "body",
           "text": "배지 건조와 곰팡이 포자 비산을 막는 무풍 자연대류식 모델은32리터가 추가되어IG-32, IG-50, IG-105, IG-150및 스마트 모델 SIG-32, SIG-50, SIG-105, SIG-150 모델이 있습니다."
         },
         {
-          "start": 167.93,
-          "end": 191.04,
+          "start": 176.52,
+          "end": 200.04,
           "role": "body",
           "text": "그리고 125리터 4개 챔버를 수직 배치해 설치 면적을 1/3로 줄이는 ②4-룸 멀티 배양기는 미생물 배양, 세포 배양, 일정 온도 유지, 발아에 최적이며 온도제어범위 상온 +5C~70C WIM-4 모델, 온도제어범위 0~60C 냉장 겸용 저온형 WIM-R4 모델, 조명 부착 생장형 WIM-RL4 모델이 있습니다."
         },
         {
-          "start": 191.69,
-          "end": 193.56,
+          "start": 200.69,
+          "end": 202.56,
           "role": "section",
           "text": "두번째,"
         },
         {
-          "start": 193.84,
-          "end": 215.56,
+          "start": 202.84,
+          "end": 224.32,
           "role": "body",
           "text": "③CO2 배양기 그룹을 살펴보면 20리터 규격의 미니CO2인큐베이터 IC-20, 오비탈 쉐이커 SHK2.ODI 제품과 세트 구성이 된 미니 ICS-20 모델은 펠티어반도체 열전소자로 가열 냉각하여 온도 제어 범위 4℃ ~ 45℃ 와 정확도 (±0.2℃)를 가지고 있다."
         },
         {
-          "start": 215.76,
-          "end": 224.72,
+          "start": 224.52,
+          "end": 233.79,
           "role": "body",
           "text": "동일한 20리터 미니 저온배양기 IR-20 모델도 오비탈 쉐이커 SHK2.ODI 제품과 세트 구성이 된 IRS-20 모델이 있다."
         },
         {
-          "start": 224.92,
-          "end": 243.13,
+          "start": 233.99,
+          "end": 249.85,
           "role": "body",
           "text": "에어자켓 히팅구조의 에어자켓 CO2 배양기는 HEPA 99.97% 청정 시스템과 온도 제어 범위 5℃ ~ 50℃ 와 정확도 (±0.1℃)를 가진 101리터의 ICA-100모델과 150리터의 ICA-150 모델이 있습니다."
         },
         {
-          "start": 243.78,
-          "end": 279.04,
+          "start": 250.5,
+          "end": 284.75,
           "role": "section",
           "text": "세번째, 강제 순환식 대류 방식을 채택하고 우수한 온도정확성 성능을 가지며, 친환경 냉매 채용과 지능형 과부하 방지 사이클 제어가 가능한 장점을 지닌 ④저온(B.O.D)배양기는 온도제어범위가 0℃ ~ 60℃, 정밀도 ±0.2℃ at 37℃ 이며150리터, 250리터, 420리터, 700리터 대용량 규격으로 모델명은IR-150, IR-250, IR-420, IR-700과 스마트형 SIR-150, SIR-250, SIR-420, SIR-700 입니다."
         },
         {
-          "start": 279.32,
-          "end": 300.73,
+          "start": 285.03,
+          "end": 307.69,
           "role": "body",
-          "text": "삼각 및 다양한 규격의 플라스크 액체 통기 배양을 위한 ⑤저온진탕 배양기는 고정밀 디지털 퍼지 제어로 온도제어 범위 상온 +5℃ ~ 60℃과 정밀도+-0.2℃, 37℃ 기준 성능을 지닌 벤치탑 101리터 IS-20, 전면도어 127리터 IS-30, 대형 멀티 탑도어229리터 규격의 IS-10 모델이 있고,"
+          "text": "삼각 및 다양한 규격의 플라스크 액체 통기 배양을 위한 ⑤저온진탕 배양기는 고정밀 디지털 퍼지 제어로 온도제어 범위 상온 +5℃ ~ 60℃와 정밀도+-0.2℃, 37℃ 기준 성능을 지닌 벤치탑 101리터 IS-20, 전면도어 127리터 IS-30, 대형멀티탑도어229리터 규격의 IS-10 모델이 있고,"
         },
         {
-          "start": 300.93,
-          "end": 312.97,
+          "start": 307.89,
+          "end": 321.49,
           "role": "body",
           "text": "여기에 저온배양을 지원하며 온도범위 +10℃ ~ 60℃ 기준 성능을 지닌 IS-20R, IS-30R, IS-10R 모델과 조명시스템이 탑재된 IS-10RL 모델이 있다."
         },
         {
-          "start": 313.17,
-          "end": 316.58,
+          "start": 321.69,
+          "end": 325.1,
           "role": "body",
           "text": "모두 유니버셜 플랫폼이 포함되어 있습니다."
         },
         {
-          "start": 317.23,
-          "end": 343.51,
+          "start": 325.75,
+          "end": 355.13,
           "role": "section",
-          "text": "네번째 ⑥항온항습기 제품군으로 먼저 슬라이딩 내장형 21L 자동 보충 탱크 장착과 대형 결로방지 투시창(Viewing Window)이 장착된 온도제어 범위 -20~+80/100도의 스마트 항온항습기로 155리터, 305리터, 420리터, 800리터 규격을 가지고 모델명 STH-155, STH-305, STH-420, STH-800 이다."
+          "text": "네번째 ⑥항온항습기 제품군으로 먼저 슬라이딩 내장형 21L 자동 보충 탱크 장착과 대형 결로방지 투시창(Viewing Window)이 장착된 온도제어 범위 -20~+100도의 표준형 스마트 항온항습기 STH 시리즈로 155리터, 305리터, 420리터, 800리터 규격을 가지고 모델명 STH-155, STH-305, STH-420, STH-800 이다."
         },
         {
-          "start": 343.79,
-          "end": 377.73,
+          "start": 355.41,
+          "end": 374.08,
           "role": "body",
-          "text": "여기에 외부 장착형 10L HDPE 물통 급수방식과 불투명 도어 + 내부 강화유리 도어을 적용한 경제형 항온항습기로 모델명 STH-E155, STH-E305, STH-E420, STH-E800가 있으며 -40초저온 정밀형으로 듀얼 냉동기, 분리형 가습시스템, 슬라이딩 내장형 22L 자동 보충 탱크 장착과 대형 결로방지 투시창(Viewing Window)이 장착된 초저온 정밀 항온항습기가 모델명 THC-155, THC-400, THC-800가 있다."
+          "text": "여기에 불투명 도어와 내부강화유리 도어 장착과 외부 장착형 10L HDPE 물통 급수방식을 적용한 온도제어 범위 -20~+80도의 경제형 스마트 항온항습기 STH-E 시리즈가 있으며 모델명 STH-E155, STH-E305, STH-E420, STH-E800가 있으며,"
         },
         {
-          "start": 378.38,
-          "end": 396.59,
+          "start": 374.28,
+          "end": 389.81,
+          "role": "body",
+          "text": "-40도 초저온정밀형 항온항습기 THC 시리즈는 듀얼 냉동기, 분리형 가습시스템, 비상정지 스위치 기능에 슬라이딩 내장형 22L 자동 보충 탱크 장착과 대형 결로방지 투시창(Viewing Window)이 장착되었습니다."
+        },
+        {
+          "start": 390.01,
+          "end": 396.39,
+          "role": "body",
+          "text": "모델명은 THC-155, THC-400, THC-800가 있습니다."
+        },
+        {
+          "start": 397.04,
+          "end": 415.64,
           "role": "section",
           "text": "마지막으로 ⑦스마트 식물생장상으로 온도 제어 범위 10℃ ~ 60℃ 와 습도 제어 범위 30% ~ 95% RH , 정밀도 ±1% 성능을 가지고 최대 15,000 Lux 조도계가 연동된 식물생장상 모델명 GC-450, GC-1000을 제공합니다."
         }
@@ -1714,153 +1726,159 @@
         },
         {
           "start": 40.0,
-          "end": 50.11,
+          "end": 51.16,
           "role": "body",
-          "text": "anchored by the ThermoStable™ trademark on our Multi-Purpose and Low-Temp BOD lines: ① General Purpose Incubators in forced-air and gravity standard and smart versions;"
+          "text": "anchored by the ThermoStable™ trademark on our Multi-Purpose and Low-Temp B-O-D lines: ① General Purpose Incubators in forced-air and gravity standard and smart versions;"
         },
         {
-          "start": 50.33,
-          "end": 56.74,
+          "start": 51.38,
+          "end": 58.58,
           "role": "body",
           "text": "② individual-controller 4-Room Incubators in heating, refrigerated, and illuminated versions;"
         },
         {
-          "start": 56.96,
-          "end": 63.84,
+          "start": 58.8,
+          "end": 66.99,
           "role": "body",
           "text": "③ Peltier 20-liter and air-jacketed 101- and 150-liter CO2 Incubators;"
         },
         {
-          "start": 64.06,
-          "end": 76.74,
+          "start": 67.21,
+          "end": 80.67,
           "role": "body",
-          "text": "④ eco-refrigerant Low-Temp BOD Incubators in 20-liter compact Peltier models and forced-air capacities of 150, 250, 420, and 700 liters;"
+          "text": "④ eco-refrigerant Low-Temp B-O-D Incubators in 20-liter compact Peltier models and forced-air capacities of 150, 250, 420, and 700 liters;"
         },
         {
-          "start": 76.96,
-          "end": 89.17,
+          "start": 80.89,
+          "end": 94.14,
           "role": "body",
           "text": "⑤ 30 to 250 rpm orbital Shaking Incubators across 101, 127, and 229 liters with refrigerated and illuminated variants;"
         },
         {
-          "start": 89.39,
-          "end": 98.85,
+          "start": 94.36,
+          "end": 104.68,
           "role": "body",
           "text": "⑥ Smart Temp and Humidity Chambers from minus 20 to plus 100°C, economy minus 20 to plus 80°C models,"
         },
         {
-          "start": 99.07,
-          "end": 109.58,
+          "start": 104.9,
+          "end": 116.76,
           "role": "body",
           "text": "and dual-compressor minus 40 to plus 100°C precision models; and ⑦ large 432- and 864-liter Smart Plant Growth Chambers."
         },
         {
-          "start": 110.3,
-          "end": 127.29,
+          "start": 117.48,
+          "end": 142.92,
           "role": "section",
-          "text": "First, General Purpose Incubators cover forced-air IF-50, IF-105, IF-150 and 4-inch touchscreen smart SIF-50, SIF-105, SIF-150 recovering within 3 minutes after door opening for bacterial culture;"
+          "text": "First, Series ① General Purpose Incubators operate across a 5 to 70°C temperature range with plus or minus 0.2°C accuracy at 37°C, covering forced-air IF-50, IF-105, IF-150 and 4-inch touchscreen smart SIF-50, SIF-105, SIF-150—"
         },
         {
-          "start": 127.59,
-          "end": 142.47,
+          "start": 143.22,
+          "end": 147.94,
           "role": "body",
-          "text": "plus fanless gravity-air IG-32, IG-50, IG-105, IG-150 and 4-inch touchscreen smart SIG-32 through SIG-150 preventing agar dry-out and spore dispersion."
+          "text": "recovering within 3 minutes after door opening for bacterial culture—"
         },
         {
-          "start": 143.19,
-          "end": 161.26,
+          "start": 148.16,
+          "end": 163.21,
+          "role": "body",
+          "text": "alongside fanless gravity-air IG-32, IG-50, IG-105, IG-150 and 4-inch touchscreen smart SIG-32 through SIG-150 preventing agar dry-out and spore dispersion."
+        },
+        {
+          "start": 163.93,
+          "end": 183.23,
           "role": "section",
-          "text": "Meanwhile, 4-Room Multi-Incubators stack four 125-liter chambers vertically to cut bench footprint by two-thirds: ambient plus 5 to 70°C model WIM-4, refrigerated 0 to 60°C model WIM-R4,"
+          "text": "Meanwhile, Series ② 4-Room Multi-Incubators stack four 125-liter chambers vertically to cut bench footprint by two-thirds: ambient plus 5 to 70°C model WIM-4, refrigerated 0 to 60°C model WIM-R4,"
         },
         {
-          "start": 161.56,
-          "end": 165.19,
+          "start": 183.53,
+          "end": 187.15,
           "role": "body",
           "text": "and illuminated model WIM-RL4."
         },
         {
-          "start": 165.91,
-          "end": 187.58,
+          "start": 187.87,
+          "end": 211.13,
           "role": "section",
-          "text": "Second, CO2 Incubators include the 20-liter Peltier mini IC-20 and SHK2.ODI-paired shaking set ICS-20 operating from 4 to 45°C at plus or minus 0.2°C, alongside the matching 20-liter mini refrigerated IR-20 and IRS-20."
+          "text": "Second, Series ③ CO2 Incubators include the 20-liter Peltier mini IC-20 and SHK2.ODI-paired shaking set ICS-20 operating from 4 to 45°C at plus or minus 0.2°C, alongside the matching 20-liter mini refrigerated IR-20 and IRS-20."
         },
         {
-          "start": 187.88,
-          "end": 196.11,
+          "start": 211.43,
+          "end": 219.66,
           "role": "body",
           "text": "Air-jacketed CO2 Incubators combine air-jacket heating, a 99.97% HEPA filtration system,"
         },
         {
-          "start": 196.33,
-          "end": 209.12,
+          "start": 219.88,
+          "end": 232.86,
           "role": "body",
           "text": "and 5 to 50°C control with plus or minus 0.1°C accuracy across the 101-liter ICA-100 and 150-liter ICA-150 models."
         },
         {
-          "start": 209.84,
-          "end": 218.96,
+          "start": 233.58,
+          "end": 243.98,
           "role": "section",
-          "text": "Third, Low-Temp BOD Incubators— featuring forced-air convection, excellent temperature accuracy, eco-friendly refrigerants,"
+          "text": "Third, Series ④ Low-Temp B-O-D Incubators— featuring forced-air convection, excellent temperature accuracy, eco-friendly refrigerants,"
         },
         {
-          "start": 219.26,
-          "end": 234.79,
+          "start": 244.28,
+          "end": 259.8,
           "role": "body",
           "text": "and intelligent overload-prevention cycle control— maintain 0 to 60°C with plus or minus 0.2°C precision at 37°C across 150, 250, 420,"
         },
         {
-          "start": 235.01,
-          "end": 243.92,
+          "start": 260.02,
+          "end": 268.42,
           "role": "body",
           "text": "and 700 liters in standard IR-150 through IR-700 and smart SIR-150 through SIR-700 models."
         },
         {
-          "start": 244.14,
-          "end": 254.7,
+          "start": 268.64,
+          "end": 280.62,
           "role": "body",
-          "text": "For aerated flask cultures, Digital Fuzzy Shaking Incubators cover 101-liter benchtop IS-20, 127-liter front-door IS-30,"
+          "text": "For aerated flask cultures, Series ⑤ Digital Fuzzy Shaking Incubators cover 101-liter benchtop IS-20, 127-liter front-door IS-30,"
         },
         {
-          "start": 254.92,
-          "end": 273.47,
+          "start": 280.84,
+          "end": 298.05,
           "role": "body",
-          "text": "and 229-liter top-door IS-10 (ambient plus 5 to 60°C, ±0.2°C), alongside refrigerated 10 to 60°C IS-20R, IS-30R, IS-10R, and illuminated IS-10RL—"
+          "text": "and large multi-top-door 229-liter IS-10 (ambient plus 5 to 60°C, ±0.2°C), alongside refrigerated 10 to 60°C IS-20R, IS-30R, IS-10R,"
         },
         {
-          "start": 273.69,
-          "end": 276.88,
+          "start": 298.27,
+          "end": 303.57,
           "role": "body",
-          "text": "all with universal platforms included."
+          "text": "and illuminated IS-10RL— all with universal platforms included."
         },
         {
-          "start": 277.6,
-          "end": 289.29,
+          "start": 304.29,
+          "end": 317.32,
           "role": "section",
-          "text": "Fourth, Temp and Humidity Chambers cover the minus 20 to plus 80/100°C Smart STH-155, 305, 420,"
+          "text": "Fourth, Series ⑥ Temp and Humidity Chambers cover the minus 20 to plus 80/100°C Smart STH-155, 305, 420,"
         },
         {
-          "start": 289.59,
-          "end": 296.16,
+          "start": 317.62,
+          "end": 324.2,
           "role": "body",
           "text": "and 800 with internal sliding 21-liter auto-refill tanks and large heated viewing windows;"
         },
         {
-          "start": 296.38,
-          "end": 310.95,
+          "start": 324.42,
+          "end": 333.2,
           "role": "body",
-          "text": "economy STH-E155 through STH-E800 with external 10-liter HDPE bottles and plain outer doors; and extreme minus 40°C dual-compressor THC-155, 400,"
+          "text": "economy STH-E155 through STH-E800 with external 10-liter HDPE bottles and plain outer doors;"
         },
         {
-          "start": 311.17,
-          "end": 316.4,
+          "start": 333.42,
+          "end": 345.69,
           "role": "body",
-          "text": "and 800 featuring separated humidification and 22-liter tanks."
+          "text": "and minus 40°C ultra-low-temperature precision dual-compressor THC-155, 400, and 800 featuring separated humidification and 22-liter tanks."
         },
         {
-          "start": 316.97,
-          "end": 332.77,
+          "start": 346.26,
+          "end": 363.51,
           "role": "closing",
-          "text": "Finally, Smart Plant Growth Chambers GC-450 and GC-1000 control 10 to 60°C and 30 to 95% RH (±1%) with calibrated lighting up to 15,000 lux."
+          "text": "Finally, Series ⑦ Smart Plant Growth Chambers GC-450 and GC-1000 control 10 to 60°C and 30 to 95% RH (±1%) with calibrated lighting up to 15,000 lux."
         }
       ],
       "enInCues": [
@@ -1884,165 +1902,171 @@
         },
         {
           "start": 38.15,
-          "end": 41.6,
+          "end": 41.84,
           "role": "body",
           "text": "and NDIR CO2 sensors."
         },
         {
-          "start": 41.82,
-          "end": 45.88,
+          "start": 42.06,
+          "end": 46.12,
           "role": "body",
           "text": "Daihan Scientific's lineup spans seven series—"
         },
         {
-          "start": 46.1,
-          "end": 58.24,
+          "start": 46.34,
+          "end": 59.68,
           "role": "body",
-          "text": "anchored by the ThermoStable™ trademark on our Multi-Purpose and Low-Temp BOD lines: ① General Purpose Incubators in forced-air and gravity standard and smart versions;"
+          "text": "anchored by the ThermoStable™ trademark on our Multi-Purpose and Low-Temp B-O-D lines: ① General Purpose Incubators in forced-air and gravity standard and smart versions;"
         },
         {
-          "start": 58.46,
-          "end": 65.5,
+          "start": 59.9,
+          "end": 67.92,
           "role": "body",
           "text": "② individual-controller 4-Room Incubators in heating, refrigerated, and illuminated versions;"
         },
         {
-          "start": 65.72,
-          "end": 73.83,
+          "start": 68.14,
+          "end": 78.24,
           "role": "body",
           "text": "③ Peltier 20-liter and air-jacketed 101- and 150-liter CO2 Incubators;"
         },
         {
-          "start": 74.05,
-          "end": 88.5,
+          "start": 78.46,
+          "end": 94.3,
           "role": "body",
-          "text": "④ eco-refrigerant Low-Temp BOD Incubators in 20-liter compact Peltier models and forced-air capacities of 150, 250, 420, and 700 liters;"
+          "text": "④ eco-refrigerant Low-Temp B-O-D Incubators in 20-liter compact Peltier models and forced-air capacities of 150, 250, 420, and 700 liters;"
         },
         {
-          "start": 88.72,
-          "end": 103.26,
+          "start": 94.52,
+          "end": 109.81,
           "role": "body",
           "text": "⑤ 30 to 250 rpm orbital Shaking Incubators across 101, 127, and 229 liters with refrigerated and illuminated variants;"
         },
         {
-          "start": 103.48,
-          "end": 114.21,
+          "start": 110.03,
+          "end": 121.82,
           "role": "body",
           "text": "⑥ Smart Temp and Humidity Chambers from minus 20 to plus 100°C, economy minus 20 to plus 80°C models,"
         },
         {
-          "start": 114.43,
-          "end": 127.12,
+          "start": 122.04,
+          "end": 136.65,
           "role": "body",
           "text": "and dual-compressor minus 40 to plus 100°C precision models; and ⑦ large 432- and 864-liter Smart Plant Growth Chambers."
         },
         {
-          "start": 127.84,
-          "end": 149.23,
+          "start": 137.37,
+          "end": 168.38,
           "role": "section",
-          "text": "First, General Purpose Incubators cover forced-air IF-50, IF-105, IF-150 and 4-inch touchscreen smart SIF-50, SIF-105, SIF-150 recovering within 3 minutes after door opening for bacterial culture;"
+          "text": "First, Series ① General Purpose Incubators operate across a 5 to 70°C temperature range with plus or minus 0.2°C accuracy at 37°C, covering forced-air IF-50, IF-105, IF-150 and 4-inch touchscreen smart SIF-50, SIF-105, SIF-150—"
         },
         {
-          "start": 149.53,
-          "end": 166.28,
+          "start": 168.68,
+          "end": 173.94,
           "role": "body",
-          "text": "plus fanless gravity-air IG-32, IG-50, IG-105, IG-150 and 4-inch touchscreen smart SIG-32 through SIG-150 preventing agar dry-out and spore dispersion."
+          "text": "recovering within 3 minutes after door opening for bacterial culture—"
         },
         {
-          "start": 167.0,
-          "end": 187.42,
+          "start": 174.16,
+          "end": 190.48,
+          "role": "body",
+          "text": "alongside fanless gravity-air IG-32, IG-50, IG-105, IG-150 and 4-inch touchscreen smart SIG-32 through SIG-150 preventing agar dry-out and spore dispersion."
+        },
+        {
+          "start": 191.2,
+          "end": 212.96,
           "role": "section",
-          "text": "Meanwhile, 4-Room Multi-Incubators stack four 125-liter chambers vertically to cut bench footprint by two-thirds: ambient plus 5 to 70°C model WIM-4, refrigerated 0 to 60°C model WIM-R4,"
+          "text": "Meanwhile, Series ② 4-Room Multi-Incubators stack four 125-liter chambers vertically to cut bench footprint by two-thirds: ambient plus 5 to 70°C model WIM-4, refrigerated 0 to 60°C model WIM-R4,"
         },
         {
-          "start": 187.72,
-          "end": 192.04,
+          "start": 213.26,
+          "end": 217.42,
           "role": "body",
           "text": "and illuminated model WIM-RL4."
         },
         {
-          "start": 192.76,
-          "end": 217.89,
+          "start": 218.14,
+          "end": 244.94,
           "role": "section",
-          "text": "Second, CO2 Incubators include the 20-liter Peltier mini IC-20 and SHK2.ODI-paired shaking set ICS-20 operating from 4 to 45°C at plus or minus 0.2°C, alongside the matching 20-liter mini refrigerated IR-20 and IRS-20."
+          "text": "Second, Series ③ CO2 Incubators include the 20-liter Peltier mini IC-20 and SHK2.ODI-paired shaking set ICS-20 operating from 4 to 45°C at plus or minus 0.2°C, alongside the matching 20-liter mini refrigerated IR-20 and IRS-20."
         },
         {
-          "start": 218.19,
-          "end": 227.58,
+          "start": 245.24,
+          "end": 254.84,
           "role": "body",
           "text": "Air-jacketed CO2 Incubators combine air-jacket heating, a 99.97% HEPA filtration system,"
         },
         {
-          "start": 227.8,
-          "end": 243.83,
+          "start": 255.06,
+          "end": 271.07,
           "role": "body",
           "text": "and 5 to 50°C control with plus or minus 0.1°C accuracy across the 101-liter ICA-100 and 150-liter ICA-150 models."
         },
         {
-          "start": 244.55,
-          "end": 254.17,
+          "start": 271.79,
+          "end": 283.24,
           "role": "section",
-          "text": "Third, Low-Temp BOD Incubators— featuring forced-air convection, excellent temperature accuracy, eco-friendly refrigerants,"
+          "text": "Third, Series ④ Low-Temp B-O-D Incubators— featuring forced-air convection, excellent temperature accuracy, eco-friendly refrigerants,"
         },
         {
-          "start": 254.47,
-          "end": 272.71,
+          "start": 283.54,
+          "end": 301.78,
           "role": "body",
           "text": "and intelligent overload-prevention cycle control— maintain 0 to 60°C with plus or minus 0.2°C precision at 37°C across 150, 250, 420,"
         },
         {
-          "start": 272.93,
-          "end": 283.35,
+          "start": 302.0,
+          "end": 312.18,
           "role": "body",
           "text": "and 700 liters in standard IR-150 through IR-700 and smart SIR-150 through SIR-700 models."
         },
         {
-          "start": 283.57,
-          "end": 296.53,
+          "start": 312.4,
+          "end": 326.48,
           "role": "body",
-          "text": "For aerated flask cultures, Digital Fuzzy Shaking Incubators cover 101-liter benchtop IS-20, 127-liter front-door IS-30,"
+          "text": "For aerated flask cultures, Series ⑤ Digital Fuzzy Shaking Incubators cover 101-liter benchtop IS-20, 127-liter front-door IS-30,"
         },
         {
-          "start": 296.75,
-          "end": 318.76,
+          "start": 326.7,
+          "end": 345.54,
           "role": "body",
-          "text": "and 229-liter top-door IS-10 (ambient plus 5 to 60°C, ±0.2°C), alongside refrigerated 10 to 60°C IS-20R, IS-30R, IS-10R, and illuminated IS-10RL—"
+          "text": "and large multi-top-door 229-liter IS-10 (ambient plus 5 to 60°C, ±0.2°C), alongside refrigerated 10 to 60°C IS-20R, IS-30R, IS-10R,"
         },
         {
-          "start": 318.98,
-          "end": 322.58,
+          "start": 345.76,
+          "end": 351.72,
           "role": "body",
-          "text": "all with universal platforms included."
+          "text": "and illuminated IS-10RL— all with universal platforms included."
         },
         {
-          "start": 323.3,
-          "end": 336.93,
+          "start": 352.44,
+          "end": 367.84,
           "role": "section",
-          "text": "Fourth, Temp and Humidity Chambers cover the minus 20 to plus 80/100°C Smart STH-155, 305, 420,"
+          "text": "Fourth, Series ⑥ Temp and Humidity Chambers cover the minus 20 to plus 80/100°C Smart STH-155, 305, 420,"
         },
         {
-          "start": 337.23,
-          "end": 344.79,
+          "start": 368.14,
+          "end": 375.78,
           "role": "body",
           "text": "and 800 with internal sliding 21-liter auto-refill tanks and large heated viewing windows;"
         },
         {
-          "start": 345.01,
-          "end": 362.19,
+          "start": 376.0,
+          "end": 386.46,
           "role": "body",
-          "text": "economy STH-E155 through STH-E800 with external 10-liter HDPE bottles and plain outer doors; and extreme minus 40°C dual-compressor THC-155, 400,"
+          "text": "economy STH-E155 through STH-E800 with external 10-liter HDPE bottles and plain outer doors;"
         },
         {
-          "start": 362.41,
-          "end": 368.29,
+          "start": 386.68,
+          "end": 400.36,
           "role": "body",
-          "text": "and 800 featuring separated humidification and 22-liter tanks."
+          "text": "and minus 40°C ultra-low-temperature precision dual-compressor THC-155, 400, and 800 featuring separated humidification and 22-liter tanks."
         },
         {
-          "start": 368.86,
-          "end": 387.61,
+          "start": 400.93,
+          "end": 420.92,
           "role": "closing",
-          "text": "Finally, Smart Plant Growth Chambers GC-450 and GC-1000 control 10 to 60°C and 30 to 95% RH (±1%) with calibrated lighting up to 15,000 lux."
+          "text": "Finally, Series ⑦ Smart Plant Growth Chambers GC-450 and GC-1000 control 10 to 60°C and 30 to 95% RH (±1%) with calibrated lighting up to 15,000 lux."
         }
       ]
     },
@@ -2051,9 +2075,9 @@
       "name": "Drying Ovens, Chambers & Desiccators",
       "description": "PMMA Desiccators, ON/SOF/WOC/SOV Ovens & DRYG/F/L-39",
       "sortOrder": 7,
-      "audioKrUrl": "/group-audio/voice-a-ovens-desiccators_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-ovens-desiccators_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-ovens-desiccators_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-ovens-desiccators_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-ovens-desiccators_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-ovens-desiccators_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -2081,79 +2105,79 @@
         },
         {
           "start": 48.23,
-          "end": 61.02,
+          "end": 61.31,
           "role": "body",
           "text": "범용 수동형 PMMA 데시케이터는33리터 규격의 실리카겔 트레이 자연 흡습형으로 일반 화학 시약, 초자 건조 보관에 적합한 모델로 세로형 가로형이 있고 모델명 DeLH은 DeLL입니다."
         },
         {
-          "start": 61.22,
-          "end": 76.8,
+          "start": 61.51,
+          "end": 77.09,
           "role": "body",
           "text": "정밀 렌즈, 전자부품, 일반 표준 시약에 적합한 자동습도조절 데시케이터는 세로형 가로형이 있는 33리터부터 대용량 207리터, 320리터, 604리터 규격을 제공하며 아날로그 방식과 디지털 제어 방식 제품이 있습니다."
         },
         {
-          "start": 77.45,
-          "end": 87.6,
+          "start": 77.74,
+          "end": 87.89,
           "role": "section",
           "text": "마지막으로 호박색의 UV 차단 모델은 33리터 규격으로 내장 전자 제습 유닛과 520nm 광선 차단 성능을 지녔습니다."
         },
         {
-          "start": 87.88,
-          "end": 96.81,
+          "start": 88.17,
+          "end": 97.1,
           "role": "body",
           "text": "진공데시케이터는 진공 감압펌프가 탑재된 7리터~48리터 규격으로 레진·에폭시 탈포, 분말 진공 건조에 적합합니다."
         },
         {
-          "start": 97.46,
-          "end": 104.99,
+          "start": 97.75,
+          "end": 105.28,
           "role": "section",
           "text": "둘째, 건조기/오븐 제품군은 송풍방식에 따라 자연대류식과 강제순환식으로 구분합니다."
         },
         {
-          "start": 105.27,
-          "end": 125.07,
+          "start": 105.56,
+          "end": 125.36,
           "role": "body",
           "text": "가벼운 분말(파우더), 건조 시 날리기 쉬운 시료 위주 연구실에서는 팬이 없는 자연대류식이 적합하고 세척한 초자류(비커·플라스크)와 수분이 많은 대량 시료를 빠르게 말려야 하는 곳과 많은 양을 한 번에 적재하는 경우에 열풍이 고르게 순환하는 강제순환식이 적합합니다."
         },
         {
-          "start": 125.27,
-          "end": 132.02,
+          "start": 125.56,
+          "end": 132.31,
           "role": "body",
           "text": "이 구분에 더해 각 각 스탠다드 조그다이얼 제어 모델과 터치스크린 제어 방식의 스마트 모델이 있으며,"
         },
         {
-          "start": 132.22,
-          "end": 142.66,
+          "start": 132.51,
+          "end": 142.95,
           "role": "body",
           "text": "자연대류식은 32리터부터 50리터, 105리터, 155리터 규격이 있고 강제순환식은 50리터, 105리터, 155리터, 305리터 규격입니다."
         },
         {
-          "start": 142.86,
-          "end": 155.39,
+          "start": 143.15,
+          "end": 155.67,
           "role": "body",
           "text": "또한 헤파필터가 부착된 청정 고온 건조기/오븐은 우수한 청정도를 장점으로 최대 250도까지 뛰어난 온도 정확도을 구현하는 데 560리터, 800리터의 대용량 규격이다."
         },
         {
-          "start": 155.59,
-          "end": 174.31,
+          "start": 155.87,
+          "end": 174.59,
           "role": "body",
           "text": "불활성 가스 치환 시스템 탑재 (Gas Exchangeable for Zero Oxidation)로 진공 감압(10~750 mmHg)을 통한 열 손상 없는 저온 초고속 건조 가능한 가스치환 정밀진공 건조기/오븐으로 스마트 모델은 자동 데이터 기록 및 USB 백업이 지원되며 20리터, 30리터, 70리터의 규격이다."
         },
         {
-          "start": 174.96,
-          "end": 193.36,
+          "start": 175.24,
+          "end": 193.65,
           "role": "section",
           "text": "셋째, 마찬가지로 각 각 자연대류식과 강제순환식 제품으로 나뉘어져 105리터와 155리터 규격에 온도범위 50℃～90℃와 정확도 ±1.0℃의 성능을 가진 다용도 드라잉 챔버로 건조, 굽기, 컨디셔닝, 큐어링, 예열 및 숙성에 적합합니다."
         },
         {
-          "start": 193.64,
-          "end": 200.36,
+          "start": 193.93,
+          "end": 200.65,
           "role": "body",
           "text": "전면 유리 도어와 디지털 PID 제어방식으로 155리터에는 바퀴가 장착되어 있습니다."
         },
         {
-          "start": 201.01,
-          "end": 219.52,
+          "start": 201.3,
+          "end": 219.81,
           "role": "section",
           "text": "마지막으로 에어필터 탑재로 위생적인 건열풍 시스템을 갖춘 건열풍건조기 DRYL-39는 시험관부터 메스실린더, 플라스크, 비커까지 크기가 다른 39개의 스테인리스 건조봉이 최적의 비율로 배치되어 한 번에 대량의 실험 기구를 거치가 가능합니다."
         }
@@ -2227,49 +2251,49 @@
         },
         {
           "start": 97.42,
-          "end": 109.85,
+          "end": 109.8,
           "role": "body",
           "text": "forced-air ovens circulate heated air uniformly for rapid drying of washed glassware and heavy wet batches, offered in 50, 105, 155, and 305 liters—"
         },
         {
-          "start": 110.07,
-          "end": 114.68,
+          "start": 110.02,
+          "end": 114.63,
           "role": "body",
           "text": "both available in standard Jog-Dial or smart touchscreen models."
         },
         {
-          "start": 114.9,
-          "end": 125.46,
+          "start": 114.85,
+          "end": 125.6,
           "role": "body",
           "text": "Completing the oven line are HEPA-filtered 560- and 800-liter Clean High-Temp Ovens up to 250°C, and 20-, 30-,"
         },
         {
-          "start": 125.68,
-          "end": 136.36,
+          "start": 125.82,
+          "end": 136.5,
           "role": "body",
           "text": "and 70-liter Gas-Exchangeable Vacuum Ovens (10 to 750 mmHg) preventing oxidation with smart auto-logging and USB backup."
         },
         {
-          "start": 137.08,
-          "end": 155.58,
+          "start": 137.22,
+          "end": 156.18,
           "role": "section",
           "text": "Third, Multi-Purpose Drying Chambers split into 105- and 155-liter gravity and forced-air units operating from 50 to 90°C (±1.0°C accuracy) with glass doors, digital PID control,"
         },
         {
-          "start": 155.88,
-          "end": 162.29,
+          "start": 156.48,
+          "end": 162.89,
           "role": "body",
           "text": "and standard casters on 155-liter sizes for drying, curing, and preheating."
         },
         {
-          "start": 162.51,
-          "end": 173.84,
+          "start": 163.11,
+          "end": 174.44,
           "role": "body",
           "text": "Finally, the hygienic filtered-air Labware Dryer DRYL-39 features 39 assorted stainless-steel pegs to mount test tubes, graduated cylinders, flasks,"
         },
         {
-          "start": 174.41,
-          "end": 176.71,
+          "start": 175.01,
+          "end": 177.31,
           "role": "closing",
           "text": "and beakers at once."
         }
@@ -2307,85 +2331,85 @@
         },
         {
           "start": 53.66,
-          "end": 67.97,
+          "end": 68.02,
           "role": "body",
           "text": "Manual 33-liter vertical DeLH and horizontal DeLL units protect routine reagents and glassware; Auto-Dry desiccators scale from 33 liters to 207, 320,"
         },
         {
-          "start": 68.19,
-          "end": 76.35,
+          "start": 68.24,
+          "end": 76.4,
           "role": "body",
           "text": "and 604 liters in both analog and digital control for precision optics and electronics;"
         },
         {
-          "start": 76.57,
-          "end": 83.86,
+          "start": 76.62,
+          "end": 83.98,
           "role": "body",
           "text": "33-liter amber UV-blocking models filter wavelengths below 520 nanometers;"
         },
         {
-          "start": 84.08,
-          "end": 93.04,
+          "start": 84.2,
+          "end": 93.18,
           "role": "body",
           "text": "and 7- to 48-liter Vacuum Desiccators with vacuum pumps handle resin degassing and powder vacuum drying."
         },
         {
-          "start": 93.76,
-          "end": 98.29,
+          "start": 93.9,
+          "end": 98.44,
           "role": "section",
           "text": "Second, Drying Ovens divide by convection mode."
         },
         {
-          "start": 98.59,
-          "end": 111.65,
+          "start": 98.74,
+          "end": 111.82,
           "role": "body",
           "text": "Gravity-air ovens operate without a fan so fine powders never blow away, offered in 32, 50, 105, and 155 liters;"
         },
         {
-          "start": 111.87,
-          "end": 127.68,
+          "start": 112.04,
+          "end": 128.0,
           "role": "body",
           "text": "forced-air ovens circulate heated air uniformly for rapid drying of washed glassware and heavy wet batches, offered in 50, 105, 155, and 305 liters—"
         },
         {
-          "start": 127.9,
-          "end": 133.52,
+          "start": 128.22,
+          "end": 133.83,
           "role": "body",
           "text": "both available in standard Jog-Dial or smart touchscreen models."
         },
         {
-          "start": 133.74,
-          "end": 146.03,
+          "start": 134.05,
+          "end": 146.92,
           "role": "body",
           "text": "Completing the oven line are HEPA-filtered 560- and 800-liter Clean High-Temp Ovens up to 250°C, and 20-, 30-,"
         },
         {
-          "start": 146.25,
-          "end": 158.06,
+          "start": 147.14,
+          "end": 158.99,
           "role": "body",
           "text": "and 70-liter Gas-Exchangeable Vacuum Ovens (10 to 750 mmHg) preventing oxidation with smart auto-logging and USB backup."
         },
         {
-          "start": 158.78,
-          "end": 180.35,
+          "start": 159.71,
+          "end": 181.98,
           "role": "section",
           "text": "Third, Multi-Purpose Drying Chambers split into 105- and 155-liter gravity and forced-air units operating from 50 to 90°C (±1.0°C accuracy) with glass doors, digital PID control,"
         },
         {
-          "start": 180.65,
-          "end": 188.28,
+          "start": 182.28,
+          "end": 189.96,
           "role": "body",
           "text": "and standard casters on 155-liter sizes for drying, curing, and preheating."
         },
         {
-          "start": 188.5,
-          "end": 201.15,
+          "start": 190.18,
+          "end": 202.5,
           "role": "body",
           "text": "Finally, the hygienic filtered-air Labware Dryer DRYL-39 features 39 assorted stainless-steel pegs to mount test tubes, graduated cylinders, flasks,"
         },
         {
-          "start": 201.72,
-          "end": 204.39,
+          "start": 203.07,
+          "end": 205.73,
           "role": "closing",
           "text": "and beakers at once."
         }
@@ -2396,9 +2420,9 @@
       "name": "Baths, Circulators & Chillers",
       "description": "WB/WCB/WHB/WEB/SB Baths, CHI Chillers & WCT Cold Traps",
       "sortOrder": 8,
-      "audioKrUrl": "/group-audio/voice-a-baths-circulators_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-baths-circulators_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-baths-circulators_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-baths-circulators_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-baths-circulators_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-baths-circulators_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -2596,97 +2620,97 @@
         },
         {
           "start": 56.91,
-          "end": 65.12,
+          "end": 65.1,
           "role": "body",
           "text": "and WCB-22 continuously circulate bath water with a 5-liter-per-minute pump so there are no stagnant thermal pockets—"
         },
         {
-          "start": 65.34,
-          "end": 73.02,
+          "start": 65.32,
+          "end": 73.0,
           "role": "body",
           "text": "maintaining identical temperatures anywhere inside the tank with plus or minus 0.2°C uniformity—"
         },
         {
-          "start": 73.24,
-          "end": 79.74,
+          "start": 73.22,
+          "end": 79.72,
           "role": "body",
           "text": "and allow hose connections to supply heated water to adjacent instruments such as rotary evaporators."
         },
         {
-          "start": 79.96,
-          "end": 93.93,
+          "start": 79.94,
+          "end": 93.88,
           "role": "body",
           "text": "In addition, the standalone head-only models WCB-11H and WCB-22H pump constant-temperature water from inside a bath through silicone tubing to circulate across the heat-exchange coils of external equipment—"
         },
         {
-          "start": 94.15,
-          "end": 100.34,
+          "start": 94.1,
+          "end": 100.3,
           "role": "body",
           "text": "such as jacketed reactors, condensers, and viscometers— and return it back to the bath."
         },
         {
-          "start": 100.56,
-          "end": 113.5,
+          "start": 100.52,
+          "end": 113.98,
           "role": "body",
           "text": "For 100 to 250°C reactions, WHB-6, 11, and 22 High-Temp Oil Baths use 50-millimeter ceramic-fiber insulation; WEB-4, 6,"
         },
         {
-          "start": 113.72,
-          "end": 126.34,
+          "start": 114.2,
+          "end": 126.82,
           "role": "body",
           "text": "and 8 multi-place Extraction Baths include concentric rings and holding frames for Soxhlet and COD testing; and 18-, 30-, and 45-liter SB-18, SB-30,"
         },
         {
-          "start": 126.56,
-          "end": 134.72,
+          "start": 127.04,
+          "end": 135.2,
           "role": "body",
           "text": "and SB-45 Shaking Water Baths deliver quiet digital reciprocating shaking for flasks and tubes up to 2 liters."
         },
         {
-          "start": 135.44,
-          "end": 140.12,
+          "start": 135.92,
+          "end": 140.6,
           "role": "section",
           "text": "Second are Chillers, Bath Circulators, and Cold Traps."
         },
         {
-          "start": 140.42,
-          "end": 157.03,
+          "start": 140.9,
+          "end": 157.51,
           "role": "body",
           "text": "Classical Chillers CHI5-30 through CHI50-30 in 5 to 50 liters cool down to minus 30°C with a high-performance pump up to 30 liters per minute, two flexible insulated stainless-steel hoses (0.7 m and 1 m),"
         },
         {
-          "start": 157.25,
-          "end": 161.86,
+          "start": 157.73,
+          "end": 162.34,
           "role": "body",
           "text": "and casters for 1 to 50 liter reactors and evaporators."
         },
         {
-          "start": 162.08,
-          "end": 165.46,
+          "start": 162.56,
+          "end": 166.66,
           "role": "body",
           "text": "Premium Chillers CHI-20, CHI-30,"
         },
         {
-          "start": 165.68,
-          "end": 177.52,
+          "start": 166.88,
+          "end": 179.05,
           "role": "body",
           "text": "and CHI-50 cool down to minus 20°C with up to 27 meters of lift head at 3.3 bar for demanding long-run 1 to 50 liter reaction systems and evaporators."
         },
         {
-          "start": 177.74,
-          "end": 197.99,
+          "start": 179.27,
+          "end": 199.53,
           "role": "body",
           "text": "Dual-purpose refrigerated and heating bath circulators CL (minus 35 to plus 150°C) in 8 to 30 liters and CR (minus 25 to plus 150°C) in 8 to 30 liters guarantee uniform internal and external circulation up to 25 liters per minute,"
         },
         {
-          "start": 198.21,
-          "end": 214.44,
+          "start": 199.75,
+          "end": 215.97,
           "role": "body",
           "text": "while CFC-free Cold Trap Baths WCT-40 (minus 40 to minus 20°C) and WCT-80 (minus 80 to minus 65°C) freeze moisture and corrosive vapors safely before they reach vacuum pumps."
         },
         {
-          "start": 215.16,
-          "end": 243.14,
+          "start": 216.69,
+          "end": 244.68,
           "role": "section",
           "text": "Third are our newest specialized baths: 4-liter and 6.5-liter Transparent Precision Viscosity Baths holding up to five viscometers with five stainless-steel lids at plus 5 to 200°C (±1.0°C), alongside Multi-Purpose Magnetic Stirring Baths equipped with stainless-steel heaters for both oil and water baths using synchronized stirrers for uniform high-viscosity temperature control."
         }
@@ -2724,109 +2748,109 @@
         },
         {
           "start": 45.36,
-          "end": 58.01,
+          "end": 58.3,
           "role": "body",
           "text": "General-purpose WB water baths cover 6, 12, and 22 liters from 5 to 100°C at plus or minus 0.1°C."
         },
         {
-          "start": 58.23,
-          "end": 64.68,
+          "start": 58.52,
+          "end": 64.78,
           "role": "body",
           "text": "Precision internal-circulation water baths WCB-6, WCB-11,"
         },
         {
-          "start": 64.9,
-          "end": 75.1,
+          "start": 65.0,
+          "end": 74.58,
           "role": "body",
           "text": "and WCB-22 continuously circulate bath water with a 5-liter-per-minute pump so there are no stagnant thermal pockets—"
         },
         {
-          "start": 75.32,
-          "end": 84.54,
+          "start": 74.8,
+          "end": 84.01,
           "role": "body",
           "text": "maintaining identical temperatures anywhere inside the tank with plus or minus 0.2°C uniformity—"
         },
         {
-          "start": 84.76,
-          "end": 92.18,
+          "start": 84.23,
+          "end": 91.65,
           "role": "body",
           "text": "and allow hose connections to supply heated water to adjacent instruments such as rotary evaporators."
         },
         {
-          "start": 92.4,
-          "end": 109.05,
+          "start": 91.87,
+          "end": 108.21,
           "role": "body",
           "text": "In addition, the standalone head-only models WCB-11H and WCB-22H pump constant-temperature water from inside a bath through silicone tubing to circulate across the heat-exchange coils of external equipment—"
         },
         {
-          "start": 109.27,
-          "end": 116.3,
+          "start": 108.43,
+          "end": 115.46,
           "role": "body",
           "text": "such as jacketed reactors, condensers, and viscometers— and return it back to the bath."
         },
         {
-          "start": 116.52,
-          "end": 130.76,
+          "start": 115.68,
+          "end": 129.75,
           "role": "body",
           "text": "For 100 to 250°C reactions, WHB-6, 11, and 22 High-Temp Oil Baths use 50-millimeter ceramic-fiber insulation; WEB-4, 6,"
         },
         {
-          "start": 130.98,
-          "end": 145.86,
+          "start": 129.97,
+          "end": 144.39,
           "role": "body",
           "text": "and 8 multi-place Extraction Baths include concentric rings and holding frames for Soxhlet and COD testing; and 18-, 30-, and 45-liter SB-18, SB-30,"
         },
         {
-          "start": 146.08,
-          "end": 155.34,
+          "start": 144.61,
+          "end": 153.61,
           "role": "body",
           "text": "and SB-45 Shaking Water Baths deliver quiet digital reciprocating shaking for flasks and tubes up to 2 liters."
         },
         {
-          "start": 156.06,
-          "end": 161.32,
+          "start": 154.33,
+          "end": 159.59,
           "role": "section",
           "text": "Second are Chillers, Bath Circulators, and Cold Traps."
         },
         {
-          "start": 161.62,
-          "end": 180.31,
+          "start": 159.89,
+          "end": 178.63,
           "role": "body",
           "text": "Classical Chillers CHI5-30 through CHI50-30 in 5 to 50 liters cool down to minus 30°C with a high-performance pump up to 30 liters per minute, two flexible insulated stainless-steel hoses (0.7 m and 1 m),"
         },
         {
-          "start": 180.53,
-          "end": 185.74,
+          "start": 178.85,
+          "end": 184.13,
           "role": "body",
           "text": "and casters for 1 to 50 liter reactors and evaporators."
         },
         {
-          "start": 185.96,
-          "end": 189.87,
+          "start": 184.35,
+          "end": 188.67,
           "role": "body",
           "text": "Premium Chillers CHI-20, CHI-30,"
         },
         {
-          "start": 190.09,
-          "end": 204.42,
+          "start": 188.89,
+          "end": 203.8,
           "role": "body",
           "text": "and CHI-50 cool down to minus 20°C with up to 27 meters of lift head at 3.3 bar for demanding long-run 1 to 50 liter reaction systems and evaporators."
         },
         {
-          "start": 204.64,
-          "end": 228.62,
+          "start": 204.02,
+          "end": 228.64,
           "role": "body",
           "text": "Dual-purpose refrigerated and heating bath circulators CL (minus 35 to plus 150°C) in 8 to 30 liters and CR (minus 25 to plus 150°C) in 8 to 30 liters guarantee uniform internal and external circulation up to 25 liters per minute,"
         },
         {
-          "start": 228.84,
-          "end": 247.87,
+          "start": 228.86,
+          "end": 247.51,
           "role": "body",
           "text": "while CFC-free Cold Trap Baths WCT-40 (minus 40 to minus 20°C) and WCT-80 (minus 80 to minus 65°C) freeze moisture and corrosive vapors safely before they reach vacuum pumps."
         },
         {
-          "start": 248.59,
-          "end": 282.28,
+          "start": 248.23,
+          "end": 282.0,
           "role": "section",
           "text": "Third are our newest specialized baths: 4-liter and 6.5-liter Transparent Precision Viscosity Baths holding up to five viscometers with five stainless-steel lids at plus 5 to 200°C (±1.0°C), alongside Multi-Purpose Magnetic Stirring Baths equipped with stainless-steel heaters for both oil and water baths using synchronized stirrers for uniform high-viscosity temperature control."
         }
@@ -2837,9 +2861,9 @@
       "name": "Dry Blocks & Heating Mantles",
       "description": "HB Dry Bath Blocks, Flask/Reaction Mantles & WHM",
       "sortOrder": 9,
-      "audioKrUrl": "/group-audio/voice-a-blocks-mantles_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-blocks-mantles_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-blocks-mantles_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-blocks-mantles_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-blocks-mantles_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-blocks-mantles_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -3015,61 +3039,61 @@
         },
         {
           "start": 18.38,
-          "end": 29.32,
+          "end": 29.37,
           "role": "hook",
           "text": "dry blocks hold 0.2 to 50 milliliter tubes cleanly inside anodized aluminum wells for enzyme reactions and DNA denaturation,"
         },
         {
-          "start": 29.82,
-          "end": 43.62,
+          "start": 29.87,
+          "end": 43.67,
           "role": "body",
           "text": "while heating mantles wrap heat-resistant fiberglass and nickel-chromium coils around beakers, flasks, and cylindrical reactors up to 450 or 650°C."
         },
         {
-          "start": 44.34,
-          "end": 72.52,
+          "start": 44.39,
+          "end": 71.7,
           "role": "section",
           "text": "First are Dry Bath Heating Blocks: static single-block HB-48 (+5 to 150°C, 48 wells), independent dual-zone HB-96D (96 wells), tool-free magnetic-swap heating-and-mixing HB-M24 (24 wells, 200 to 1,500 rpm), all-in-one heating, cooling,"
         },
         {
-          "start": 72.82,
-          "end": 88.34,
+          "start": 72.0,
+          "end": 87.24,
           "role": "body",
           "text": "and mixing HB-MR24 (0.1 to 100°C), and dual-Peltier cooling-and-heating HB-R48 (-5 to 95°C, 48 wells)."
         },
         {
-          "start": 89.06,
-          "end": 120.12,
+          "start": 87.96,
+          "end": 119.02,
           "role": "section",
           "text": "Second are Heating Mantles and Temperature Controllers, organized by vessel geometry: Beaker Mantles (100 ml to 10 L, 450°C), Round-Bottom Flask Mantles (50 ml to 100 L, 450°C and 650°C), Cylindrical and Bottom-Outlet Reactor Mantles (100 ml to 100 L),"
         },
         {
-          "start": 120.42,
-          "end": 134.6,
+          "start": 119.32,
+          "end": 133.5,
           "role": "body",
           "text": "and 3- and 6-Place Multi-Mantles (250 to 1,000 ml) compatible with DURAN, GLASCO, and PYREX flasks for Kjeldahl, Soxhlet extraction, reflux,"
         },
         {
-          "start": 134.82,
-          "end": 136.91,
+          "start": 133.72,
+          "end": 135.81,
           "role": "body",
           "text": "and distillation."
         },
         {
-          "start": 137.13,
-          "end": 150.38,
+          "start": 136.03,
+          "end": 149.28,
           "role": "body",
           "text": "They are split between Built-in front-dial units and Remote-Controlled units paired with optional analog or digital K-type temperature controllers, as well as Basic vs. Magnetic-Stirring versions—"
         },
         {
-          "start": 150.6,
-          "end": 167.09,
+          "start": 149.5,
+          "end": 165.98,
           "role": "body",
           "text": "shipping with PTFE octagonal stir bars (L38mm) for beakers or oval stir bars (L25mm) for round vessels, available either as standalone units or complete sets with stands, clamps,"
         },
         {
-          "start": 167.66,
-          "end": 170.06,
+          "start": 166.55,
+          "end": 168.95,
           "role": "closing",
           "text": "and sensor holders."
         }
@@ -3080,9 +3104,9 @@
       "name": "Rotary Vacuum Evaporators",
       "description": "Premium EVA02/05 & Large-Scale WEV-1001 to WEV-1050",
       "sortOrder": 10,
-      "audioKrUrl": "/group-audio/voice-a-evaporators_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-evaporators_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-evaporators_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-evaporators_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-evaporators_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-evaporators_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -3166,55 +3190,55 @@
         },
         {
           "start": 22.91,
-          "end": 40.84,
+          "end": 40.94,
           "role": "hook",
           "text": "Daihan Scientific's lineup divides into two series paired with vacuum pumps and chillers: Premium Rotary Vacuum Evaporators operating up to 200°C at 10 to 300 rpm across 0.1 to 2 liter and 3- and 5-liter scales;"
         },
         {
-          "start": 41.34,
-          "end": 55.26,
+          "start": 41.44,
+          "end": 55.36,
           "role": "body",
           "text": "and Digital Rotary Evaporators in vertical and diagonal configurations up to 100°C across 0.5 to 2 liter (10 to 180 rpm), 5-, 10-,"
         },
         {
-          "start": 55.48,
-          "end": 64.89,
+          "start": 55.58,
+          "end": 64.98,
           "role": "body",
           "text": "and 20-liter (20 to 130 rpm), and 50-liter (20 to 110 rpm) capacities."
         },
         {
-          "start": 65.61,
-          "end": 80.34,
+          "start": 65.7,
+          "end": 80.44,
           "role": "section",
           "text": "Detailed models in the 0.1 to 5 liter Premium EVA Series include EVA02-D29, EVA02-A24, and large 3 to 5 liter EVA05-D29—"
         },
         {
-          "start": 80.64,
-          "end": 94.28,
+          "start": 80.74,
+          "end": 94.37,
           "role": "body",
           "text": "featuring 10 to 300 rpm automatic reverse rotation, 10-step immersion angle adjustment, grease-free PTFE and Viton seals, a detachable digital bath, DURAN glass flasks,"
         },
         {
-          "start": 94.5,
-          "end": 101.7,
+          "start": 94.59,
+          "end": 101.79,
           "role": "body",
           "text": "and a 195-millimeter motorized auto-lift that automatically raises the flask during power failures."
         },
         {
-          "start": 102.42,
-          "end": 121.93,
+          "start": 102.51,
+          "end": 122.02,
           "role": "section",
           "text": "Meanwhile, our Digital Rotary Evaporator WEV series spans economical 0.5 to 2 liter PID-controlled vertical WEV-1001V and diagonal WEV-1001L units alongside pilot-scale 5-, 10-, 20-,"
         },
         {
-          "start": 122.23,
-          "end": 129.67,
+          "start": 122.32,
+          "end": 129.76,
           "role": "body",
           "text": "and 50-liter models WEV-1005, 1010, 1020, and 1050—"
         },
         {
-          "start": 130.24,
-          "end": 141.13,
+          "start": 130.33,
+          "end": 141.23,
           "role": "closing",
           "text": "covering every scale from 0.1-liter R&D to 50-liter pilot recovery with double PTFE and Viton sealing and motorized stainless-steel baths."
         }
@@ -3234,55 +3258,55 @@
         },
         {
           "start": 25.94,
-          "end": 45.74,
+          "end": 46.1,
           "role": "hook",
           "text": "Daihan Scientific's lineup divides into two series paired with vacuum pumps and chillers: Premium Rotary Vacuum Evaporators operating up to 200°C at 10 to 300 rpm across 0.1 to 2 liter and 3- and 5-liter scales;"
         },
         {
-          "start": 46.24,
-          "end": 60.35,
+          "start": 46.6,
+          "end": 60.73,
           "role": "body",
           "text": "and Digital Rotary Evaporators in vertical and diagonal configurations up to 100°C across 0.5 to 2 liter (10 to 180 rpm), 5-, 10-,"
         },
         {
-          "start": 60.57,
-          "end": 70.26,
+          "start": 60.95,
+          "end": 70.77,
           "role": "body",
           "text": "and 20-liter (20 to 130 rpm), and 50-liter (20 to 110 rpm) capacities."
         },
         {
-          "start": 70.98,
-          "end": 87.02,
+          "start": 71.49,
+          "end": 87.59,
           "role": "section",
           "text": "Detailed models in the 0.1 to 5 liter Premium EVA Series include EVA02-D29, EVA02-A24, and large 3 to 5 liter EVA05-D29—"
         },
         {
-          "start": 87.32,
-          "end": 101.02,
+          "start": 87.89,
+          "end": 101.6,
           "role": "body",
           "text": "featuring 10 to 300 rpm automatic reverse rotation, 10-step immersion angle adjustment, grease-free PTFE and Viton seals, a detachable digital bath, DURAN glass flasks,"
         },
         {
-          "start": 101.24,
-          "end": 109.57,
+          "start": 101.82,
+          "end": 110.14,
           "role": "body",
           "text": "and a 195-millimeter motorized auto-lift that automatically raises the flask during power failures."
         },
         {
-          "start": 110.29,
-          "end": 130.35,
+          "start": 110.86,
+          "end": 130.71,
           "role": "section",
           "text": "Meanwhile, our Digital Rotary Evaporator WEV series spans economical 0.5 to 2 liter PID-controlled vertical WEV-1001V and diagonal WEV-1001L units alongside pilot-scale 5-, 10-, 20-,"
         },
         {
-          "start": 130.65,
-          "end": 138.74,
+          "start": 131.01,
+          "end": 138.52,
           "role": "body",
           "text": "and 50-liter models WEV-1005, 1010, 1020, and 1050—"
         },
         {
-          "start": 139.31,
-          "end": 151.62,
+          "start": 139.09,
+          "end": 151.48,
           "role": "closing",
           "text": "covering every scale from 0.1-liter R&D to 50-liter pilot recovery with double PTFE and Viton sealing and motorized stainless-steel baths."
         }
@@ -3293,9 +3317,9 @@
       "name": "ULT Freezers & Lab Refrigerators",
       "description": "-95°C DuoFreez, -86°C UniFreez, WLF & Ref.L/B/P",
       "sortOrder": 11,
-      "audioKrUrl": "/group-audio/voice-a-freezers-fridges_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-freezers-fridges_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-freezers-fridges_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-freezers-fridges_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-freezers-fridges_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-freezers-fridges_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -3409,91 +3433,91 @@
         },
         {
           "start": 41.8,
-          "end": 54.45,
+          "end": 54.78,
           "role": "body",
           "text": "and filter-free design; alongside compact 25- and 82-liter personal benchtop and underbench ULT freezers, minus 45 to minus 15°C safety ULT freezers,"
         },
         {
-          "start": 54.67,
-          "end": 63.28,
+          "start": 55.0,
+          "end": 63.62,
           "role": "body",
           "text": "and minus 35 to minus 15°C Bio Freezers in 330, 420, and 600 liters."
         },
         {
-          "start": 63.5,
-          "end": 75.34,
+          "start": 63.84,
+          "end": 75.67,
           "role": "body",
           "text": "Model codes start with Fre400, Fre500, Fre700, and Fre800 across 393, 503, 714,"
         },
         {
-          "start": 75.56,
-          "end": 87.17,
+          "start": 75.89,
+          "end": 87.51,
           "role": "body",
           "text": "and 812 liters, followed by suffixes indicating temperature tier and recorder configuration: energy-efficient E95, E90, E86, and E80,"
         },
         {
-          "start": 87.39,
-          "end": 95.84,
+          "start": 87.73,
+          "end": 96.18,
           "role": "body",
           "text": "and recorder-equipped B95, B90, B86, underbench B86U, B80, and B45—"
         },
         {
-          "start": 96.06,
-          "end": 107.56,
+          "start": 96.4,
+          "end": 108.42,
           "role": "body",
           "text": "where E90/B90 denote minus 90°C and E80/B80 denote minus 80°C on large 714- and 812-liter models."
         },
         {
-          "start": 107.78,
-          "end": 122.25,
+          "start": 108.64,
+          "end": 123.11,
           "role": "body",
           "text": "Ultra-low freezing below minus 86°C prevents the sharp ice crystals formed at minus 20°C from rupturing cell membranes, locking water into smooth glass to preserve DNA, viruses, vaccines,"
         },
         {
-          "start": 122.47,
-          "end": 124.68,
+          "start": 123.33,
+          "end": 125.54,
           "role": "body",
           "text": "and cells for years."
         },
         {
-          "start": 124.9,
-          "end": 135.26,
+          "start": 125.76,
+          "end": 136.13,
           "role": "body",
           "text": "All smart lines include CFC-free refrigerants, automatic vacuum breakers, filter-free condensers, 7-inch Smart-Lab touchscreens, smart app monitoring,"
         },
         {
-          "start": 135.48,
-          "end": 140.19,
+          "start": 136.35,
+          "end": 141.05,
           "role": "body",
           "text": "and CE, GD, or medical UL certifications."
         },
         {
-          "start": 140.91,
-          "end": 151.61,
+          "start": 141.77,
+          "end": 152.48,
           "role": "section",
           "text": "Our Refrigerators divide into laboratory, blood bank, reagent/pharma, and vaccine lines: 150, 280, 600,"
         },
         {
-          "start": 151.91,
-          "end": 158.94,
+          "start": 152.78,
+          "end": 159.81,
           "role": "body",
           "text": "and 1,300 liter Smart Lab Refrigerators uniquely supporting 0 to 10°C;"
         },
         {
-          "start": 159.16,
-          "end": 168.93,
+          "start": 160.03,
+          "end": 169.8,
           "role": "body",
           "text": "2 to 10°C Blood Bank Refrigerators with dual-mainboard redundancy, 7-day circular chart recorders, and 100-percent drawer shelves;"
         },
         {
-          "start": 169.15,
-          "end": 181.51,
+          "start": 170.02,
+          "end": 182.74,
           "role": "body",
           "text": "compact 105- and 295-liter Reagent and Pharma Refrigerators with dual-mainboard safety; and 150- to 1,300-liter Vaccine and Pharmaceutical Refrigerators—"
         },
         {
-          "start": 182.08,
-          "end": 189.04,
+          "start": 183.31,
+          "end": 190.27,
           "role": "closing",
           "text": "all featuring Smart-Lab™ eco-friendly precision refrigeration and Dual Evaporator natural defrost."
         }
@@ -3525,91 +3549,91 @@
         },
         {
           "start": 47.13,
-          "end": 61.43,
+          "end": 61.82,
           "role": "body",
           "text": "and filter-free design; alongside compact 25- and 82-liter personal benchtop and underbench ULT freezers, minus 45 to minus 15°C safety ULT freezers,"
         },
         {
-          "start": 61.65,
-          "end": 72.43,
+          "start": 62.04,
+          "end": 72.84,
           "role": "body",
           "text": "and minus 35 to minus 15°C Bio Freezers in 330, 420, and 600 liters."
         },
         {
-          "start": 72.65,
-          "end": 86.78,
+          "start": 73.06,
+          "end": 87.19,
           "role": "body",
           "text": "Model codes start with Fre400, Fre500, Fre700, and Fre800 across 393, 503, 714,"
         },
         {
-          "start": 87.0,
-          "end": 99.63,
+          "start": 87.41,
+          "end": 100.04,
           "role": "body",
           "text": "and 812 liters, followed by suffixes indicating temperature tier and recorder configuration: energy-efficient E95, E90, E86, and E80,"
         },
         {
-          "start": 99.85,
-          "end": 108.42,
+          "start": 100.26,
+          "end": 108.82,
           "role": "body",
           "text": "and recorder-equipped B95, B90, B86, underbench B86U, B80, and B45—"
         },
         {
-          "start": 108.64,
-          "end": 122.32,
+          "start": 109.04,
+          "end": 123.56,
           "role": "body",
           "text": "where E90/B90 denote minus 90°C and E80/B80 denote minus 80°C on large 714- and 812-liter models."
         },
         {
-          "start": 122.54,
-          "end": 138.93,
+          "start": 123.78,
+          "end": 140.18,
           "role": "body",
           "text": "Ultra-low freezing below minus 86°C prevents the sharp ice crystals formed at minus 20°C from rupturing cell membranes, locking water into smooth glass to preserve DNA, viruses, vaccines,"
         },
         {
-          "start": 139.15,
-          "end": 141.48,
+          "start": 140.4,
+          "end": 142.72,
           "role": "body",
           "text": "and cells for years."
         },
         {
-          "start": 141.7,
-          "end": 153.65,
+          "start": 142.94,
+          "end": 154.9,
           "role": "body",
           "text": "All smart lines include CFC-free refrigerants, automatic vacuum breakers, filter-free condensers, 7-inch Smart-Lab touchscreens, smart app monitoring,"
         },
         {
-          "start": 153.87,
-          "end": 158.43,
+          "start": 155.12,
+          "end": 159.68,
           "role": "body",
           "text": "and CE, GD, or medical UL certifications."
         },
         {
-          "start": 159.15,
-          "end": 171.46,
+          "start": 160.4,
+          "end": 172.71,
           "role": "section",
           "text": "Our Refrigerators divide into laboratory, blood bank, reagent/pharma, and vaccine lines: 150, 280, 600,"
         },
         {
-          "start": 171.76,
-          "end": 179.87,
+          "start": 173.01,
+          "end": 181.19,
           "role": "body",
           "text": "and 1,300 liter Smart Lab Refrigerators uniquely supporting 0 to 10°C;"
         },
         {
-          "start": 180.09,
-          "end": 191.52,
+          "start": 181.41,
+          "end": 192.84,
           "role": "body",
           "text": "2 to 10°C Blood Bank Refrigerators with dual-mainboard redundancy, 7-day circular chart recorders, and 100-percent drawer shelves;"
         },
         {
-          "start": 191.74,
-          "end": 207.1,
+          "start": 193.06,
+          "end": 208.9,
           "role": "body",
           "text": "compact 105- and 295-liter Reagent and Pharma Refrigerators with dual-mainboard safety; and 150- to 1,300-liter Vaccine and Pharmaceutical Refrigerators—"
         },
         {
-          "start": 207.67,
-          "end": 215.27,
+          "start": 209.47,
+          "end": 217.07,
           "role": "closing",
           "text": "all featuring Smart-Lab™ eco-friendly precision refrigeration and Dual Evaporator natural defrost."
         }
@@ -3869,9 +3893,9 @@
       "name": "Balances & Scales",
       "description": "Kern® & DAIHAN® Analytical, Precision, Counting & Moisture",
       "sortOrder": 13,
-      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=32",
-      "audioEnUrl": "/group-audio/voice-a-balances-scales_en_us.mp3?v=32",
-      "audioEnInUrl": "/group-audio/voice-a-balances-scales_en_in.mp3?v=32",
+      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=33",
+      "audioEnUrl": "/group-audio/voice-a-balances-scales_en_us.mp3?v=33",
+      "audioEnInUrl": "/group-audio/voice-a-balances-scales_en_in.mp3?v=33",
       "krCues": [
         {
           "start": 0.0,
@@ -3985,13 +4009,13 @@
         },
         {
           "start": 81.75,
-          "end": 113.84,
+          "end": 113.81,
           "role": "section",
           "text": "Second, DAIHAN balances and scales deliver outstanding local value backed by calibration certificates and traceability: 0.1-milligram WBA-220 and Auto-CAL WBA-220A, 1-milligram WBA-320 and 620 series, economical BALD and BA models, 100-hour battery bench scales Bah32P and Bah60P, 150-kilogram BAB platform scales, mobile chair scale BAC-M501,"
         },
         {
-          "start": 114.49,
-          "end": 122.45,
+          "start": 114.46,
+          "end": 122.43,
           "role": "closing",
           "text": "and the 5-inch touchscreen halogen moisture analyzer BAL-110M featuring a German HBM load sensor."
         }
@@ -4041,13 +4065,13 @@
         },
         {
           "start": 89.79,
-          "end": 126.12,
+          "end": 125.31,
           "role": "section",
           "text": "Second, DAIHAN balances and scales deliver outstanding local value backed by calibration certificates and traceability: 0.1-milligram WBA-220 and Auto-CAL WBA-220A, 1-milligram WBA-320 and 620 series, economical BALD and BA models, 100-hour battery bench scales Bah32P and Bah60P, 150-kilogram BAB platform scales, mobile chair scale BAC-M501,"
         },
         {
-          "start": 126.77,
-          "end": 135.8,
+          "start": 125.96,
+          "end": 135.37,
           "role": "closing",
           "text": "and the 5-inch touchscreen halogen moisture analyzer BAL-110M featuring a German HBM load sensor."
         }

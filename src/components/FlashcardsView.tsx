@@ -145,6 +145,11 @@ export const FlashcardsView: React.FC = () => {
               {c.name} ({flashcards.filter((f) => f.categoryId === c.id).length})
             </option>
           ))}
+          {flashcards.some((f) => f.categoryId === 'miscellaneous') && (
+            <option value="miscellaneous">
+              Miscellaneous ({flashcards.filter((f) => f.categoryId === 'miscellaneous').length})
+            </option>
+          )}
         </select>
       </div>
 
@@ -183,7 +188,8 @@ export const FlashcardsView: React.FC = () => {
               <div className="absolute inset-0 backface-hidden bg-gradient-to-br from-[#0f2942] to-[#1a436b] text-white rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col justify-between">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-xs sm:text-sm font-semibold px-3 py-1 rounded-full bg-white/15">
-                    {categories.find((c) => c.id === current.categoryId)?.name || 'General'}
+                    {categories.find((c) => c.id === current.categoryId)?.name ||
+                      (current.categoryId === 'miscellaneous' ? 'Miscellaneous' : 'General')}
                   </span>
                   <button
                     type="button"

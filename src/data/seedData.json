@@ -2075,9 +2075,9 @@
       "name": "Drying Ovens, Chambers & Desiccators",
       "description": "PMMA Desiccators, ON/SOF/WOC/SOV Ovens & DRYG/F/L-39",
       "sortOrder": 7,
-      "audioKrUrl": "/group-audio/voice-a-ovens-desiccators_kr.mp3?v=33",
-      "audioEnUrl": "/group-audio/voice-a-ovens-desiccators_en_us.mp3?v=33",
-      "audioEnInUrl": "/group-audio/voice-a-ovens-desiccators_en_in.mp3?v=33",
+      "audioKrUrl": "/group-audio/voice-a-ovens-desiccators_kr.mp3?v=34",
+      "audioEnUrl": "/group-audio/voice-a-ovens-desiccators_en_us.mp3?v=34",
+      "audioEnInUrl": "/group-audio/voice-a-ovens-desiccators_en_in.mp3?v=34",
       "krCues": [
         {
           "start": 0.0,
@@ -2159,25 +2159,25 @@
         },
         {
           "start": 155.87,
-          "end": 174.59,
+          "end": 174.74,
           "role": "body",
-          "text": "불활성 가스 치환 시스템 탑재 (Gas Exchangeable for Zero Oxidation)로 진공 감압(10~750 mmHg)을 통한 열 손상 없는 저온 초고속 건조 가능한 가스치환 정밀진공 건조기/오븐으로 스마트 모델은 자동 데이터 기록 및 USB 백업이 지원되며 20리터, 30리터, 70리터의 규격이다."
+          "text": "불활성 가스 치환 시스템 탑재 (Gas Exchangeable for Zero Oxidation)로 진공 감압(10~750 mmHg)을 통한 열 손상 없는 저온 초고속 건조 가능한 가스치환 정밀진공 건조기/오븐으로 스마트 모델은 자동 데이터 기록 및 USB 백업이 지원되며 20리터, 30리터, 70리터의 규격입니다."
         },
         {
-          "start": 175.24,
-          "end": 193.65,
+          "start": 175.39,
+          "end": 193.8,
           "role": "section",
           "text": "셋째, 마찬가지로 각 각 자연대류식과 강제순환식 제품으로 나뉘어져 105리터와 155리터 규격에 온도범위 50℃～90℃와 정확도 ±1.0℃의 성능을 가진 다용도 드라잉 챔버로 건조, 굽기, 컨디셔닝, 큐어링, 예열 및 숙성에 적합합니다."
         },
         {
-          "start": 193.93,
-          "end": 200.65,
+          "start": 194.08,
+          "end": 200.8,
           "role": "body",
           "text": "전면 유리 도어와 디지털 PID 제어방식으로 155리터에는 바퀴가 장착되어 있습니다."
         },
         {
-          "start": 201.3,
-          "end": 219.81,
+          "start": 201.45,
+          "end": 219.95,
           "role": "section",
           "text": "마지막으로 에어필터 탑재로 위생적인 건열풍 시스템을 갖춘 건열풍건조기 DRYL-39는 시험관부터 메스실린더, 플라스크, 비커까지 크기가 다른 39개의 스테인리스 건조봉이 최적의 비율로 배치되어 한 번에 대량의 실험 기구를 거치가 가능합니다."
         }
@@ -2281,19 +2281,19 @@
         },
         {
           "start": 156.48,
-          "end": 162.89,
+          "end": 164.28,
           "role": "body",
-          "text": "and standard casters on 155-liter sizes for drying, curing, and preheating."
+          "text": "and standard casters on 155-liter sizes for drying, curing, conditioning, preheating, and aging."
         },
         {
-          "start": 163.11,
-          "end": 174.44,
+          "start": 164.5,
+          "end": 175.83,
           "role": "body",
           "text": "Finally, the hygienic filtered-air Labware Dryer DRYL-39 features 39 assorted stainless-steel pegs to mount test tubes, graduated cylinders, flasks,"
         },
         {
-          "start": 175.01,
-          "end": 177.31,
+          "start": 176.4,
+          "end": 178.71,
           "role": "closing",
           "text": "and beakers at once."
         }
@@ -2397,19 +2397,19 @@
         },
         {
           "start": 182.28,
-          "end": 189.96,
+          "end": 191.28,
           "role": "body",
-          "text": "and standard casters on 155-liter sizes for drying, curing, and preheating."
+          "text": "and standard casters on 155-liter sizes for drying, curing, conditioning, preheating, and aging."
         },
         {
-          "start": 190.18,
-          "end": 202.5,
+          "start": 191.5,
+          "end": 203.82,
           "role": "body",
           "text": "Finally, the hygienic filtered-air Labware Dryer DRYL-39 features 39 assorted stainless-steel pegs to mount test tubes, graduated cylinders, flasks,"
         },
         {
-          "start": 203.07,
-          "end": 205.73,
+          "start": 204.39,
+          "end": 207.05,
           "role": "closing",
           "text": "and beakers at once."
         }
@@ -2420,9 +2420,9 @@
       "name": "Baths, Circulators & Chillers",
       "description": "WB/WCB/WHB/WEB/SB Baths, CHI Chillers & WCT Cold Traps",
       "sortOrder": 8,
-      "audioKrUrl": "/group-audio/voice-a-baths-circulators_kr.mp3?v=33",
-      "audioEnUrl": "/group-audio/voice-a-baths-circulators_en_us.mp3?v=33",
-      "audioEnInUrl": "/group-audio/voice-a-baths-circulators_en_in.mp3?v=33",
+      "audioKrUrl": "/group-audio/voice-a-baths-circulators_kr.mp3?v=34",
+      "audioEnUrl": "/group-audio/voice-a-baths-circulators_en_us.mp3?v=34",
+      "audioEnInUrl": "/group-audio/voice-a-baths-circulators_en_in.mp3?v=34",
       "krCues": [
         {
           "start": 0.0,
@@ -2438,139 +2438,157 @@
         },
         {
           "start": 11.7,
-          "end": 27.97,
+          "end": 25.81,
           "role": "hook",
-          "text": "공기보다 열용량과 열전도율이 월등히 높은, 물, 실리콘 오일, 또는 저온 부동액을 이용해, 시료를 직접 중탕하거나 배관 호스를 통해 외부 회전증발농축기 콘덴서·자켓 반응기·점도계로 열을 주고받습니다."
+          "text": "공기보다 열용량과 열전도율이 월등히 높은, 물, 실리콘 오일, 또는 저온 부동액을 이용해, 시료를 직접 중탕하거나 배관 호스를 통해 외부 회전 증발농축기 콘덴서, 자켓 반응기, 점도계로 열을 주고받습니다."
         },
         {
-          "start": 28.42,
-          "end": 36.44,
+          "start": 26.26,
+          "end": 34.28,
           "role": "body",
           "text": "반면 콜드 트랩은, 순환 장비가 아니라 진공 펌프 앞단에서 용매 증기를 얼려 펌프를 보호하는 특수 포집 장치입니다."
         },
         {
-          "start": 36.64,
-          "end": 38.51,
+          "start": 34.48,
+          "end": 36.35,
           "role": "body",
           "text": "주요 제품 군은,"
         },
         {
-          "start": 39.16,
-          "end": 47.7,
+          "start": 37.0,
+          "end": 46.1,
           "role": "section",
-          "text": "첫째, 정밀 항온수조, 정밀 고온 오일 배스, 다용도 추출용 항온 수조, 정밀 진동(Shaking) 배스입니다."
+          "text": "첫째, 정밀 항온수조, 정밀 고온 오일 배스, 그리고 다용도 추출용 항온수조, 정밀 진동(Shaking) 배스입니다."
         },
         {
-          "start": 47.98,
-          "end": 57.82,
+          "start": 46.38,
+          "end": 56.67,
           "role": "body",
-          "text": "기본 정밀 범용 항온수조 WB는 6리터, 12리터, 22리터 규격과 온도범위 5~100도, 온도정확도 ±0.1℃ 이다."
+          "text": "기본 정밀 범용 항온수조 WB시리즈는 6리터, 12리터, 22리터 규격과 온도범위 5~100도, 온도정확도 ±0.1℃ 입니다."
         },
         {
-          "start": 58.02,
-          "end": 77.8,
+          "start": 56.87,
+          "end": 75.64,
           "role": "body",
-          "text": "정밀 내부순환 항온수조 WCB-6, WCB-11, WCB-22 시리즈는 분당 5L 펌프 순환으로 물이 한곳에 고여 있지 않고 계속 순환시켜 탕 안 어느 곳에 들어가도 온도가 똑같고(±0.2도 온도 균일도), 호스를 연결해 옆에 있는 다른 기계(증발농축기 등)에도 따뜻한 물을 보내줄 수 있는 모델이다."
+          "text": "정밀 내부순환 항온수조 WCB-6, WCB-11, WCB-22 시리즈는 분당 5L 펌프 순환으로 물이 한곳에 고여 있지 않고 계속 순환시켜 탕 안 어느 곳에 들어가도 온도가 똑같고(±0.2도 온도 균일도), 호스를 연결해 옆에 있는 다른 기계에도 따뜻한 물을 보내줄 수 있는 모델입니다."
         },
         {
-          "start": 78.0,
-          "end": 93.89,
+          "start": 75.84,
+          "end": 91.58,
           "role": "body",
-          "text": "여기에 WCB-11H, WCB-22H모델은 헤드 단품으로 수조 내부의 항온수를 펌프로 끌어내어 실리콘 튜브를 통해 자켓 반응기, 콘덴서, 점도계 등의 외부 장비로 열교환 코일로 순환시킨 뒤 다시 수조로 회수하는 기능을 갖춘 제품이다."
+          "text": "여기에 헤드 단품 WCB-11H, WCB-22H모델은 수조 내부의 항온수를 펌프로 끌어내어 실리콘 튜브를 통해 자켓 반응기, 콘덴서, 점도계 등의 외부 장비로 열교환 코일로 순환시킨 뒤 다시 수조로 회수하는 기능을 갖춘 제품입니다."
         },
         {
-          "start": 94.09,
-          "end": 108.37,
+          "start": 91.78,
+          "end": 106.3,
           "role": "body",
-          "text": "100℃~250℃의 더 높은 온도가 필요할 때는 끓는점이 높은 특수오일(실리콘 오일 등)을 채워 가열하는 50mm 두께의 세라믹 화이버 단열처리가 된 고온 오일배스 WHB-6, WHB-11, WHB-22 제품이 있다."
+          "text": "100℃~250℃의 더 높은 온도가 필요할 때는 끓는점이 높은 특수오일(실리콘 오일 등)을 채워 가열하는 50mm두께의 세라믹 화이버 단열처리가 된 고온오일배스 WHB-6, WHB-11, WHB-22 제품이 있습니다."
         },
         {
-          "start": 108.57,
-          "end": 123.09,
+          "start": 106.5,
+          "end": 121.02,
           "role": "body",
           "text": "추가로 컨센트릭 링커버와 홀딩 프레임이 포함된 다용도 항온수조로 4구, 6구, 8구로 구성된 WEB-4, WEB-6, WEB-8모델은 대부분의 둥근 플라스크 탑재가 가능하고 특히 Soxhlet 추출, COD 측정에 적합합니다."
         },
         {
-          "start": 123.29,
-          "end": 141.79,
+          "start": 121.22,
+          "end": 139.7,
           "role": "body",
-          "text": "여기에 플라스크 및 튜브 최대 2 ℓ 왕복 진탕 (Shaking) 기능이 동시 탑재된 SB-18, SB-30, SB-45 은 각 각 18리터, 30리터, 45리터 규격으로 디지털 피드백 컨트롤러가 정밀한 속도 제어를 제공하고 고성능 진동 엔진은 최소 소음 및 안정적 진동을 보장합니다."
+          "text": "여기에 플라스크 및 튜브 최대 2 ℓ 왕복 진탕 (Shaking) 기능이 동시 탑재된 SB-18, SB-30, SB-45 은 각 각 18리터, 30리터, 45리터 규격으로 디지털 피드백 컨트롤러가 정밀한 속도제어를 제공하고 고성능 진동 엔진은 최소 소음 및 안정적 진동을 보장합니다."
         },
         {
-          "start": 141.99,
-          "end": 147.92,
+          "start": 139.9,
+          "end": 145.38,
           "role": "body",
-          "text": "생명공학 및 실험실 분야에서 시료 직접 침지나 진탕에 이상적으로 가능합니다."
+          "text": "생명공학 및 실험실 분야에서 시료 직접 침지나 진탕에 이상적입니다."
         },
         {
-          "start": 148.57,
-          "end": 152.46,
+          "start": 146.03,
+          "end": 150.3,
           "role": "section",
-          "text": "둘째, Chillers & Bath Circulators입니다."
+          "text": "둘째, 칠러Chillers & Bath Circulators입니다."
         },
         {
-          "start": 152.74,
-          "end": 172.25,
+          "start": 150.58,
+          "end": 170.09,
           "role": "body",
           "text": "대표 모델은 -30도까지 냉각가능하고 고성능 순환 펌프 채택과 최대 유량 30리터, 절연된 유연 스테인리스 스틸 단열 호스 2개(0.7m 및 1m)가 포함된 클래식 칠러로 모델명 CHI5-30, CHI10-30, CHI20-30, CHI30-30, CHI50-30이다."
         },
         {
-          "start": 172.45,
-          "end": 178.23,
+          "start": 170.29,
+          "end": 177.68,
           "role": "body",
-          "text": "각 각 5리터, 10리터, 20리터, 30리터, 50리터 규격으로 구성되었습니다."
+          "text": "각 각의 최대 냉매충전 용량은 5리터, 10리터, 20리터, 30리터, 50리터 규격으로 구성되었습니다."
         },
         {
-          "start": 178.43,
-          "end": 186.33,
+          "start": 177.88,
+          "end": 185.78,
           "role": "body",
           "text": "1~50리터 용량의 다양한 반응기 및 증발기에 유용하고 안전하고 편리한 이동을 위한 바퀴가 장착되었습니다."
         },
         {
-          "start": 186.53,
-          "end": 203.14,
+          "start": 185.98,
+          "end": 202.59,
           "role": "body",
           "text": "추가로 -20도까지 냉각 가능하고 최대 27m 양정 3.3 bar으로 장거리 라인에 강하면서 1~50리터 용량의 다양하고 광범위한 반응 시스템 및 증발기에 적합한 프리미엄 칠러 모델 CHI-20, CHI-30, CHI-50가 있습니다."
         },
         {
-          "start": 203.34,
-          "end": 218.51,
+          "start": 202.79,
+          "end": 209.6,
           "role": "body",
-          "text": "또한 최저 -35도 또는 -25도 가용온도 범위에 따라 2가지로 구분하는 냉동·가열 겸용 배스 써큘레이터 CL(–35℃ ~ +150℃) 및 CR(–25℃ ~ +150℃)제품이 있습니다."
+          "text": "각 각의 최대 냉매충전 용량은 17리터, 29리터, 47리터 규격으로 구성되었습니다."
         },
         {
-          "start": 218.71,
-          "end": 230.11,
+          "start": 209.8,
+          "end": 223.03,
           "role": "body",
-          "text": "모델명 CL-8, CL-12, CL-22, CL-30제품은 혁신적인 강력 순환 펌프가 외부 및 내부 순환을 통해 균일 온도를 보장하고 최대 유량 25 Lit/min 가능합니다."
+          "text": "또한 가용온도 범위에 따라 2가지로 구분되는 냉동·가열 겸용 배스써큘레이터는 혁신적인 강력 순환 펌프가 외부 및 내부 순환을 통해 균일 온도를 보장하고 최대 유량 25 Lit/min 가능합니다."
         },
         {
-          "start": 230.31,
-          "end": 241.87,
+          "start": 223.23,
+          "end": 231.0,
           "role": "body",
-          "text": "모델명 CR-8, CR-12, CR-22, CR-30제품도 혁신적인 강력 순환 펌프가 외부 및 내부 순환을 통해 균일 온도를 보장하고 최대 유량 25 Lit/min 가능합니다."
+          "text": "–35℃ ~ +150℃ 가용온도 범위의 CL시리즈는 모델명 CL-8, CL-12, CL-22, CL-30제품이 있고,"
         },
         {
-          "start": 242.52,
-          "end": 263.09,
+          "start": 231.2,
+          "end": 239.24,
+          "role": "body",
+          "text": "–25℃ ~ +150℃ 가용온도 범위의 CR시리즈는 모델명 CR-8, CR-12, CR-22, CR-30제품입니다."
+        },
+        {
+          "start": 239.89,
+          "end": 251.92,
           "role": "section",
-          "text": "마지막으로, 초저온 동결트랩 최대 -40℃~-20℃ 온도범위의 Cold Trap Baths WCT-40과 최대 -80℃~-65℃ 온도범위의 초저온 동결트랩 WCT-80으로 CFC 무함유 제품으로 진공 라인의 수분과 부식성 증기를 안전하게 동결 포집 합니다."
+          "text": "마지막으로 CFC 무함유, 진공 라인의 수분과 부식성 증기를 안전하게 동결포집 할 수 있는 초저온 동결트랩으로 Digital Precision Cold Trap Bath 제품군입니다."
         },
         {
-          "start": 263.82,
-          "end": 276.28,
-          "role": "section",
-          "text": "셋째, 가장 최신 개발 제품군에 속하는 투시형 정밀 점도용 항온수조와 오일 및 수욕에 모두 사용할 수 있는 스테인리스 스틸 히터가 탑재된 다목적 자력 교반 항온 수조가 있습니다."
-        },
-        {
-          "start": 276.56,
-          "end": 284.79,
+          "start": 252.2,
+          "end": 262.59,
           "role": "body",
-          "text": "투시형 정밀 점도용 항온수조 5개 점도계 사용이 가능한 5개의 홀이 있고, 5구의 스텐리스 스틸 리드가 포함되어 있습니다."
+          "text": "-40℃~-20℃ 온도범위의 WCT-40과 -80℃~-65℃ 온도범위의 WCT-80 제품이 있습니다."
         },
         {
-          "start": 285.34,
-          "end": 300.12,
+          "start": 263.24,
+          "end": 275.91,
+          "role": "section",
+          "text": "셋째, 가장 최신 개발 제품군에 속하는 투시형 정밀점도용 항온수조와 오일 및 수욕에 모두 사용할 수 있고 스테인리스 스틸 히터가 탑재된 다목적 자력교반 항온수조가 있습니다."
+        },
+        {
+          "start": 276.19,
+          "end": 284.04,
+          "role": "body",
+          "text": "5개 점도계 사용이 가능한 5개의 홀이 있고, 5구의 스텐리스 스틸 리드 수축식 다중 링 개폐 뚜껑이 포함되었습니다."
+        },
+        {
+          "start": 284.24,
+          "end": 294.73,
+          "role": "body",
+          "text": "이 뚜껑은 반응 용기와 원형 플라스크의 외경에 맞게 구경을 조절할 수 있어 냉매의 증발과 외부 환경과의 열교환을 줄이고 안정적인 저온 환경을 유지합니다."
+        },
+        {
+          "start": 295.28,
+          "end": 310.06,
           "role": "closing",
           "text": "4리터와 6.5리터 규격에 사용 온도 범위 +5°C to 200°C, 온도 정확도 ±1.0°C 가능하며 교반기들이 동기화되어 회전함으로써 고점도 용액의 온도를 균일하고 정밀하게 유지 가능한 제품입니다."
         }
@@ -2602,117 +2620,135 @@
         },
         {
           "start": 34.67,
-          "end": 39.37,
+          "end": 43.4,
           "role": "section",
-          "text": "First are Water, Oil, Extraction, and Shaking Baths."
+          "text": "First are precision water baths, high-temperature oil baths, multi-purpose extraction water baths, and shaking water baths."
         },
         {
-          "start": 39.67,
-          "end": 50.52,
+          "start": 43.7,
+          "end": 56.06,
           "role": "body",
-          "text": "General-purpose WB water baths cover 6, 12, and 22 liters from 5 to 100°C at plus or minus 0.1°C."
+          "text": "Standard general-purpose WB series water baths cover 6, 12, and 22 liters from 5 to 100°C at plus or minus 0.1°C accuracy."
         },
         {
-          "start": 50.74,
-          "end": 56.69,
+          "start": 56.28,
+          "end": 62.24,
           "role": "body",
           "text": "Precision internal-circulation water baths WCB-6, WCB-11,"
         },
         {
-          "start": 56.91,
-          "end": 65.1,
+          "start": 62.46,
+          "end": 70.86,
           "role": "body",
-          "text": "and WCB-22 continuously circulate bath water with a 5-liter-per-minute pump so there are no stagnant thermal pockets—"
+          "text": "and WCB-22 continuously circulate bath water via a 5-liter-per-minute pump so there are no stagnant thermal pockets—"
         },
         {
-          "start": 65.32,
-          "end": 73.0,
+          "start": 71.08,
+          "end": 81.66,
           "role": "body",
-          "text": "maintaining identical temperatures anywhere inside the tank with plus or minus 0.2°C uniformity—"
+          "text": "maintaining uniform temperature throughout the tank at plus or minus 0.2°C— and allow hose connections to supply heated water to adjacent equipment."
         },
         {
-          "start": 73.22,
-          "end": 79.72,
+          "start": 81.88,
+          "end": 96.26,
           "role": "body",
-          "text": "and allow hose connections to supply heated water to adjacent instruments such as rotary evaporators."
+          "text": "In addition, the standalone head units WCB-11H and WCB-22H pump constant-temperature water out of the bath through silicone tubing to circulate across heat-exchange coils in jacketed reactors, condensers,"
         },
         {
-          "start": 79.94,
-          "end": 93.88,
+          "start": 96.48,
+          "end": 99.96,
           "role": "body",
-          "text": "In addition, the standalone head-only models WCB-11H and WCB-22H pump constant-temperature water from inside a bath through silicone tubing to circulate across the heat-exchange coils of external equipment—"
+          "text": "and viscometers before returning it to the bath."
         },
         {
-          "start": 94.1,
-          "end": 100.3,
+          "start": 100.18,
+          "end": 114.26,
           "role": "body",
-          "text": "such as jacketed reactors, condensers, and viscometers— and return it back to the bath."
+          "text": "For 100 to 250°C reactions, WHB-6, 11, and 22 High-Temp Oil Baths feature 50-millimeter ceramic-fiber insulation; multi-place WEB-4, 6,"
         },
         {
-          "start": 100.52,
-          "end": 113.98,
+          "start": 114.48,
+          "end": 125.93,
           "role": "body",
-          "text": "For 100 to 250°C reactions, WHB-6, 11, and 22 High-Temp Oil Baths use 50-millimeter ceramic-fiber insulation; WEB-4, 6,"
+          "text": "and 8 extraction baths include concentric ring covers and holding frames for round flasks, ideal for Soxhlet extraction and COD testing; and 18-, 30-,"
         },
         {
-          "start": 114.2,
-          "end": 126.82,
+          "start": 126.15,
+          "end": 137.5,
           "role": "body",
-          "text": "and 8 multi-place Extraction Baths include concentric rings and holding frames for Soxhlet and COD testing; and 18-, 30-, and 45-liter SB-18, SB-30,"
+          "text": "and 45-liter SB-18, SB-30, and SB-45 Shaking Water Baths deliver quiet digital reciprocating shaking for flasks and tubes up to 2 liters."
         },
         {
-          "start": 127.04,
-          "end": 135.2,
-          "role": "body",
-          "text": "and SB-45 Shaking Water Baths deliver quiet digital reciprocating shaking for flasks and tubes up to 2 liters."
-        },
-        {
-          "start": 135.92,
-          "end": 140.6,
+          "start": 138.22,
+          "end": 141.75,
           "role": "section",
-          "text": "Second are Chillers, Bath Circulators, and Cold Traps."
+          "text": "Second are Chillers and Bath Circulators."
         },
         {
-          "start": 140.9,
-          "end": 157.51,
+          "start": 142.05,
+          "end": 156.26,
           "role": "body",
-          "text": "Classical Chillers CHI5-30 through CHI50-30 in 5 to 50 liters cool down to minus 30°C with a high-performance pump up to 30 liters per minute, two flexible insulated stainless-steel hoses (0.7 m and 1 m),"
+          "text": "Classical Chillers CHI5-30, CHI10-30, CHI20-30, CHI30-30, and CHI50-30 offer maximum coolant fill capacities of 5, 10, 20, 30,"
         },
         {
-          "start": 157.73,
-          "end": 162.34,
+          "start": 156.48,
+          "end": 169.01,
+          "role": "body",
+          "text": "and 50 liters, cooling down to minus 30°C with a high-performance pump up to 30 liters per minute, two flexible insulated stainless-steel hoses (0.7 m and 1 m),"
+        },
+        {
+          "start": 169.23,
+          "end": 173.84,
           "role": "body",
           "text": "and casters for 1 to 50 liter reactors and evaporators."
         },
         {
-          "start": 162.56,
-          "end": 166.66,
+          "start": 174.06,
+          "end": 183.58,
           "role": "body",
-          "text": "Premium Chillers CHI-20, CHI-30,"
+          "text": "Premium Chillers CHI-20, CHI-30, and CHI-50 offer maximum coolant fill capacities of 17, 29,"
         },
         {
-          "start": 166.88,
-          "end": 179.05,
+          "start": 183.8,
+          "end": 196.57,
           "role": "body",
-          "text": "and CHI-50 cool down to minus 20°C with up to 27 meters of lift head at 3.3 bar for demanding long-run 1 to 50 liter reaction systems and evaporators."
+          "text": "and 47 liters, cooling down to minus 20°C with up to 27 meters of lift head at 3.3 bar for demanding long-run 1 to 50 liter reaction systems and evaporators."
         },
         {
-          "start": 179.27,
-          "end": 199.53,
+          "start": 196.79,
+          "end": 208.91,
           "role": "body",
-          "text": "Dual-purpose refrigerated and heating bath circulators CL (minus 35 to plus 150°C) in 8 to 30 liters and CR (minus 25 to plus 150°C) in 8 to 30 liters guarantee uniform internal and external circulation up to 25 liters per minute,"
+          "text": "Refrigerated and heating bath circulators guarantee uniform internal and external circulation up to 25 liters per minute across two temperature ranges: the CL-8, 12, 22,"
         },
         {
-          "start": 199.75,
-          "end": 215.97,
+          "start": 209.13,
+          "end": 222.07,
           "role": "body",
-          "text": "while CFC-free Cold Trap Baths WCT-40 (minus 40 to minus 20°C) and WCT-80 (minus 80 to minus 65°C) freeze moisture and corrosive vapors safely before they reach vacuum pumps."
+          "text": "and 30 series from minus 35 to plus 150°C, and the CR-8, 12, 22, and 30 series from minus 25 to plus 150°C."
         },
         {
-          "start": 216.69,
-          "end": 244.68,
+          "start": 222.29,
+          "end": 240.65,
+          "role": "body",
+          "text": "Finally, our CFC-free Digital Precision Cold Trap Baths WCT-40 (minus 40 to minus 20°C) and WCT-80 (minus 80 to minus 65°C) safely freeze moisture and corrosive vapors inline before they reach vacuum pumps."
+        },
+        {
+          "start": 241.37,
+          "end": 263.9,
           "role": "section",
-          "text": "Third are our newest specialized baths: 4-liter and 6.5-liter Transparent Precision Viscosity Baths holding up to five viscometers with five stainless-steel lids at plus 5 to 200°C (±1.0°C), alongside Multi-Purpose Magnetic Stirring Baths equipped with stainless-steel heaters for both oil and water baths using synchronized stirrers for uniform high-viscosity temperature control."
+          "text": "Third are our newest specialized lines: 4-liter and 6.5-liter Transparent Precision Viscosity Baths holding up to five viscometers at plus 5 to 200°C (±1.0°C), alongside Multi-Purpose Magnetic Stirring Baths equipped with stainless-steel heaters for both oil and water baths."
+        },
+        {
+          "start": 264.2,
+          "end": 272.24,
+          "role": "body",
+          "text": "They feature 5-hole retractable multi-ring stainless-steel lids whose openings adjust to match reaction vessels and round flasks—"
+        },
+        {
+          "start": 272.81,
+          "end": 284.41,
+          "role": "closing",
+          "text": "reducing coolant evaporation and external heat exchange to maintain a stable low-temperature environment while synchronized stirrers ensure uniform temperatures in high-viscosity solutions."
         }
       ],
       "enInCues": [
@@ -2742,117 +2778,135 @@
         },
         {
           "start": 39.88,
-          "end": 45.06,
+          "end": 49.86,
           "role": "section",
-          "text": "First are Water, Oil, Extraction, and Shaking Baths."
+          "text": "First are precision water baths, high-temperature oil baths, multi-purpose extraction water baths, and shaking water baths."
         },
         {
-          "start": 45.36,
-          "end": 58.3,
+          "start": 50.16,
+          "end": 64.66,
           "role": "body",
-          "text": "General-purpose WB water baths cover 6, 12, and 22 liters from 5 to 100°C at plus or minus 0.1°C."
+          "text": "Standard general-purpose WB series water baths cover 6, 12, and 22 liters from 5 to 100°C at plus or minus 0.1°C accuracy."
         },
         {
-          "start": 58.52,
-          "end": 64.78,
+          "start": 64.88,
+          "end": 71.14,
           "role": "body",
           "text": "Precision internal-circulation water baths WCB-6, WCB-11,"
         },
         {
-          "start": 65.0,
-          "end": 74.58,
+          "start": 71.36,
+          "end": 81.15,
           "role": "body",
-          "text": "and WCB-22 continuously circulate bath water with a 5-liter-per-minute pump so there are no stagnant thermal pockets—"
+          "text": "and WCB-22 continuously circulate bath water via a 5-liter-per-minute pump so there are no stagnant thermal pockets—"
         },
         {
-          "start": 74.8,
-          "end": 84.01,
+          "start": 81.37,
+          "end": 93.35,
           "role": "body",
-          "text": "maintaining identical temperatures anywhere inside the tank with plus or minus 0.2°C uniformity—"
+          "text": "maintaining uniform temperature throughout the tank at plus or minus 0.2°C— and allow hose connections to supply heated water to adjacent equipment."
         },
         {
-          "start": 84.23,
-          "end": 91.65,
+          "start": 93.57,
+          "end": 109.6,
           "role": "body",
-          "text": "and allow hose connections to supply heated water to adjacent instruments such as rotary evaporators."
+          "text": "In addition, the standalone head units WCB-11H and WCB-22H pump constant-temperature water out of the bath through silicone tubing to circulate across heat-exchange coils in jacketed reactors, condensers,"
         },
         {
-          "start": 91.87,
-          "end": 108.21,
+          "start": 109.82,
+          "end": 113.66,
           "role": "body",
-          "text": "In addition, the standalone head-only models WCB-11H and WCB-22H pump constant-temperature water from inside a bath through silicone tubing to circulate across the heat-exchange coils of external equipment—"
+          "text": "and viscometers before returning it to the bath."
         },
         {
-          "start": 108.43,
-          "end": 115.46,
+          "start": 113.88,
+          "end": 128.98,
           "role": "body",
-          "text": "such as jacketed reactors, condensers, and viscometers— and return it back to the bath."
+          "text": "For 100 to 250°C reactions, WHB-6, 11, and 22 High-Temp Oil Baths feature 50-millimeter ceramic-fiber insulation; multi-place WEB-4, 6,"
         },
         {
-          "start": 115.68,
-          "end": 129.75,
+          "start": 129.2,
+          "end": 142.08,
           "role": "body",
-          "text": "For 100 to 250°C reactions, WHB-6, 11, and 22 High-Temp Oil Baths use 50-millimeter ceramic-fiber insulation; WEB-4, 6,"
+          "text": "and 8 extraction baths include concentric ring covers and holding frames for round flasks, ideal for Soxhlet extraction and COD testing; and 18-, 30-,"
         },
         {
-          "start": 129.97,
-          "end": 144.39,
+          "start": 142.3,
+          "end": 156.2,
           "role": "body",
-          "text": "and 8 multi-place Extraction Baths include concentric rings and holding frames for Soxhlet and COD testing; and 18-, 30-, and 45-liter SB-18, SB-30,"
+          "text": "and 45-liter SB-18, SB-30, and SB-45 Shaking Water Baths deliver quiet digital reciprocating shaking for flasks and tubes up to 2 liters."
         },
         {
-          "start": 144.61,
-          "end": 153.61,
-          "role": "body",
-          "text": "and SB-45 Shaking Water Baths deliver quiet digital reciprocating shaking for flasks and tubes up to 2 liters."
-        },
-        {
-          "start": 154.33,
-          "end": 159.59,
+          "start": 156.92,
+          "end": 160.83,
           "role": "section",
-          "text": "Second are Chillers, Bath Circulators, and Cold Traps."
+          "text": "Second are Chillers and Bath Circulators."
         },
         {
-          "start": 159.89,
-          "end": 178.63,
+          "start": 161.13,
+          "end": 176.08,
           "role": "body",
-          "text": "Classical Chillers CHI5-30 through CHI50-30 in 5 to 50 liters cool down to minus 30°C with a high-performance pump up to 30 liters per minute, two flexible insulated stainless-steel hoses (0.7 m and 1 m),"
+          "text": "Classical Chillers CHI5-30, CHI10-30, CHI20-30, CHI30-30, and CHI50-30 offer maximum coolant fill capacities of 5, 10, 20, 30,"
         },
         {
-          "start": 178.85,
-          "end": 184.13,
+          "start": 176.3,
+          "end": 190.85,
+          "role": "body",
+          "text": "and 50 liters, cooling down to minus 30°C with a high-performance pump up to 30 liters per minute, two flexible insulated stainless-steel hoses (0.7 m and 1 m),"
+        },
+        {
+          "start": 191.07,
+          "end": 196.35,
           "role": "body",
           "text": "and casters for 1 to 50 liter reactors and evaporators."
         },
         {
-          "start": 184.35,
-          "end": 188.67,
+          "start": 196.57,
+          "end": 206.77,
           "role": "body",
-          "text": "Premium Chillers CHI-20, CHI-30,"
+          "text": "Premium Chillers CHI-20, CHI-30, and CHI-50 offer maximum coolant fill capacities of 17, 29,"
         },
         {
-          "start": 188.89,
-          "end": 203.8,
+          "start": 206.99,
+          "end": 222.01,
           "role": "body",
-          "text": "and CHI-50 cool down to minus 20°C with up to 27 meters of lift head at 3.3 bar for demanding long-run 1 to 50 liter reaction systems and evaporators."
+          "text": "and 47 liters, cooling down to minus 20°C with up to 27 meters of lift head at 3.3 bar for demanding long-run 1 to 50 liter reaction systems and evaporators."
         },
         {
-          "start": 204.02,
-          "end": 228.64,
+          "start": 222.23,
+          "end": 236.15,
           "role": "body",
-          "text": "Dual-purpose refrigerated and heating bath circulators CL (minus 35 to plus 150°C) in 8 to 30 liters and CR (minus 25 to plus 150°C) in 8 to 30 liters guarantee uniform internal and external circulation up to 25 liters per minute,"
+          "text": "Refrigerated and heating bath circulators guarantee uniform internal and external circulation up to 25 liters per minute across two temperature ranges: the CL-8, 12, 22,"
         },
         {
-          "start": 228.86,
-          "end": 247.51,
+          "start": 236.37,
+          "end": 251.85,
           "role": "body",
-          "text": "while CFC-free Cold Trap Baths WCT-40 (minus 40 to minus 20°C) and WCT-80 (minus 80 to minus 65°C) freeze moisture and corrosive vapors safely before they reach vacuum pumps."
+          "text": "and 30 series from minus 35 to plus 150°C, and the CR-8, 12, 22, and 30 series from minus 25 to plus 150°C."
         },
         {
-          "start": 248.23,
-          "end": 282.0,
+          "start": 252.07,
+          "end": 272.83,
+          "role": "body",
+          "text": "Finally, our CFC-free Digital Precision Cold Trap Baths WCT-40 (minus 40 to minus 20°C) and WCT-80 (minus 80 to minus 65°C) safely freeze moisture and corrosive vapors inline before they reach vacuum pumps."
+        },
+        {
+          "start": 273.55,
+          "end": 300.31,
           "role": "section",
-          "text": "Third are our newest specialized baths: 4-liter and 6.5-liter Transparent Precision Viscosity Baths holding up to five viscometers with five stainless-steel lids at plus 5 to 200°C (±1.0°C), alongside Multi-Purpose Magnetic Stirring Baths equipped with stainless-steel heaters for both oil and water baths using synchronized stirrers for uniform high-viscosity temperature control."
+          "text": "Third are our newest specialized lines: 4-liter and 6.5-liter Transparent Precision Viscosity Baths holding up to five viscometers at plus 5 to 200°C (±1.0°C), alongside Multi-Purpose Magnetic Stirring Baths equipped with stainless-steel heaters for both oil and water baths."
+        },
+        {
+          "start": 300.61,
+          "end": 310.0,
+          "role": "body",
+          "text": "They feature 5-hole retractable multi-ring stainless-steel lids whose openings adjust to match reaction vessels and round flasks—"
+        },
+        {
+          "start": 310.57,
+          "end": 324.17,
+          "role": "closing",
+          "text": "reducing coolant evaporation and external heat exchange to maintain a stable low-temperature environment while synchronized stirrers ensure uniform temperatures in high-viscosity solutions."
         }
       ]
     },
@@ -2861,9 +2915,9 @@
       "name": "Dry Blocks & Heating Mantles",
       "description": "HB Dry Bath Blocks, Flask/Reaction Mantles & WHM",
       "sortOrder": 9,
-      "audioKrUrl": "/group-audio/voice-a-blocks-mantles_kr.mp3?v=33",
-      "audioEnUrl": "/group-audio/voice-a-blocks-mantles_en_us.mp3?v=33",
-      "audioEnInUrl": "/group-audio/voice-a-blocks-mantles_en_in.mp3?v=33",
+      "audioKrUrl": "/group-audio/voice-a-blocks-mantles_kr.mp3?v=34",
+      "audioEnUrl": "/group-audio/voice-a-blocks-mantles_en_us.mp3?v=34",
+      "audioEnInUrl": "/group-audio/voice-a-blocks-mantles_en_in.mp3?v=34",
       "krCues": [
         {
           "start": 0.0,
@@ -2879,73 +2933,85 @@
         },
         {
           "start": 27.9,
-          "end": 39.76,
+          "end": 41.6,
           "role": "hook",
-          "text": "또한 히팅맨틀은 비커나 둥근바닥플라스크, 원통형 반응조 곡면을 내열 유리섬유·니크롬(Ni-Cr) 코일이 직접 감싸 최고 450~650도까지 가열합니다."
+          "text": "또한 히팅맨틀은 비커나 둥근바닥플라스크, 원통형반응조 곡면을 Non-Magnetic 알루미늄 케이스에 내열유리섬유와 니크롬(Ni-Cr) 코일이 직접 감싸 최고 450~650도까지 가열합니다."
         },
         {
-          "start": 40.66,
-          "end": 59.02,
+          "start": 42.5,
+          "end": 57.77,
           "role": "section",
-          "text": "첫번째, Dry Bath Heating Blocks제품군은 48개 홀과 48개 홀 Dual 구성으로 96개 홀을 탑재한 단일 히팅 제품과 24홀 탑재한 히팅 및 믹싱 블럭 동시 제품 및 올인원 히팅, 믹싱, 쿨링 동시 제품이 있으며 48홀의 히팅 및 쿨링 동시 제품이 있다."
+          "text": "첫번째, Dry Bath Heating Blocks제품군은 HB-48모델은 48홀 단일 블록은 온도범위가 +5°C ~150°C 가능하고 HB-96D 모델은 좌우 독립 2채널 제어가능한 듀얼 구성의 96홀 제품이다."
         },
         {
-          "start": 59.3,
-          "end": 79.22,
+          "start": 58.05,
+          "end": 72.3,
           "role": "body",
-          "text": "세부 모델 구성은 HB-48단일 블록은 온도범위가 +5~150도 가능한 HB-48단일 블록, 좌우 독립 2채널 제어 듀얼 HB-96D, 공구 없이 자석으로 블록이 탈 부착 가능하며, 200~1,500 rpm 고속 교반 능력 가진 HB-M24과 온도범위 0.1도 ~100도 올인원 HB-MR24,"
+          "text": "공구 없이 자석으로 블록이 탈 부착 가능하며, 200~1,500 rpm 고속 교반 능력 가진 HB-M24는 히팅과 믹싱 동시 가능하며, 올인원 HB-MR24 모델은 히팅과 믹싱 및 쿨링 모두 동시 가능하다."
         },
         {
-          "start": 79.42,
-          "end": 86.04,
+          "start": 72.5,
+          "end": 85.13,
           "role": "body",
-          "text": "그리고 -5~95도 펠티어 쿨링 블록 탑재한HB-R48로 구성됩니다."
+          "text": "그리고 -5°C ~95°C (정확도±0.1°C) 온도범위 가능한 HB-R48모델은 히팅과 쿨링 동시 가능한 48홀로 펠티어소재를 사용한 냉각방식이다."
         },
         {
-          "start": 86.69,
-          "end": 98.74,
+          "start": 85.78,
+          "end": 97.63,
           "role": "section",
-          "text": "두번째, Heating Mantles은 사용용기에 따라 크게 비커용, 플라스크용, 반응조용 및 둥근 플라스크 용도 3구와 6구 다용도 히팅맨틀로 나누고 별도의 온도조절기가 있다."
+          "text": "두번째, 히팅맨틀Heating Mantles제품군은 사용용기에 따라 크게 비커용, 라운드 플라스크용, 반응조용, 그리고 다용도3구와 다용도6구 히팅맨틀로 구성되어 있다."
         },
         {
-          "start": 99.02,
-          "end": 113.92,
+          "start": 97.91,
+          "end": 111.59,
           "role": "body",
-          "text": "형태는, 비커용(100ml~10L, 450도), 둥근 플라스크용(50ml~100L, 450도·650도), 원통형·하단배출 반응조용(100ml~100L), 3·6구 추출 맨틀까지 완비되어 있으며,"
+          "text": "먼저 비커용은 공통적으로 기본형과 50~1,200rpm자력교반형 선택이 가능하고 최대 450도 가열온도 범위에 K-Type온도 센서부착, 니크롬 열선내장과 외장형 온도조절기를 갖추었습니다."
         },
         {
-          "start": 114.12,
-          "end": 126.65,
+          "start": 111.79,
+          "end": 119.83,
           "role": "body",
-          "text": "조절기 내장형과 원격제어형으로 나뉘는 데 내장형은 본체 전면 다이얼로 바로 조작하며, 원격제어형은 본체 내장 없이 별매의 아날로그 또는 디지털 컨트롤러와 함께 구성해야 합니다."
+          "text": "100ml~5,000ml, 100ml~10,000ml 용량 제품과 직물케이스 장착 제품이 있습니다."
         },
         {
-          "start": 126.85,
-          "end": 145.21,
+          "start": 120.03,
+          "end": 135.85,
           "role": "body",
-          "text": "또한 기본형과 자석 교반형으로 나뉘고 교반자 차이는 비커용 자석교반형은 PTFE Octagonal Stirrer Bar (L38mm)가 포함되고, 라운드플라스크·원통형 반응조용 자석교반형은 곡면 바닥에 맞는 PTFE Oval-type Magnetic Stirrer Bar (L25mm)가 포함됩니다."
+          "text": "라운드플라스크용은 공통적으로 기본형과 50~1,200rpm자력교반형 선택이 가능하고 기본 최대 450도와 추가된 최대 650도 가열온도 범위에 K-Type온도 센서부착, 니크롬 열선내장과 내장형 온도조절기를 갖추었습니다."
         },
         {
-          "start": 145.41,
-          "end": 152.32,
+          "start": 136.05,
+          "end": 150.04,
           "role": "body",
-          "text": "또한 기기 단독 구성과 지지대, 센서 홀더, 지지봉과 클램프가 결합된 세트로 구성되어 있습니다."
+          "text": "50ml~20L, 50ml~100L 용량제품에 100ml~10L 용량 제품으로 최대 650도 가열온도 범위 제품이 있으며, 기본형과 탑커버형의 직물케이스 장착 제품이 있습니다."
         },
         {
-          "start": 152.52,
-          "end": 164.45,
+          "start": 150.24,
+          "end": 164.95,
           "role": "body",
-          "text": "3 & 6구 다용도 히팅맨틀 제품은 추출·환류·증류용 등에 적합하며 250~1000㎖ 규격의 듀란, 글라스코, 파이렉스 및 기타 브랜드 원통형 플라스크에 적합하다."
+          "text": "반응조용플라스크용도 기본형과 50~1,200rpm자력교반형 선택이 가능하고 최대 450도 가열온도 범위에 K-Type온도 센서부착, 니크롬 열선내장과 온도조절기는 내장형과 외장형 모델을 모두 갖추었습니다."
         },
         {
-          "start": 164.65,
-          "end": 171.8,
+          "start": 165.15,
+          "end": 180.87,
           "role": "body",
-          "text": "특히 반복 추출(켈달, 삭슬렛 및 기타 추출 절차), 역류 및 증류 실험실 응용에 적합한 제품이다."
+          "text": "50ml~20L 규격제품과, 온도조절기가 내장된 기본형과 자석교반형을 갖춘 100ml~20L 규격제품과 기본형과 Bottom out-type하단배출형을 갖춘 100ml~100L 규격 제품이 있다."
         },
         {
-          "start": 172.35,
-          "end": 182.36,
+          "start": 181.07,
+          "end": 192.45,
+          "role": "body",
+          "text": "3·6구 다용도 히팅맨틀은 추출, 환류, 증류용 등에 적합하며 250~1000㎖ 규격의 듀란, 글라스코, 파이렉스 및 기타 브랜드 라운드형플라스크에 적합하다."
+        },
+        {
+          "start": 192.65,
+          "end": 199.83,
+          "role": "body",
+          "text": "특히 반복 추출하는 켈달, 삭슬렛 및 기타 추출 절차와 역류 및 증류 실험실 응용에 적합한 제품이다."
+        },
+        {
+          "start": 200.38,
+          "end": 210.38,
           "role": "closing",
           "text": "별도장치인 온도조절기는 아날로그 방식과 직접 K-타입 센서를 이용(옵션)한 용기 내 액체 제어 가능한 디지털 제어 방식 제품이 있다."
         }
@@ -2959,69 +3025,105 @@
         },
         {
           "start": 8.28,
-          "end": 15.0,
+          "end": 15.86,
           "role": "hook",
-          "text": "Unlike water baths— which suffer from evaporation, microbial growth, and wet tube labels—"
+          "text": "Unlike water baths— which risk water evaporation, microbial contamination, and damaged tube labels—"
         },
         {
-          "start": 15.5,
-          "end": 25.58,
+          "start": 16.36,
+          "end": 26.37,
           "role": "hook",
-          "text": "dry blocks hold 0.2 to 50 milliliter tubes cleanly inside anodized aluminum wells for enzyme reactions and DNA denaturation,"
+          "text": "dry blocks seat 0.2 to 50 milliliter tubes tightly inside anodized aluminum wells for enzyme reactions and DNA denaturation,"
         },
         {
-          "start": 26.08,
-          "end": 37.91,
+          "start": 26.87,
+          "end": 35.75,
           "role": "body",
-          "text": "while heating mantles wrap heat-resistant fiberglass and nickel-chromium coils around beakers, flasks, and cylindrical reactors up to 450 or 650°C."
+          "text": "while heating mantles wrap heat-resistant fiberglass and nickel-chromium coils inside a non-magnetic aluminum case around beakers, flasks,"
         },
         {
-          "start": 38.63,
-          "end": 63.52,
+          "start": 35.97,
+          "end": 41.85,
+          "role": "body",
+          "text": "and cylindrical reactors up to 450 or 650°C."
+        },
+        {
+          "start": 42.57,
+          "end": 52.14,
           "role": "section",
-          "text": "First are Dry Bath Heating Blocks: static single-block HB-48 (+5 to 150°C, 48 wells), independent dual-zone HB-96D (96 wells), tool-free magnetic-swap heating-and-mixing HB-M24 (24 wells, 200 to 1,500 rpm), all-in-one heating, cooling,"
+          "text": "First are Dry Bath Heating Blocks: single-block 48-well HB-48 operating from +5 to 150°C;"
         },
         {
-          "start": 63.82,
-          "end": 77.06,
+          "start": 52.44,
+          "end": 58.95,
           "role": "body",
-          "text": "and mixing HB-MR24 (0.1 to 100°C), and dual-Peltier cooling-and-heating HB-R48 (-5 to 95°C, 48 wells)."
+          "text": "dual-block 96-well HB-96D with independent 2-channel left and right control;"
         },
         {
-          "start": 77.78,
-          "end": 103.9,
+          "start": 59.17,
+          "end": 68.96,
+          "role": "body",
+          "text": "HB-M24 combining heating and 200 to 1,500 rpm high-speed orbital mixing with tool-free magnetic block swapping;"
+        },
+        {
+          "start": 69.18,
+          "end": 74.82,
+          "role": "body",
+          "text": "all-in-one HB-MR24 delivering heating, mixing, and cooling together;"
+        },
+        {
+          "start": 75.04,
+          "end": 86.25,
+          "role": "body",
+          "text": "and 48-well HB-R48 combining Peltier cooling and heating from minus 5 to 95°C at plus or minus 0.1°C accuracy."
+        },
+        {
+          "start": 86.97,
+          "end": 97.1,
           "role": "section",
-          "text": "Second are Heating Mantles and Temperature Controllers, organized by vessel geometry: Beaker Mantles (100 ml to 10 L, 450°C), Round-Bottom Flask Mantles (50 ml to 100 L, 450°C and 650°C), Cylindrical and Bottom-Outlet Reactor Mantles (100 ml to 100 L),"
+          "text": "Second are Heating Mantles, organized by vessel type into beaker, round-bottom flask, reaction vessel, and 3- and 6-place multi-mantles."
         },
         {
-          "start": 104.2,
-          "end": 116.41,
+          "start": 97.4,
+          "end": 118.2,
           "role": "body",
-          "text": "and 3- and 6-Place Multi-Mantles (250 to 1,000 ml) compatible with DURAN, GLASCO, and PYREX flasks for Kjeldahl, Soxhlet extraction, reflux,"
+          "text": "Beaker mantles offer basic or 50 to 1,200 rpm magnetic-stirring options up to 450°C with K-type sensors, Ni-Cr coils, external temperature controllers, 100 to 5,000 milliliter and 100 to 10,000 milliliter capacities, plus fabric-housed variants."
         },
         {
-          "start": 116.63,
-          "end": 118.65,
+          "start": 118.42,
+          "end": 141.39,
           "role": "body",
-          "text": "and distillation."
+          "text": "Round-bottom flask mantles cover basic or magnetic-stirring models with built-in controllers, offering standard 450°C models (50 ml to 20 L and 50 ml to 100 L) alongside high-temperature 650°C models (100 ml to 10 L) and basic or top-cover fabric-housed designs."
         },
         {
-          "start": 118.87,
-          "end": 130.22,
+          "start": 141.61,
+          "end": 157.09,
           "role": "body",
-          "text": "They are split between Built-in front-dial units and Remote-Controlled units paired with optional analog or digital K-type temperature controllers, as well as Basic vs. Magnetic-Stirring versions—"
+          "text": "Reaction-vessel mantles support up to 450°C with basic and magnetic-stirring options across both built-in and external controllers: 50 ml to 20 L models, 100 ml to 20 L built-in controller models,"
         },
         {
-          "start": 130.44,
-          "end": 144.58,
+          "start": 157.31,
+          "end": 162.3,
           "role": "body",
-          "text": "shipping with PTFE octagonal stir bars (L38mm) for beakers or oval stir bars (L25mm) for round vessels, available either as standalone units or complete sets with stands, clamps,"
+          "text": "and 100 ml to 100 L basic and bottom-outlet models."
         },
         {
-          "start": 145.15,
-          "end": 147.45,
+          "start": 162.52,
+          "end": 170.47,
+          "role": "body",
+          "text": "Three- and six-place multi-mantles accommodate 250 to 1,000 milliliter DURAN, GLASCO, PYREX,"
+        },
+        {
+          "start": 170.69,
+          "end": 176.69,
+          "role": "body",
+          "text": "and other round-bottom flasks for repetitive Kjeldahl and Soxhlet extraction, reflux,"
+        },
+        {
+          "start": 177.26,
+          "end": 185.75,
           "role": "closing",
-          "text": "and sensor holders."
+          "text": "and distillation, paired with optional analog controllers or digital controllers with direct K-type in-liquid temperature sensing."
         }
       ],
       "enInCues": [
@@ -3033,69 +3135,105 @@
         },
         {
           "start": 10.05,
-          "end": 17.88,
+          "end": 18.55,
           "role": "hook",
-          "text": "Unlike water baths— which suffer from evaporation, microbial growth, and wet tube labels—"
+          "text": "Unlike water baths— which risk water evaporation, microbial contamination, and damaged tube labels—"
         },
         {
-          "start": 18.38,
-          "end": 29.37,
+          "start": 19.05,
+          "end": 30.11,
           "role": "hook",
-          "text": "dry blocks hold 0.2 to 50 milliliter tubes cleanly inside anodized aluminum wells for enzyme reactions and DNA denaturation,"
+          "text": "dry blocks seat 0.2 to 50 milliliter tubes tightly inside anodized aluminum wells for enzyme reactions and DNA denaturation,"
         },
         {
-          "start": 29.87,
-          "end": 43.67,
+          "start": 30.61,
+          "end": 40.91,
           "role": "body",
-          "text": "while heating mantles wrap heat-resistant fiberglass and nickel-chromium coils around beakers, flasks, and cylindrical reactors up to 450 or 650°C."
+          "text": "while heating mantles wrap heat-resistant fiberglass and nickel-chromium coils inside a non-magnetic aluminum case around beakers, flasks,"
         },
         {
-          "start": 44.39,
-          "end": 71.7,
+          "start": 41.13,
+          "end": 48.02,
+          "role": "body",
+          "text": "and cylindrical reactors up to 450 or 650°C."
+        },
+        {
+          "start": 48.74,
+          "end": 60.06,
           "role": "section",
-          "text": "First are Dry Bath Heating Blocks: static single-block HB-48 (+5 to 150°C, 48 wells), independent dual-zone HB-96D (96 wells), tool-free magnetic-swap heating-and-mixing HB-M24 (24 wells, 200 to 1,500 rpm), all-in-one heating, cooling,"
+          "text": "First are Dry Bath Heating Blocks: single-block 48-well HB-48 operating from +5 to 150°C;"
         },
         {
-          "start": 72.0,
-          "end": 87.24,
+          "start": 60.36,
+          "end": 67.61,
           "role": "body",
-          "text": "and mixing HB-MR24 (0.1 to 100°C), and dual-Peltier cooling-and-heating HB-R48 (-5 to 95°C, 48 wells)."
+          "text": "dual-block 96-well HB-96D with independent 2-channel left and right control;"
         },
         {
-          "start": 87.96,
-          "end": 119.02,
+          "start": 67.83,
+          "end": 78.58,
+          "role": "body",
+          "text": "HB-M24 combining heating and 200 to 1,500 rpm high-speed orbital mixing with tool-free magnetic block swapping;"
+        },
+        {
+          "start": 78.8,
+          "end": 85.12,
+          "role": "body",
+          "text": "all-in-one HB-MR24 delivering heating, mixing, and cooling together;"
+        },
+        {
+          "start": 85.34,
+          "end": 99.3,
+          "role": "body",
+          "text": "and 48-well HB-R48 combining Peltier cooling and heating from minus 5 to 95°C at plus or minus 0.1°C accuracy."
+        },
+        {
+          "start": 100.02,
+          "end": 111.57,
           "role": "section",
-          "text": "Second are Heating Mantles and Temperature Controllers, organized by vessel geometry: Beaker Mantles (100 ml to 10 L, 450°C), Round-Bottom Flask Mantles (50 ml to 100 L, 450°C and 650°C), Cylindrical and Bottom-Outlet Reactor Mantles (100 ml to 100 L),"
+          "text": "Second are Heating Mantles, organized by vessel type into beaker, round-bottom flask, reaction vessel, and 3- and 6-place multi-mantles."
         },
         {
-          "start": 119.32,
-          "end": 133.5,
+          "start": 111.87,
+          "end": 134.6,
           "role": "body",
-          "text": "and 3- and 6-Place Multi-Mantles (250 to 1,000 ml) compatible with DURAN, GLASCO, and PYREX flasks for Kjeldahl, Soxhlet extraction, reflux,"
+          "text": "Beaker mantles offer basic or 50 to 1,200 rpm magnetic-stirring options up to 450°C with K-type sensors, Ni-Cr coils, external temperature controllers, 100 to 5,000 milliliter and 100 to 10,000 milliliter capacities, plus fabric-housed variants."
         },
         {
-          "start": 133.72,
-          "end": 135.81,
+          "start": 134.82,
+          "end": 161.53,
           "role": "body",
-          "text": "and distillation."
+          "text": "Round-bottom flask mantles cover basic or magnetic-stirring models with built-in controllers, offering standard 450°C models (50 ml to 20 L and 50 ml to 100 L) alongside high-temperature 650°C models (100 ml to 10 L) and basic or top-cover fabric-housed designs."
         },
         {
-          "start": 136.03,
-          "end": 149.28,
+          "start": 161.75,
+          "end": 180.23,
           "role": "body",
-          "text": "They are split between Built-in front-dial units and Remote-Controlled units paired with optional analog or digital K-type temperature controllers, as well as Basic vs. Magnetic-Stirring versions—"
+          "text": "Reaction-vessel mantles support up to 450°C with basic and magnetic-stirring options across both built-in and external controllers: 50 ml to 20 L models, 100 ml to 20 L built-in controller models,"
         },
         {
-          "start": 149.5,
-          "end": 165.98,
+          "start": 180.45,
+          "end": 187.02,
           "role": "body",
-          "text": "shipping with PTFE octagonal stir bars (L38mm) for beakers or oval stir bars (L25mm) for round vessels, available either as standalone units or complete sets with stands, clamps,"
+          "text": "and 100 ml to 100 L basic and bottom-outlet models."
         },
         {
-          "start": 166.55,
-          "end": 168.95,
+          "start": 187.24,
+          "end": 196.27,
+          "role": "body",
+          "text": "Three- and six-place multi-mantles accommodate 250 to 1,000 milliliter DURAN, GLASCO, PYREX,"
+        },
+        {
+          "start": 196.49,
+          "end": 203.38,
+          "role": "body",
+          "text": "and other round-bottom flasks for repetitive Kjeldahl and Soxhlet extraction, reflux,"
+        },
+        {
+          "start": 203.95,
+          "end": 214.0,
           "role": "closing",
-          "text": "and sensor holders."
+          "text": "and distillation, paired with optional analog controllers or digital controllers with direct K-type in-liquid temperature sensing."
         }
       ]
     },
@@ -3104,9 +3242,9 @@
       "name": "Rotary Vacuum Evaporators",
       "description": "Premium EVA02/05 & Large-Scale WEV-1001 to WEV-1050",
       "sortOrder": 10,
-      "audioKrUrl": "/group-audio/voice-a-evaporators_kr.mp3?v=33",
-      "audioEnUrl": "/group-audio/voice-a-evaporators_en_us.mp3?v=33",
-      "audioEnInUrl": "/group-audio/voice-a-evaporators_en_in.mp3?v=33",
+      "audioKrUrl": "/group-audio/voice-a-evaporators_kr.mp3?v=34",
+      "audioEnUrl": "/group-audio/voice-a-evaporators_en_us.mp3?v=34",
+      "audioEnInUrl": "/group-audio/voice-a-evaporators_en_in.mp3?v=34",
       "krCues": [
         {
           "start": 0.0,
@@ -3122,57 +3260,63 @@
         },
         {
           "start": 27.65,
-          "end": 44.6,
+          "end": 43.64,
           "role": "body",
-          "text": "대한과학의 제품군은 크게 진공 펌프 및 순환 냉각기와 함께 설정 가능한 온도범위 최대 200도까지 가능한 프리미엄 회전 진공 농축기(Rotary Vacuum Evaporator) 제품군과 온도범위 100도까지 가능하고 사선형과 수직형이 가능한 회전식 증발 농축기 제품으로 나뉩니다."
+          "text": "대한과학의 제품군은 진공 펌프 및 순환 냉각기와 함께 설정 가능 최대 온도범위 200도까지 가능한 프리미엄 회전 진공 농축기(Rotary Vacuum Evaporator) 제품군과 100도까지 가능하고 사선형과 수직형이 가능한 회전식 증발 농축기 제품으로 나뉩니다."
         },
         {
-          "start": 45.25,
-          "end": 57.97,
+          "start": 44.29,
+          "end": 58.47,
           "role": "section",
-          "text": "첫번째, 프리미엄 회전 진공 농축기(Rotary Vacuum Evaporator) 제품은 회전속도 10~300rpm, 0.1~2리터 규격제품과 3리터, 5리터 규격 제품이 있습니다."
+          "text": "첫번째, 프리미엄 회전 진공 농축기(Rotary Vacuum Evaporator) 제품은 회전속도 10~300rpm, 0.1~2리터 플라스크 용도의 버티컬타입, 최대온도범위 200도의 프리미엄 EVA시리즈가 있다."
         },
         {
-          "start": 58.7,
-          "end": 76.48,
+          "start": 58.75,
+          "end": 77.76,
+          "role": "body",
+          "text": "진공 펌프 및 순환 냉각기와 함께 시계방향 또는 반시계 방향 자동 역회전 기능, 10단계, 사용자 안전과 편의를 위한 디지털 컨트롤러, 1,600㎠의 높은 냉각 표면에 정전 시 시료를 보호하기 위해 플라스크가 자동으로 위로 올라가는 195mm 전동 오토 리프팅 기능을 탑재했습니다."
+        },
+        {
+          "start": 77.96,
+          "end": 98.36,
+          "role": "body",
+          "text": "세부모델은 로터리 증발농축기 본체에 끼우는 유리 목(Joint) 부분의 지역별 표준 규격 지름과 길이에 따라 나누는 EVA02-D29, EVA02-A24 모델로 바이어가 사용 중인 로터리 증발농축기의 증기 도입관(Vapor Duct) 규격이 29/32인지 24/40인지 반드시 먼저 확인하면 오발주를 막을 수 있습니다."
+        },
+        {
+          "start": 98.56,
+          "end": 104.61,
+          "role": "body",
+          "text": "추가로 3~5리터 대용량 플라스크용도 EVA05-D29로 구성되어 있습니다."
+        },
+        {
+          "start": 105.26,
+          "end": 121.65,
           "role": "section",
-          "text": "두번째, 회전식 증발 농축기(Digital Rotary Evaporator) 제품은10~180rpm, 0.5~2리터 규격 제품과 20~130rpm, 대용량 5·10·20 Lit 규격제품 및 20~110rpm, 50 Lit 대용량 규격 제품이 있습니다."
+          "text": "두번째, 회전식 증발 농축기(Digital Rotary Evaporator) 제품은10~180rpm, 0.5~2리터 규격 제품과 20~130rpm, 대용량 5·10·20 Lit 제품 및 20~110rpm, 50 Lit 제품이 있습니다."
         },
         {
-          "start": 76.76,
-          "end": 98.53,
-          "role": "body",
-          "text": "회전 진공 농축기(Rotary Vacuum Evaporator) 제품군의 세부 모델은 먼저 0.1~5리터 프리미엄 EVA 시리즈인 EVA02-D29, EVA02-A24와 3~5리터 대용량 EVA05-D29로 구성되며, 10~300 rpm 자동 역회전(정/역방향 전환), 10단계 침지 각도 조절, 그리스가 필요 없는 PTFE·Viton 씰, 분리형 디지털 배스,"
-        },
-        {
-          "start": 98.73,
-          "end": 109.34,
-          "role": "body",
-          "text": "그리고 듀란 유리증발 플라스크 탑재, 정전 시 시료를 보호하기 위해 플라스크가 자동으로 위로 올라가는 195mm 전동 오토 리프팅 기능을 탑재했습니다."
-        },
-        {
-          "start": 109.54,
-          "end": 123.84,
+          "start": 121.93,
+          "end": 136.23,
           "role": "body",
           "text": "표준 및 파일럿 대용량 WEV 시리즈로 구성된 회전식 증발 농축기(Digital Rotary Evaporator)는 가성비 우수한 0.5~2리터 규격으로 수직형 WEV-1001V와 대각선형 WEV-1001L이 있고,"
         },
         {
-          "start": 124.04,
-          "end": 128.41,
+          "start": 136.43,
+          "end": 140.8,
           "role": "body",
           "text": "PID 제어방식으로 정확한 온도 조절이 가능합니다."
         },
         {
-          "start": 128.61,
-          "end": 144.76,
+          "start": 141.0,
+          "end": 157.75,
           "role": "body",
-          "text": "그리고 5·10·20 및 50리터 대용량 규격 제품의 세부 모델명은 WEV-1005·1010·1020·1050으로 0.1리터 규격의 R&D용도부터 50리터 규격의 공장 파일럿까지 전 스케일을 완벽히 대응합니다."
+          "text": "그리고 5·10·20 및 50리터 대용량 규격 제품의 세부 모델명은 WEV-1005, WEV-1010, WEV-1020, WEV-1050으로 0.1리터 규격의 R&D용도부터 50리터 규격의 공장 파일럿까지 전 스케일을 완벽히 대응합니다."
         },
         {
-          "start": 145.31,
-          "end": 154.48,
+          "start": 158.3,
+          "end": 167.76,
           "role": "closing",
-          "text": "PTFE와 빈톤 재료를 이용한 이중 밀봉으로 높은 진공도를 보장하며 전동 리프트 - 스테인리스 스틸 수조, 사용이 간편합니다."
+          "text": "PTFE와 빈톤 재료를 이용한 이중 밀봉으로 높은 진공도를 보장하며 전동 리프트, 스테인리스 스틸 수조 적용으로 사용이 간편합니다."
         }
       ],
       "enCues": [
@@ -3190,57 +3334,57 @@
         },
         {
           "start": 22.91,
-          "end": 40.94,
-          "role": "hook",
-          "text": "Daihan Scientific's lineup divides into two series paired with vacuum pumps and chillers: Premium Rotary Vacuum Evaporators operating up to 200°C at 10 to 300 rpm across 0.1 to 2 liter and 3- and 5-liter scales;"
-        },
-        {
-          "start": 41.44,
-          "end": 55.36,
+          "end": 33.54,
           "role": "body",
-          "text": "and Digital Rotary Evaporators in vertical and diagonal configurations up to 100°C across 0.5 to 2 liter (10 to 180 rpm), 5-, 10-,"
+          "text": "Daihan Scientific's lineup divides into two series paired with vacuum pumps and chillers: Premium Rotary Vacuum Evaporators operating up to 200°C,"
         },
         {
-          "start": 55.58,
-          "end": 64.98,
+          "start": 33.76,
+          "end": 40.87,
           "role": "body",
-          "text": "and 20-liter (20 to 130 rpm), and 50-liter (20 to 110 rpm) capacities."
+          "text": "and Digital Rotary Evaporators in vertical and diagonal configurations up to 100°C."
         },
         {
-          "start": 65.7,
-          "end": 80.44,
+          "start": 41.59,
+          "end": 53.76,
           "role": "section",
-          "text": "Detailed models in the 0.1 to 5 liter Premium EVA Series include EVA02-D29, EVA02-A24, and large 3 to 5 liter EVA05-D29—"
+          "text": "First, our Premium Rotary Vacuum Evaporator EVA series covers 0.1 to 2 liter vertical models up to 200°C at 10 to 300 rpm."
         },
         {
-          "start": 80.74,
-          "end": 94.37,
+          "start": 54.06,
+          "end": 66.42,
           "role": "body",
-          "text": "featuring 10 to 300 rpm automatic reverse rotation, 10-step immersion angle adjustment, grease-free PTFE and Viton seals, a detachable digital bath, DURAN glass flasks,"
+          "text": "Equipped with clockwise and counterclockwise automatic reverse rotation, 10-step immersion, a digital controller for safety and convenience, a 1,600 square-centimeter condenser surface,"
         },
         {
-          "start": 94.59,
-          "end": 101.79,
+          "start": 66.64,
+          "end": 83.65,
           "role": "body",
-          "text": "and a 195-millimeter motorized auto-lift that automatically raises the flask during power failures."
+          "text": "and a 195-millimeter motorized auto-lift that automatically elevates the flask during power failures, the 0.1 to 2 liter lineup features EVA02-D29 and EVA02-A24 classified by regional glass-joint dimensions—"
         },
         {
-          "start": 102.51,
-          "end": 122.02,
+          "start": 83.87,
+          "end": 95.8,
+          "role": "body",
+          "text": "confirming whether the buyer's vapor duct uses a 29/32 or 24/40 standard prevents misordering— alongside the 3 to 5 liter EVA05-D29."
+        },
+        {
+          "start": 96.52,
+          "end": 116.94,
           "role": "section",
-          "text": "Meanwhile, our Digital Rotary Evaporator WEV series spans economical 0.5 to 2 liter PID-controlled vertical WEV-1001V and diagonal WEV-1001L units alongside pilot-scale 5-, 10-, 20-,"
+          "text": "Second, our Digital Rotary Evaporator WEV series spans 0.5 to 2 liter units at 10 to 180 rpm (vertical WEV-1001V and diagonal WEV-1001L with precise PID control), 5-, 10-,"
         },
         {
-          "start": 122.32,
-          "end": 129.76,
+          "start": 117.24,
+          "end": 133.9,
           "role": "body",
-          "text": "and 50-liter models WEV-1005, 1010, 1020, and 1050—"
+          "text": "and 20-liter pilot units at 20 to 130 rpm, and 50-liter units at 20 to 110 rpm— covering models WEV-1005, WEV-1010, WEV-1020,"
         },
         {
-          "start": 130.33,
-          "end": 141.23,
+          "start": 134.47,
+          "end": 146.45,
           "role": "closing",
-          "text": "covering every scale from 0.1-liter R&D to 50-liter pilot recovery with double PTFE and Viton sealing and motorized stainless-steel baths."
+          "text": "and WEV-1050 from 0.1-liter R&D to 50-liter pilot scale, complete with double PTFE and Viton seals and motorized stainless-steel baths."
         }
       ],
       "enInCues": [
@@ -3258,57 +3402,57 @@
         },
         {
           "start": 25.94,
+          "end": 37.74,
+          "role": "body",
+          "text": "Daihan Scientific's lineup divides into two series paired with vacuum pumps and chillers: Premium Rotary Vacuum Evaporators operating up to 200°C,"
+        },
+        {
+          "start": 37.96,
           "end": 46.1,
-          "role": "hook",
-          "text": "Daihan Scientific's lineup divides into two series paired with vacuum pumps and chillers: Premium Rotary Vacuum Evaporators operating up to 200°C at 10 to 300 rpm across 0.1 to 2 liter and 3- and 5-liter scales;"
-        },
-        {
-          "start": 46.6,
-          "end": 60.73,
           "role": "body",
-          "text": "and Digital Rotary Evaporators in vertical and diagonal configurations up to 100°C across 0.5 to 2 liter (10 to 180 rpm), 5-, 10-,"
+          "text": "and Digital Rotary Evaporators in vertical and diagonal configurations up to 100°C."
         },
         {
-          "start": 60.95,
-          "end": 70.77,
-          "role": "body",
-          "text": "and 20-liter (20 to 130 rpm), and 50-liter (20 to 110 rpm) capacities."
-        },
-        {
-          "start": 71.49,
-          "end": 87.59,
+          "start": 46.82,
+          "end": 60.09,
           "role": "section",
-          "text": "Detailed models in the 0.1 to 5 liter Premium EVA Series include EVA02-D29, EVA02-A24, and large 3 to 5 liter EVA05-D29—"
+          "text": "First, our Premium Rotary Vacuum Evaporator EVA series covers 0.1 to 2 liter vertical models up to 200°C at 10 to 300 rpm."
         },
         {
-          "start": 87.89,
-          "end": 101.6,
+          "start": 60.39,
+          "end": 74.31,
           "role": "body",
-          "text": "featuring 10 to 300 rpm automatic reverse rotation, 10-step immersion angle adjustment, grease-free PTFE and Viton seals, a detachable digital bath, DURAN glass flasks,"
+          "text": "Equipped with clockwise and counterclockwise automatic reverse rotation, 10-step immersion, a digital controller for safety and convenience, a 1,600 square-centimeter condenser surface,"
         },
         {
-          "start": 101.82,
-          "end": 110.14,
+          "start": 74.53,
+          "end": 93.66,
           "role": "body",
-          "text": "and a 195-millimeter motorized auto-lift that automatically raises the flask during power failures."
+          "text": "and a 195-millimeter motorized auto-lift that automatically elevates the flask during power failures, the 0.1 to 2 liter lineup features EVA02-D29 and EVA02-A24 classified by regional glass-joint dimensions—"
         },
         {
-          "start": 110.86,
-          "end": 130.71,
+          "start": 93.88,
+          "end": 108.23,
+          "role": "body",
+          "text": "confirming whether the buyer's vapor duct uses a 29/32 or 24/40 standard prevents misordering— alongside the 3 to 5 liter EVA05-D29."
+        },
+        {
+          "start": 108.95,
+          "end": 129.93,
           "role": "section",
-          "text": "Meanwhile, our Digital Rotary Evaporator WEV series spans economical 0.5 to 2 liter PID-controlled vertical WEV-1001V and diagonal WEV-1001L units alongside pilot-scale 5-, 10-, 20-,"
+          "text": "Second, our Digital Rotary Evaporator WEV series spans 0.5 to 2 liter units at 10 to 180 rpm (vertical WEV-1001V and diagonal WEV-1001L with precise PID control), 5-, 10-,"
         },
         {
-          "start": 131.01,
-          "end": 138.52,
+          "start": 130.23,
+          "end": 146.5,
           "role": "body",
-          "text": "and 50-liter models WEV-1005, 1010, 1020, and 1050—"
+          "text": "and 20-liter pilot units at 20 to 130 rpm, and 50-liter units at 20 to 110 rpm— covering models WEV-1005, WEV-1010, WEV-1020,"
         },
         {
-          "start": 139.09,
-          "end": 151.48,
+          "start": 147.07,
+          "end": 160.37,
           "role": "closing",
-          "text": "covering every scale from 0.1-liter R&D to 50-liter pilot recovery with double PTFE and Viton sealing and motorized stainless-steel baths."
+          "text": "and WEV-1050 from 0.1-liter R&D to 50-liter pilot scale, complete with double PTFE and Viton seals and motorized stainless-steel baths."
         }
       ]
     },
@@ -3317,325 +3461,379 @@
       "name": "ULT Freezers & Lab Refrigerators",
       "description": "-95°C DuoFreez, -86°C UniFreez, WLF & Ref.L/B/P",
       "sortOrder": 11,
-      "audioKrUrl": "/group-audio/voice-a-freezers-fridges_kr.mp3?v=33",
-      "audioEnUrl": "/group-audio/voice-a-freezers-fridges_en_us.mp3?v=33",
-      "audioEnInUrl": "/group-audio/voice-a-freezers-fridges_en_in.mp3?v=33",
+      "audioKrUrl": "/group-audio/voice-a-freezers-fridges_kr.mp3?v=34",
+      "audioEnUrl": "/group-audio/voice-a-freezers-fridges_en_us.mp3?v=34",
+      "audioEnInUrl": "/group-audio/voice-a-freezers-fridges_en_in.mp3?v=34",
       "krCues": [
         {
           "start": 0.0,
-          "end": 7.3,
+          "end": 6.55,
+          "role": "hook",
+          "text": "대한과학의 초저온 냉동고는 사용온도 범위에 따라 4개의 모델그룹으로 구성되어 있습니다."
+        },
+        {
+          "start": 7.0,
+          "end": 30.31,
+          "role": "hook",
+          "text": "먼저, 독립 병렬 설계된 인버터 압축기 2대가 평상 -95℃ 유지하다가 1대 문제발생 시에 나머지 1대가 단독 가동해 -80℃를 유지하여 고가시료의 손실차단이 가능한 독립 듀얼 백업 시스템 DuoFreez™ 적용된 가용온도범위 '-95℃~-65℃ 스마트 다용도 초저온 냉동고SMART Multiuse ULT Freezer가 있습니다."
+        },
+        {
+          "start": 30.76,
+          "end": 49.16,
+          "role": "hook",
+          "text": "그리고 기존 종속형 Cascade 직렬구조 대신 고효율 단일 VSD 인버터 압축기와 특수혼합 냉매 사용 및 필터가 필요 없이 -86℃ 온도를 달성하는 UniFreez™시스템의 -86 ℃ ~ -65℃ 온도범위의 스마트 다용도 초저온냉장고가 있습니다."
+        },
+        {
+          "start": 50.06,
+          "end": 63.84,
           "role": "section",
-          "text": "첫번째, 대한과학의 초저온 냉동고는 사용온도 범위에 따라 4개의 모델그룹으로 구성되어 있다."
+          "text": "둘째, 범용제품인 -45 ℃ ~ -15 ℃ 온도범위의 스마트 다용도 고효율 안전 초저온 냉동고가 있으며 벤치 타입 형태의 퍼스널 소형 스마트 다용도 백신 냉동고가 있습니다."
         },
         {
-          "start": 7.58,
-          "end": 13.22,
+          "start": 64.12,
+          "end": 69.54,
           "role": "body",
-          "text": "독립 병렬 설계된 인버터 압축기 2대가 평상시 -95℃ 유지."
+          "text": "그리고 '–35℃ ~ –15℃ 온도범위의 바이오 냉동고가 있습니다."
         },
         {
-          "start": 13.42,
-          "end": 61.3,
+          "start": 69.74,
+          "end": 102.94,
           "role": "body",
-          "text": "1대 고장 시 나머지 1대가 단독 백업 가동해 -80℃를 유지하여 고가 시료 손실 차단 가능한 독립 듀얼 백업 시스템 DuoFreez™ 적용된\n'-95℃~-65℃ 온도범위의 SMART Multiuse ULT Freezer스마트 다용도 초저온 냉동고와 기존 종속형(Cascade) 직렬 구조 대신 고효율 단일 VSD 인버터 압축기와 특수 혼합 냉매 사용, 필터가 필요 없이 -86℃ 온도를 달성하는 UniFreez™ 시스템의 -86 ℃ ~ -65℃ 온도범위의 스마트 다용도 초저온냉장고 및 벤치 타입 형태의 퍼스널 소형 스마트 다용도 백신 냉동고와 · -45 ℃ ~ -15 ℃ 온도범위의 스마트 다용도 고효율 안전 초저온 냉동고가 있으며,"
+          "text": "초저온냉동고 ULT 제품의 모델번호는 ‘Fre 400, Fre 500, Fre 700, Fre 800으로 393리터, 503리터, 714리터, 812리터 규격에 모델번호 후미에 붙는 숫자는 -95도~ -45도 온도를 의미하는 E95, E90, E86, E80(이상 에너지효율모델), B95, B90, B86, B80, B45(이상 리코더 내장 모델)과 B86U 언더벤치 Underbench모델로 정리되어 있습니다."
         },
         {
-          "start": 61.5,
-          "end": 66.15,
+          "start": 103.14,
+          "end": 113.48,
           "role": "body",
-          "text": "'–35℃ ~ –15℃ 온도범위의 바이오 냉동고가 있다."
+          "text": "퍼스널 소형 스마트 다용도 백신냉동고는 25리터와 82리터의 규격이고 바이오냉동고는 330리터, 420리터, 600리터 규격입니다."
         },
         {
-          "start": 66.35,
-          "end": 100.91,
+          "start": 113.68,
+          "end": 126.76,
           "role": "body",
-          "text": "모델번호는 ‘Fre 400, Fre 500, Fre 700, Fre 800으로 시작하여 393리터, 503리터, 714리터, 812리터 규격에 후미에 숫자가 온도범위를 의미하는 E95(에너지 효율 특화모델), E90, E86, E80, B95(리코더 내장 모델), B90, B86, B86U(Underbench), B80, B45 등으로 정리되어 있고 퍼스널 소형 스마트 다용도 백신냉동고는 25리터와 82리터의 규격이고 –35℃ ~ –15℃ 온도범위의 바이오냉동고는 330리터, 420리터, 600리터 규격이다."
+          "text": "바이오냉동고는 삼중도어시스템, 디지털 퍼지 컨트롤, 친환경 냉매(404A) 채용, 급속 냉동 기능 탑재로 모델번호는 WLF-320, WLF-420, WLF-620 입니다."
         },
         {
-          "start": 101.11,
-          "end": 118.61,
+          "start": 126.96,
+          "end": 144.62,
           "role": "body",
-          "text": "E90과 B90은 대형모델 714리터, 812리터 모델의 최저 온도는 -95℃가 아니고 -90℃의 의미이고, E80 과 B80은 대형모델 714리터, 812리터 모델의 최저 온도는 -86℃가 아니고 -80℃의 의미이다."
+          "text": "참고로E90과 B90은 대형모델 714리터, 812리터 모델로 최저 온도는 -95℃가 아니고 -90℃의 의미이고, E80 과 B80은 대형모델 714리터, 812리터 모델로 최저 온도는 -86℃가 아니고 -80℃의 의미입니다."
         },
         {
-          "start": 118.81,
-          "end": 124.4,
+          "start": 144.82,
+          "end": 165.75,
           "role": "body",
-          "text": "여기서 왜 -86℃ - -95℃ 까지의 초저온이 필요할까?"
+          "text": "일반적 -20도 냉동고에서는 물이 천천히 얼며 뾰족한 얼음 결정인 빙결정이 자라 세포막을 찢어놓지만, -86℃ 이하 초저온에서는 물 분자가 유리처럼 매끄럽게 굳어 DNA·바이러스·백신·세포를 수년간 손상 없이 보존하기 위해서 이러한 초저온냉동고가 필요합니다."
         },
         {
-          "start": 124.6,
-          "end": 140.27,
+          "start": 165.95,
+          "end": 179.51,
           "role": "body",
-          "text": "일반적 -20도 냉동고에서는 물이 천천히 얼며 뾰족한 얼음 결정인 빙결정이 자라 세포막을 찢어놓지만, -86도 이하에서는 물 분자가 유리처럼 매끄럽게 굳어 DNA·바이러스·백신·세포를 수년간 손상 없이 보존하기 때문이다."
+          "text": "대한과학 전 스마트 라인은, 친환경 혼합냉매(CFC-Free), 자동진공 해제장치(Automatic Vacuum Breaker), 필터프리(Filter-Free) 응축기, 7인치 Smart-Lab 풀터치 및 앱 원격 감시를 지원합니다."
         },
         {
-          "start": 140.47,
-          "end": 154.34,
+          "start": 179.71,
+          "end": 192.82,
           "role": "body",
-          "text": "대한과학 전 스마트 라인은, 친환경 혼합 냉매(CFC-Free), 자동 진공 해제장치(Automatic Vacuum Breaker), 필터 프리(Filter-Free) 응축기, 7인치 Smart-Lab 풀터치 및 WiRe 앱 원격 감시를 지원한다."
+          "text": "그리고 '-95℃~-65℃ 온도범위 모델과 '-86℃~-65℃ 온도범위의 모델들은CE, GD 마크, 의료용은 UL 인증마크를 획득한 제품입니다."
         },
         {
-          "start": 154.54,
-          "end": 168.54,
+          "start": 193.02,
+          "end": 200.36,
           "role": "body",
-          "text": "그리고 '-95℃~-65℃ 온도범위 모델과 '-86℃~-65℃ 온도범위의 모델들은CE, GD 마크, 의료용은 UL 인증마크까지 획득한 제품들을 공급하고 있다."
+          "text": "대한과학의 냉장고는 크게 실험실, 혈액, 시약 및 약품용 냉장고 4개 모델그룹으로 구성되었습니다."
         },
         {
-          "start": 168.74,
-          "end": 174.95,
+          "start": 200.56,
+          "end": 222.21,
           "role": "body",
-          "text": "두 번째 대한과학의 냉장고는 크게 실험실, 혈액, 시약 및 약품용 냉장고로 나뉜다."
+          "text": "유일하게 0℃~10℃ 제어 및 성애를 잡는 '교대 이중증발기 제상 Dual Eva-Defrost Analogy’가 가능한 실험실 다용도 냉장고는 150리터, 280리터, 600리터와 대형 1300리터 규격이 있고 온도 제어범위가 2℃~10℃로 듀얼 메인보드 이중화와 7일 원형 차트 레코더, 100%서랍선반을 갖춘 최고안전사양 혈액냉장고가 있습니다."
         },
         {
-          "start": 175.15,
-          "end": 201.94,
+          "start": 222.41,
+          "end": 235.25,
           "role": "body",
-          "text": "유일하게 0℃~10℃ 제어가 가능한 실험실 다용도 냉장고는 150리터, 280리터, 600리터와 대형 1300리터 규격이 있고 온도 제어범위가 2℃~10℃이면서 듀얼 메인보드 이중화와 7일 원형 차트 레코더, 100% 서랍 선반을 갖춘 혈액 냉장고, 혈액 냉장고와 동일한 듀얼 메인보드 사양을 갖추고 백신 약품 박스를 효율적 적재 가능한 105리터, 295리터의 시약약품 보관 냉장고가 있다."
+          "text": "혈액 냉장고와 동일한 듀얼 메인보드 사양, 일반 PID 컨트롤러와 와이어 선반을 적용해 가격 경쟁력과 공간 활용도를 높인 실속형105리터, 295리터 규격의 시약약품 보관 냉장고가 있습니다."
         },
         {
-          "start": 202.59,
-          "end": 217.08,
+          "start": 235.9,
+          "end": 257.16,
           "role": "section",
-          "text": "마지막으로 동일한 온도 제어 범위이면서 150리터, 280리터, 600리터와 대형 1300리터 규격을 가진 일반백신 및 약품용 냉장고를 공급하여 병원과 연구소 규격을 완벽히 충족하고 있다."
+          "text": "마지막으로 동일한 듀얼 메인보드로 안전성을 갖추면서, 백신·약품 박스를 효율적으로 적재할 수 있게 일반 선반과 서랍 선반을 조합한 150리터, 280리터, 600리터와 대형 1300리터 규격을 가진 프리미엄 일반백신 및 약품용 냉장고까지 공급하여 병원과 연구소 규격을 완벽히 충족하고 있습니다."
         },
         {
-          "start": 217.71,
-          "end": 231.42,
+          "start": 257.44,
+          "end": 270.64,
+          "role": "body",
+          "text": "Smart-Lab™ 시스템, 열 충격 없는 정밀 냉각과 친환경 설계 (Eco-Friendly Precision Refrigeration), 성애를 잡는 '교대 이중증발기제상' (Dual Eva-Defrost Analogy) 기능 등이 공통사양으로 적용되어 있습니다."
+        },
+        {
+          "start": 270.84,
+          "end": 279.75,
+          "role": "body",
+          "text": "냉장고의 모델번호는 공통 ‘Ref’에 규격의 숫자가 붙고 후미에 ‘L’은 실험실용, ‘B’는 혈액용, ‘P’는 약품 및 백신용으로 구분합니다."
+        },
+        {
+          "start": 280.3,
+          "end": 284.47,
           "role": "closing",
-          "text": "Smart-Lab™ 시스템, 열 충격 없는 정밀 냉각과 친환경 설계 (Eco-Friendly Precision Refrigeration), 성에를 잡는 '교대 이중 증발기 제상' (Dual Eva-Defrost Analogy) 기능등이 공통사양으로 적용되어 있다."
+          "text": "Ref150L, Ref150B, Ref100P"
         }
       ],
       "enCues": [
         {
           "start": 0.0,
-          "end": 5.76,
+          "end": 6.36,
           "role": "hook",
-          "text": "Daihan Scientific Ultra-Low Temperature Freezers fall into four temperature classes."
+          "text": "Daihan Scientific Ultra-Low Temperature Freezers are organized into four temperature classes."
         },
         {
-          "start": 6.26,
-          "end": 20.23,
-          "role": "hook",
-          "text": "At the top is DuoFreez™, spanning minus 95 to minus 65°C with an Independent Dual Backup System: two parallel inverter compressors maintain minus 95°C normally,"
-        },
-        {
-          "start": 20.73,
-          "end": 27.26,
-          "role": "hook",
-          "text": "and if one fails, the second holds minus 80°C to protect priceless samples."
-        },
-        {
-          "start": 27.76,
-          "end": 41.58,
-          "role": "body",
-          "text": "Next is UniFreez™ spanning minus 86 to minus 65°C, replacing traditional cascade series compressors with a single high-efficiency VSD inverter compressor, specialized mixed refrigerant,"
-        },
-        {
-          "start": 41.8,
-          "end": 54.78,
-          "role": "body",
-          "text": "and filter-free design; alongside compact 25- and 82-liter personal benchtop and underbench ULT freezers, minus 45 to minus 15°C safety ULT freezers,"
-        },
-        {
-          "start": 55.0,
-          "end": 63.62,
-          "role": "body",
-          "text": "and minus 35 to minus 15°C Bio Freezers in 330, 420, and 600 liters."
-        },
-        {
-          "start": 63.84,
-          "end": 75.67,
-          "role": "body",
-          "text": "Model codes start with Fre400, Fre500, Fre700, and Fre800 across 393, 503, 714,"
-        },
-        {
-          "start": 75.89,
-          "end": 87.51,
-          "role": "body",
-          "text": "and 812 liters, followed by suffixes indicating temperature tier and recorder configuration: energy-efficient E95, E90, E86, and E80,"
-        },
-        {
-          "start": 87.73,
-          "end": 96.18,
-          "role": "body",
-          "text": "and recorder-equipped B95, B90, B86, underbench B86U, B80, and B45—"
-        },
-        {
-          "start": 96.4,
-          "end": 108.42,
-          "role": "body",
-          "text": "where E90/B90 denote minus 90°C and E80/B80 denote minus 80°C on large 714- and 812-liter models."
-        },
-        {
-          "start": 108.64,
-          "end": 123.11,
-          "role": "body",
-          "text": "Ultra-low freezing below minus 86°C prevents the sharp ice crystals formed at minus 20°C from rupturing cell membranes, locking water into smooth glass to preserve DNA, viruses, vaccines,"
-        },
-        {
-          "start": 123.33,
-          "end": 125.54,
-          "role": "body",
-          "text": "and cells for years."
-        },
-        {
-          "start": 125.76,
-          "end": 136.13,
-          "role": "body",
-          "text": "All smart lines include CFC-free refrigerants, automatic vacuum breakers, filter-free condensers, 7-inch Smart-Lab touchscreens, smart app monitoring,"
-        },
-        {
-          "start": 136.35,
-          "end": 141.05,
-          "role": "body",
-          "text": "and CE, GD, or medical UL certifications."
-        },
-        {
-          "start": 141.77,
-          "end": 152.48,
+          "start": 7.36,
+          "end": 23.25,
           "role": "section",
-          "text": "Our Refrigerators divide into laboratory, blood bank, reagent/pharma, and vaccine lines: 150, 280, 600,"
+          "text": "First is DuoFreez™ (-95 to -65°C Smart Multiuse ULT Freezers) with an Independent Dual Backup System: two parallel inverter compressors hold minus 95°C normally,"
         },
         {
-          "start": 152.78,
-          "end": 159.81,
+          "start": 23.55,
+          "end": 30.94,
           "role": "body",
-          "text": "and 1,300 liter Smart Lab Refrigerators uniquely supporting 0 to 10°C;"
+          "text": "and if one fails, the second runs independently at minus 80°C to safeguard valuable samples."
         },
         {
-          "start": 160.03,
-          "end": 169.8,
+          "start": 31.16,
+          "end": 45.1,
           "role": "body",
-          "text": "2 to 10°C Blood Bank Refrigerators with dual-mainboard redundancy, 7-day circular chart recorders, and 100-percent drawer shelves;"
+          "text": "Alongside it sits UniFreez™ (-86 to -65°C), replacing traditional cascade series compressors with a high-efficiency single VSD inverter compressor, special mixed refrigerant,"
         },
         {
-          "start": 170.02,
-          "end": 182.74,
+          "start": 45.32,
+          "end": 47.8,
           "role": "body",
-          "text": "compact 105- and 295-liter Reagent and Pharma Refrigerators with dual-mainboard safety; and 150- to 1,300-liter Vaccine and Pharmaceutical Refrigerators—"
+          "text": "and filter-free operation."
         },
         {
-          "start": 183.31,
-          "end": 190.27,
+          "start": 48.52,
+          "end": 60.28,
+          "role": "section",
+          "text": "Second are general-purpose -45 to -15°C safety ULT freezers, benchtop personal 25-liter and 82-liter vaccine freezers,"
+        },
+        {
+          "start": 60.58,
+          "end": 74.59,
+          "role": "body",
+          "text": "and -35 to -15°C Bio Freezers in 330, 420, and 600 liters featuring triple door systems, Digital Fuzzy control, eco-friendly R-404A refrigerant,"
+        },
+        {
+          "start": 74.81,
+          "end": 83.38,
+          "role": "body",
+          "text": "and fast-freezing functions across models WLF-320, WLF-420, and WLF-620."
+        },
+        {
+          "start": 83.6,
+          "end": 96.1,
+          "role": "body",
+          "text": "ULT model codes begin with Fre400, Fre500, Fre700, and Fre800 across 393, 503, 714,"
+        },
+        {
+          "start": 96.32,
+          "end": 111.76,
+          "role": "body",
+          "text": "and 812 liters, followed by energy-efficient E95, E90, E86, E80 or recorder-equipped B95, B90, B86, B80, B45, and underbench B86U—"
+        },
+        {
+          "start": 111.98,
+          "end": 124.26,
+          "role": "body",
+          "text": "where E90 and B90 specify minus 90°C and E80 and B80 specify minus 80°C on large 714- and 812-liter units."
+        },
+        {
+          "start": 124.48,
+          "end": 136.41,
+          "role": "body",
+          "text": "Because water slowly forms cell-damaging ice crystals at minus 20°C but vitrifies smoothly below minus 86°C, DNA, viruses, vaccines,"
+        },
+        {
+          "start": 136.63,
+          "end": 139.61,
+          "role": "body",
+          "text": "and cells remain intact for years."
+        },
+        {
+          "start": 139.83,
+          "end": 152.16,
+          "role": "body",
+          "text": "All smart lines include CFC-free refrigerants, automatic vacuum breakers, filter-free condensers, 7-inch Smart-Lab full-touch screens, app remote monitoring, plus CE, GD,"
+        },
+        {
+          "start": 152.38,
+          "end": 155.36,
+          "role": "body",
+          "text": "and medical UL certifications."
+        },
+        {
+          "start": 155.58,
+          "end": 162.97,
+          "role": "body",
+          "text": "Daihan Scientific Refrigerators divide into four model groups: 150, 280, 600,"
+        },
+        {
+          "start": 163.19,
+          "end": 172.91,
+          "role": "body",
+          "text": "and 1,300 liter Multi-Purpose Lab Refrigerators uniquely supporting 0 to 10°C control and Dual Eva-Defrost Analogy;"
+        },
+        {
+          "start": 173.13,
+          "end": 183.52,
+          "role": "body",
+          "text": "2 to 10°C top-safety Blood Bank Refrigerators with dual-mainboard redundancy, 7-day circular chart recorders, and 100-percent drawer shelves;"
+        },
+        {
+          "start": 183.74,
+          "end": 194.42,
+          "role": "body",
+          "text": "budget-friendly 105- and 295-liter Reagent and Pharma Refrigerators combining dual mainboards, LED PID control, and wire shelves;"
+        },
+        {
+          "start": 194.64,
+          "end": 202.9,
+          "role": "body",
+          "text": "and premium 150- to 1,300-liter Vaccine and Pharmaceutical Refrigerators mixing standard and drawer shelves."
+        },
+        {
+          "start": 203.47,
+          "end": 220.85,
           "role": "closing",
-          "text": "all featuring Smart-Lab™ eco-friendly precision refrigeration and Dual Evaporator natural defrost."
+          "text": "All feature Smart-Lab™ Eco-Friendly Precision Refrigeration and Dual Eva-Defrost, using common 'Ref' codes followed by volume and 'L' for Lab (Ref150L), 'B' for Blood (Ref150B), or 'P' for Pharma and Vaccine (Ref100P)."
         }
       ],
       "enInCues": [
         {
           "start": 0.0,
-          "end": 6.38,
+          "end": 7.25,
           "role": "hook",
-          "text": "Daihan Scientific Ultra-Low Temperature Freezers fall into four temperature classes."
+          "text": "Daihan Scientific Ultra-Low Temperature Freezers are organized into four temperature classes."
         },
         {
-          "start": 6.88,
-          "end": 23.2,
-          "role": "hook",
-          "text": "At the top is DuoFreez™, spanning minus 95 to minus 65°C with an Independent Dual Backup System: two parallel inverter compressors maintain minus 95°C normally,"
-        },
-        {
-          "start": 23.7,
-          "end": 31.17,
-          "role": "hook",
-          "text": "and if one fails, the second holds minus 80°C to protect priceless samples."
-        },
-        {
-          "start": 31.67,
-          "end": 46.91,
-          "role": "body",
-          "text": "Next is UniFreez™ spanning minus 86 to minus 65°C, replacing traditional cascade series compressors with a single high-efficiency VSD inverter compressor, specialized mixed refrigerant,"
-        },
-        {
-          "start": 47.13,
-          "end": 61.82,
-          "role": "body",
-          "text": "and filter-free design; alongside compact 25- and 82-liter personal benchtop and underbench ULT freezers, minus 45 to minus 15°C safety ULT freezers,"
-        },
-        {
-          "start": 62.04,
-          "end": 72.84,
-          "role": "body",
-          "text": "and minus 35 to minus 15°C Bio Freezers in 330, 420, and 600 liters."
-        },
-        {
-          "start": 73.06,
-          "end": 87.19,
-          "role": "body",
-          "text": "Model codes start with Fre400, Fre500, Fre700, and Fre800 across 393, 503, 714,"
-        },
-        {
-          "start": 87.41,
-          "end": 100.04,
-          "role": "body",
-          "text": "and 812 liters, followed by suffixes indicating temperature tier and recorder configuration: energy-efficient E95, E90, E86, and E80,"
-        },
-        {
-          "start": 100.26,
-          "end": 108.82,
-          "role": "body",
-          "text": "and recorder-equipped B95, B90, B86, underbench B86U, B80, and B45—"
-        },
-        {
-          "start": 109.04,
-          "end": 123.56,
-          "role": "body",
-          "text": "where E90/B90 denote minus 90°C and E80/B80 denote minus 80°C on large 714- and 812-liter models."
-        },
-        {
-          "start": 123.78,
-          "end": 140.18,
-          "role": "body",
-          "text": "Ultra-low freezing below minus 86°C prevents the sharp ice crystals formed at minus 20°C from rupturing cell membranes, locking water into smooth glass to preserve DNA, viruses, vaccines,"
-        },
-        {
-          "start": 140.4,
-          "end": 142.72,
-          "role": "body",
-          "text": "and cells for years."
-        },
-        {
-          "start": 142.94,
-          "end": 154.9,
-          "role": "body",
-          "text": "All smart lines include CFC-free refrigerants, automatic vacuum breakers, filter-free condensers, 7-inch Smart-Lab touchscreens, smart app monitoring,"
-        },
-        {
-          "start": 155.12,
-          "end": 159.68,
-          "role": "body",
-          "text": "and CE, GD, or medical UL certifications."
-        },
-        {
-          "start": 160.4,
-          "end": 172.71,
+          "start": 8.25,
+          "end": 26.08,
           "role": "section",
-          "text": "Our Refrigerators divide into laboratory, blood bank, reagent/pharma, and vaccine lines: 150, 280, 600,"
+          "text": "First is DuoFreez™ (-95 to -65°C Smart Multiuse ULT Freezers) with an Independent Dual Backup System: two parallel inverter compressors hold minus 95°C normally,"
         },
         {
-          "start": 173.01,
-          "end": 181.19,
+          "start": 26.38,
+          "end": 35.04,
           "role": "body",
-          "text": "and 1,300 liter Smart Lab Refrigerators uniquely supporting 0 to 10°C;"
+          "text": "and if one fails, the second runs independently at minus 80°C to safeguard valuable samples."
         },
         {
-          "start": 181.41,
-          "end": 192.84,
+          "start": 35.26,
+          "end": 50.65,
           "role": "body",
-          "text": "2 to 10°C Blood Bank Refrigerators with dual-mainboard redundancy, 7-day circular chart recorders, and 100-percent drawer shelves;"
+          "text": "Alongside it sits UniFreez™ (-86 to -65°C), replacing traditional cascade series compressors with a high-efficiency single VSD inverter compressor, special mixed refrigerant,"
         },
         {
-          "start": 193.06,
-          "end": 208.9,
+          "start": 50.87,
+          "end": 53.44,
           "role": "body",
-          "text": "compact 105- and 295-liter Reagent and Pharma Refrigerators with dual-mainboard safety; and 150- to 1,300-liter Vaccine and Pharmaceutical Refrigerators—"
+          "text": "and filter-free operation."
         },
         {
-          "start": 209.47,
-          "end": 217.07,
+          "start": 54.16,
+          "end": 67.38,
+          "role": "section",
+          "text": "Second are general-purpose -45 to -15°C safety ULT freezers, benchtop personal 25-liter and 82-liter vaccine freezers,"
+        },
+        {
+          "start": 67.68,
+          "end": 85.08,
+          "role": "body",
+          "text": "and -35 to -15°C Bio Freezers in 330, 420, and 600 liters featuring triple door systems, Digital Fuzzy control, eco-friendly R-404A refrigerant,"
+        },
+        {
+          "start": 85.3,
+          "end": 94.18,
+          "role": "body",
+          "text": "and fast-freezing functions across models WLF-320, WLF-420, and WLF-620."
+        },
+        {
+          "start": 94.4,
+          "end": 108.85,
+          "role": "body",
+          "text": "ULT model codes begin with Fre400, Fre500, Fre700, and Fre800 across 393, 503, 714,"
+        },
+        {
+          "start": 109.07,
+          "end": 124.98,
+          "role": "body",
+          "text": "and 812 liters, followed by energy-efficient E95, E90, E86, E80 or recorder-equipped B95, B90, B86, B80, B45, and underbench B86U—"
+        },
+        {
+          "start": 125.2,
+          "end": 140.56,
+          "role": "body",
+          "text": "where E90 and B90 specify minus 90°C and E80 and B80 specify minus 80°C on large 714- and 812-liter units."
+        },
+        {
+          "start": 140.78,
+          "end": 154.05,
+          "role": "body",
+          "text": "Because water slowly forms cell-damaging ice crystals at minus 20°C but vitrifies smoothly below minus 86°C, DNA, viruses, vaccines,"
+        },
+        {
+          "start": 154.27,
+          "end": 157.68,
+          "role": "body",
+          "text": "and cells remain intact for years."
+        },
+        {
+          "start": 157.9,
+          "end": 171.72,
+          "role": "body",
+          "text": "All smart lines include CFC-free refrigerants, automatic vacuum breakers, filter-free condensers, 7-inch Smart-Lab full-touch screens, app remote monitoring, plus CE, GD,"
+        },
+        {
+          "start": 171.94,
+          "end": 174.94,
+          "role": "body",
+          "text": "and medical UL certifications."
+        },
+        {
+          "start": 175.16,
+          "end": 184.14,
+          "role": "body",
+          "text": "Daihan Scientific Refrigerators divide into four model groups: 150, 280, 600,"
+        },
+        {
+          "start": 184.36,
+          "end": 195.66,
+          "role": "body",
+          "text": "and 1,300 liter Multi-Purpose Lab Refrigerators uniquely supporting 0 to 10°C control and Dual Eva-Defrost Analogy;"
+        },
+        {
+          "start": 195.88,
+          "end": 208.12,
+          "role": "body",
+          "text": "2 to 10°C top-safety Blood Bank Refrigerators with dual-mainboard redundancy, 7-day circular chart recorders, and 100-percent drawer shelves;"
+        },
+        {
+          "start": 208.34,
+          "end": 221.09,
+          "role": "body",
+          "text": "budget-friendly 105- and 295-liter Reagent and Pharma Refrigerators combining dual mainboards, LED PID control, and wire shelves;"
+        },
+        {
+          "start": 221.31,
+          "end": 231.2,
+          "role": "body",
+          "text": "and premium 150- to 1,300-liter Vaccine and Pharmaceutical Refrigerators mixing standard and drawer shelves."
+        },
+        {
+          "start": 231.77,
+          "end": 252.17,
           "role": "closing",
-          "text": "all featuring Smart-Lab™ eco-friendly precision refrigeration and Dual Evaporator natural defrost."
+          "text": "All feature Smart-Lab™ Eco-Friendly Precision Refrigeration and Dual Eva-Defrost, using common 'Ref' codes followed by volume and 'L' for Lab (Ref150L), 'B' for Blood (Ref150B), or 'P' for Pharma and Vaccine (Ref100P)."
         }
       ]
     },
@@ -3893,187 +4091,235 @@
       "name": "Balances & Scales",
       "description": "Kern® & DAIHAN® Analytical, Precision, Counting & Moisture",
       "sortOrder": 13,
-      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=33",
-      "audioEnUrl": "/group-audio/voice-a-balances-scales_en_us.mp3?v=33",
-      "audioEnInUrl": "/group-audio/voice-a-balances-scales_en_in.mp3?v=33",
+      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=34",
+      "audioEnUrl": "/group-audio/voice-a-balances-scales_en_us.mp3?v=34",
+      "audioEnInUrl": "/group-audio/voice-a-balances-scales_en_in.mp3?v=34",
       "krCues": [
         {
           "start": 0.0,
-          "end": 8.14,
+          "end": 7.85,
           "role": "hook",
-          "text": "전자저울 선정에서 가장 먼저 보셔야 할 원리는 '최소표시(Readability [d])'와 '계량 센서 메커니즘'입니다."
+          "text": "전자저울 선정에서 가장 먼저 살펴볼 원리는 '최소표시Readability, 기호 [d])'와 '계량 센서 메커니즘'입니다."
         },
         {
-          "start": 8.59,
-          "end": 25.15,
+          "start": 8.3,
+          "end": 24.86,
           "role": "hook",
           "text": "0.01mg~0.1mg 초정밀 분석천평은 미세 전류를 이용하는 전자기력 보상(EMF) 또는 독일 Kern의 일체형 알루미늄 블록 Single-Cell 기술을 쓰며, 1mg~10mg 연속 내구성 현장에는 음차식(Tuning Fork),"
         },
         {
-          "start": 25.6,
-          "end": 32.51,
+          "start": 25.31,
+          "end": 32.22,
           "role": "hook",
-          "text": "그리고 일반·대용량 저울에는 경제적인 스트레인 게이지(Strain Gauge)를 적용합니다."
+          "text": "그리고 일반 대용량 저울에는 경제적인 스트레인 게이지(Strain Gauge)를 적용합니다."
         },
         {
-          "start": 33.31,
-          "end": 43.41,
+          "start": 33.02,
+          "end": 43.63,
           "role": "emphasis",
-          "text": "또한 온도 변화(2도 이상)나 시간 주기로 내장 분동이 스스로 보정해 주는 Auto Int-CAL과 외부 분동 보정 Ext-CAL 구분이 핵심입니다."
+          "text": "또한 온도 변화(2도 이상)나 시간 주기로 내장 분동이 스스로 보정해 주는 Auto Internal CAL과 외부 분동 보정 External-CAL 구분이 핵심입니다."
         },
         {
-          "start": 44.06,
-          "end": 48.05,
+          "start": 44.28,
+          "end": 48.26,
           "role": "body",
           "text": "이 그룹은 브랜드별 두 개 중위 그룹으로 나뉩니다."
         },
         {
-          "start": 48.7,
-          "end": 51.77,
+          "start": 48.91,
+          "end": 52.39,
           "role": "section",
-          "text": "첫째, 독일 Kern® 라인업입니다."
+          "text": "첫째, 독일제품 Kern® 라인업입니다."
         },
         {
-          "start": 52.05,
-          "end": 79.65,
+          "start": 52.67,
+          "end": 80.56,
           "role": "body",
-          "text": "US FDA 21 CFR Part 11 및 OLED를 지원하는 0.01mg·0.1mg 프리미엄 ABP 및 ABT, 보급형 콤팩트 ADB/ADJ와 320g 메탈 ACS/ACJ, 1.2m 분리형 흄후드 전용 PCD, 초경량 PCB, 4시간 자동교정 EWJ, 음차식 PNS/PNJ, 24kg 대용량 572, 65kg 카운팅 CKE, 포켓 TGC/CM, 400W 할로겐 수분측정기 DAB,"
+          "text": "US FDA 21 CFR Part 11 및 OLED를 지원하는 0.01mg/0.1mg 프리미엄 ABP 및 ABT, 보급형 콤팩트 ADB/ADJ와 320g 메탈 ACS/ACJ, 1.2m 분리형 흄후드 전용 PCD, 초경량 PCB, 4시간 자동교정 EWJ, 음차식 PNS/PNJ, 24kg 대용량 572, 65kg 카운팅 CKE, 포켓 TGC/CM, 400W 할로겐 수분측정기 DAB,"
         },
         {
-          "start": 79.85,
-          "end": 87.84,
+          "start": 80.76,
+          "end": 88.75,
           "role": "body",
           "text": "그리고 IP67 HACCP 방수 FOB.NL 및 ISO 13485 의료용 체중계 MBC·MPD까지 망라합니다."
         },
         {
-          "start": 88.49,
-          "end": 91.85,
+          "start": 89.4,
+          "end": 92.45,
           "role": "section",
-          "text": "둘째, 국산 DAIHAN® 라인업입니다."
+          "text": "둘째, DAIHAN® 라인업입니다."
         },
         {
-          "start": 92.13,
-          "end": 116.73,
+          "start": 92.73,
+          "end": 115.27,
           "role": "body",
-          "text": "제조사 교정성적서와 Traceability를 기본 제공하는, 0.1mg WBA-220/220A, 1mg WBA-320/620/620A, 0.01g WBA-3200/6200, 실속형 BALD·BA·BAS·BAP, 최대 150kg 벤치·플랫폼 Bah32P/60P·BAB60/150, 이동식 의자 체중계 BAC-M501,"
+          "text": "제조사 교정성적서와 Traceability를 기본 제공하는, 0.1mg WBA-220/220A, 1mg WBA-320/620/620A, 0.01g WBA-3200/6200, 실속형 BALD·BA·BAS·BAP, 최대 150kg 벤치 및 플랫폼 Bah32P/60P, BAB60/150, 이동식 의자 체중계 BAC-M501,"
         },
         {
-          "start": 117.28,
-          "end": 125.82,
+          "start": 115.82,
+          "end": 124.36,
           "role": "closing",
-          "text": "그리고 독일 HBM 센서와 5인치 터치 실시간 건조 곡선을 갖춘 수분측정기 BAL-110M으로 완벽히 구성됩니다."
+          "text": "그리고 독일 HBM 센서와 5인치 터치 실시간 건조곡선을 갖춘 수분측정기 BAL-110M으로 완벽히 구성됩니다."
         }
       ],
       "enCues": [
         {
           "start": 0.0,
-          "end": 5.62,
+          "end": 7.51,
           "role": "hook",
-          "text": "Selecting the right weighing instrument starts with readability and sensor architecture."
+          "text": "Selecting the right electronic balance starts with readability—symbol [d]—and weighing sensor architecture."
         },
         {
-          "start": 6.12,
-          "end": 17.66,
+          "start": 8.01,
+          "end": 21.76,
           "role": "hook",
-          "text": "High-precision 0.01 to 0.1 milligram analytical balances rely on Electromagnetic Force Compensation or Kern's monolithic Single-Cell technology;"
+          "text": "Ultra-precision 0.01 to 0.1 milligram analytical balances rely on Electromagnetic Force Compensation (EMF) or German Kern's monolithic aluminum Single-Cell technology;"
         },
         {
-          "start": 18.16,
-          "end": 26.99,
+          "start": 22.26,
+          "end": 32.13,
           "role": "hook",
-          "text": "high-durability 1 to 10 milligram bench work benefits from Tuning Fork sensors; and heavy-duty scales use rugged strain gauges."
+          "text": "continuous 1 to 10 milligram lab workflows benefit from Tuning Fork sensors; and general high-capacity scales use economical strain gauges."
         },
         {
-          "start": 27.49,
-          "end": 34.81,
+          "start": 32.63,
+          "end": 40.6,
           "role": "body",
-          "text": "Equally critical is choosing Auto Internal Calibration for temperature-fluctuating labs versus External Calibration."
+          "text": "Equally essential is distinguishing Auto Internal CAL triggered by temperature shifts or time intervals from External-CAL calibration."
         },
         {
-          "start": 35.03,
-          "end": 39.18,
+          "start": 40.82,
+          "end": 44.66,
           "role": "body",
-          "text": "Our lineup is organized into two brand-based middle groups."
+          "text": "This group divides into two brand-based middle groups."
         },
         {
-          "start": 39.9,
-          "end": 76.72,
+          "start": 45.38,
+          "end": 59.44,
           "role": "section",
-          "text": "First, German-engineered Kern balances span 0.01-milligram Single-Cell flagship ABP and ABT with US FDA 21 CFR Part 11 support, compact ADB and ADJ, metal-housing ACS and ACJ up to 320 grams, 1.2-meter remote-display PCD for fume hoods, portable PCB, tuning-fork PNS and PNJ, 24-kilogram 572, 65-kilogram counting CKE, 400-watt quartz moisture analyzer DAB,"
+          "text": "First is the German-engineered Kern® lineup: 0.01 and 0.1 milligram flagship ABP and ABT supporting US FDA 21 CFR Part 11 and OLED displays;"
         },
         {
-          "start": 77.02,
-          "end": 81.03,
+          "start": 59.74,
+          "end": 74.31,
           "role": "body",
-          "text": "and ISO 13485 medical scales."
+          "text": "compact ADB and ADJ; rugged 320-gram metal-housing ACS and ACJ; 1.2-meter remote-display PCD for fume hoods; lightweight PCB; 4-hour auto-calibrating EWJ;"
         },
         {
-          "start": 81.75,
-          "end": 113.81,
+          "start": 74.53,
+          "end": 88.21,
+          "role": "body",
+          "text": "tuning-fork PNS and PNJ; 24-kilogram 572; 65-kilogram counting CKE; pocket TGC and CM; 400-watt halogen moisture analyzer DAB;"
+        },
+        {
+          "start": 88.43,
+          "end": 97.74,
+          "role": "body",
+          "text": "plus IP67 HACCP waterproof FOB.NL and ISO 13485 medical scales MBC and MPD."
+        },
+        {
+          "start": 98.46,
+          "end": 115.48,
           "role": "section",
-          "text": "Second, DAIHAN balances and scales deliver outstanding local value backed by calibration certificates and traceability: 0.1-milligram WBA-220 and Auto-CAL WBA-220A, 1-milligram WBA-320 and 620 series, economical BALD and BA models, 100-hour battery bench scales Bah32P and Bah60P, 150-kilogram BAB platform scales, mobile chair scale BAC-M501,"
+          "text": "Second is the DAIHAN® lineup, shipping standard with manufacturer calibration certificates and traceability: 0.1-milligram WBA-220 and WBA-220A, 1-milligram WBA-320, WBA-620,"
         },
         {
-          "start": 114.46,
-          "end": 122.43,
+          "start": 115.78,
+          "end": 126.19,
+          "role": "body",
+          "text": "and WBA-620A, 0.01-gram WBA-3200 and WBA-6200, economical BALD, BA, BAS,"
+        },
+        {
+          "start": 126.41,
+          "end": 140.33,
+          "role": "body",
+          "text": "and BAP models, 150-kilogram-class bench and platform scales Bah32P, Bah60P, BAB60, and BAB150, mobile patient chair scale BAC-M501,"
+        },
+        {
+          "start": 140.9,
+          "end": 150.65,
           "role": "closing",
-          "text": "and the 5-inch touchscreen halogen moisture analyzer BAL-110M featuring a German HBM load sensor."
+          "text": "and the BAL-110M halogen moisture analyzer featuring a German HBM load sensor and 5-inch touchscreen with real-time drying curves."
         }
       ],
       "enInCues": [
         {
           "start": 0.0,
-          "end": 6.74,
+          "end": 8.47,
           "role": "hook",
-          "text": "Selecting the right weighing instrument starts with readability and sensor architecture."
+          "text": "Selecting the right electronic balance starts with readability—symbol [d]—and weighing sensor architecture."
         },
         {
-          "start": 7.24,
-          "end": 19.68,
+          "start": 8.97,
+          "end": 23.68,
           "role": "hook",
-          "text": "High-precision 0.01 to 0.1 milligram analytical balances rely on Electromagnetic Force Compensation or Kern's monolithic Single-Cell technology;"
+          "text": "Ultra-precision 0.01 to 0.1 milligram analytical balances rely on Electromagnetic Force Compensation (EMF) or German Kern's monolithic aluminum Single-Cell technology;"
         },
         {
-          "start": 20.18,
-          "end": 30.16,
+          "start": 24.18,
+          "end": 35.18,
           "role": "hook",
-          "text": "high-durability 1 to 10 milligram bench work benefits from Tuning Fork sensors; and heavy-duty scales use rugged strain gauges."
+          "text": "continuous 1 to 10 milligram lab workflows benefit from Tuning Fork sensors; and general high-capacity scales use economical strain gauges."
         },
         {
-          "start": 30.66,
-          "end": 39.16,
+          "start": 35.68,
+          "end": 45.2,
           "role": "body",
-          "text": "Equally critical is choosing Auto Internal Calibration for temperature-fluctuating labs versus External Calibration."
+          "text": "Equally essential is distinguishing Auto Internal CAL triggered by temperature shifts or time intervals from External-CAL calibration."
         },
         {
-          "start": 39.38,
-          "end": 44.1,
+          "start": 45.42,
+          "end": 49.62,
           "role": "body",
-          "text": "Our lineup is organized into two brand-based middle groups."
+          "text": "This group divides into two brand-based middle groups."
         },
         {
-          "start": 44.82,
-          "end": 84.28,
+          "start": 50.34,
+          "end": 65.87,
           "role": "section",
-          "text": "First, German-engineered Kern balances span 0.01-milligram Single-Cell flagship ABP and ABT with US FDA 21 CFR Part 11 support, compact ADB and ADJ, metal-housing ACS and ACJ up to 320 grams, 1.2-meter remote-display PCD for fume hoods, portable PCB, tuning-fork PNS and PNJ, 24-kilogram 572, 65-kilogram counting CKE, 400-watt quartz moisture analyzer DAB,"
+          "text": "First is the German-engineered Kern® lineup: 0.01 and 0.1 milligram flagship ABP and ABT supporting US FDA 21 CFR Part 11 and OLED displays;"
         },
         {
-          "start": 84.58,
-          "end": 89.07,
+          "start": 66.17,
+          "end": 82.25,
           "role": "body",
-          "text": "and ISO 13485 medical scales."
+          "text": "compact ADB and ADJ; rugged 320-gram metal-housing ACS and ACJ; 1.2-meter remote-display PCD for fume hoods; lightweight PCB; 4-hour auto-calibrating EWJ;"
         },
         {
-          "start": 89.79,
-          "end": 125.31,
+          "start": 82.47,
+          "end": 96.75,
+          "role": "body",
+          "text": "tuning-fork PNS and PNJ; 24-kilogram 572; 65-kilogram counting CKE; pocket TGC and CM; 400-watt halogen moisture analyzer DAB;"
+        },
+        {
+          "start": 96.97,
+          "end": 107.27,
+          "role": "body",
+          "text": "plus IP67 HACCP waterproof FOB.NL and ISO 13485 medical scales MBC and MPD."
+        },
+        {
+          "start": 107.99,
+          "end": 125.77,
           "role": "section",
-          "text": "Second, DAIHAN balances and scales deliver outstanding local value backed by calibration certificates and traceability: 0.1-milligram WBA-220 and Auto-CAL WBA-220A, 1-milligram WBA-320 and 620 series, economical BALD and BA models, 100-hour battery bench scales Bah32P and Bah60P, 150-kilogram BAB platform scales, mobile chair scale BAC-M501,"
+          "text": "Second is the DAIHAN® lineup, shipping standard with manufacturer calibration certificates and traceability: 0.1-milligram WBA-220 and WBA-220A, 1-milligram WBA-320, WBA-620,"
         },
         {
-          "start": 125.96,
-          "end": 135.37,
+          "start": 126.07,
+          "end": 136.49,
+          "role": "body",
+          "text": "and WBA-620A, 0.01-gram WBA-3200 and WBA-6200, economical BALD, BA, BAS,"
+        },
+        {
+          "start": 136.71,
+          "end": 153.41,
+          "role": "body",
+          "text": "and BAP models, 150-kilogram-class bench and platform scales Bah32P, Bah60P, BAB60, and BAB150, mobile patient chair scale BAC-M501,"
+        },
+        {
+          "start": 153.98,
+          "end": 165.79,
           "role": "closing",
-          "text": "and the 5-inch touchscreen halogen moisture analyzer BAL-110M featuring a German HBM load sensor."
+          "text": "and the BAL-110M halogen moisture analyzer featuring a German HBM load sensor and 5-inch touchscreen with real-time drying curves."
         }
       ]
     }

@@ -4091,73 +4091,103 @@
       "name": "Balances & Scales",
       "description": "Kern® & DAIHAN® Analytical, Precision, Counting & Moisture",
       "sortOrder": 13,
-      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=35",
+      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=36",
       "audioEnUrl": "/group-audio/voice-a-balances-scales_en_us.mp3?v=35",
       "audioEnInUrl": "/group-audio/voice-a-balances-scales_en_in.mp3?v=35",
       "krCues": [
         {
           "start": 0.0,
-          "end": 7.85,
+          "end": 7.87,
           "role": "hook",
           "text": "전자저울 선정에서 가장 먼저 살펴볼 원리는 '최소표시Readability, 기호 [d])'와 '계량 센서 메커니즘'입니다."
         },
         {
-          "start": 8.3,
-          "end": 24.86,
+          "start": 8.32,
+          "end": 24.33,
           "role": "hook",
           "text": "0.01mg~0.1mg 초정밀 분석천평은 미세 전류를 이용하는 전자기력 보상(EMF) 또는 독일 Kern의 일체형 알루미늄 블록 Single-Cell 기술을 쓰며, 1mg~10mg 연속 내구성 현장에는 음차식(Tuning Fork),"
         },
         {
-          "start": 25.31,
-          "end": 32.22,
+          "start": 24.78,
+          "end": 30.4,
           "role": "hook",
           "text": "그리고 일반 대용량 저울에는 경제적인 스트레인 게이지(Strain Gauge)를 적용합니다."
         },
         {
-          "start": 33.02,
-          "end": 43.63,
+          "start": 31.2,
+          "end": 40.92,
           "role": "emphasis",
           "text": "또한 온도 변화(2도 이상)나 시간 주기로 내장 분동이 스스로 보정해 주는 Auto Internal CAL과 외부 분동 보정 External-CAL 구분이 핵심입니다."
         },
         {
-          "start": 44.28,
-          "end": 48.26,
+          "start": 41.57,
+          "end": 45.55,
           "role": "body",
           "text": "이 그룹은 브랜드별 두 개 중위 그룹으로 나뉩니다."
         },
         {
-          "start": 48.91,
-          "end": 52.39,
+          "start": 46.2,
+          "end": 49.68,
           "role": "section",
           "text": "첫째, 독일제품 Kern® 라인업입니다."
         },
         {
-          "start": 52.67,
-          "end": 86.27,
+          "start": 49.96,
+          "end": 58.43,
           "role": "body",
-          "text": "‘US FDA 21 CFR Part 11’ 및 ‘OLED를 지원하는 0.01mg/0.1mg 프리미엄 ABP 및 ABT’, ‘보급형 콤팩트 ADB/ADJ’와 ‘320g 메탈 ACS/ACJ’, ‘1.2m 분리형 흄후드 전용 PCD’, ‘초경량 PCB’, ‘4시간 자동교정 EWJ’, ‘음차식 PNS/PNJ’, ‘원더웨잉 EMB’, ‘비중측정 EMB.V’, ‘헤비듀티 12kg, 20kg, 24kg’, ‘대용량 36, 65kg 카운팅 CKE’, ‘포켓형 TGC/CM’, ‘400W 할로겐 수분측정기 DAB,"
+          "text": "‘US FDA 21 CFR Part 11’ 및 ‘OLED를 지원하는 0.01mg/0.1mg 프리미엄 ABP 및 ABT’,"
         },
         {
-          "start": 86.47,
-          "end": 97.1,
+          "start": 58.63,
+          "end": 63.94,
+          "role": "body",
+          "text": "‘보급형 콤팩트 ADB/ADJ’와 ‘320g 메탈 ACS/ACJ’,"
+        },
+        {
+          "start": 64.14,
+          "end": 68.74,
+          "role": "body",
+          "text": "‘1.2m 분리형 흄후드 전용 PCD’, ‘초경량 PCB’,"
+        },
+        {
+          "start": 68.94,
+          "end": 76.17,
+          "role": "body",
+          "text": "‘4시간 자동교정 EWJ’, ‘음차식 PNS/PNJ’, ‘원더웨잉 EMB’, ‘비중측정 EMB.V’,"
+        },
+        {
+          "start": 76.37,
+          "end": 87.05,
+          "role": "body",
+          "text": "‘헤비듀티 12kg, 20kg, 24kg’, ‘대용량 36, 65kg 카운팅 CKE’, ‘포켓형 TGC/CM’, ‘400W 할로겐 수분측정기 DAB’,"
+        },
+        {
+          "start": 87.25,
+          "end": 99.03,
           "role": "body",
           "text": "그리고 ‘IP67 HACCP 방수’, ‘소형애완동물용 FOB.NL과 EOB’ 및 키친용, 신생아체중계용, ‘ISO 13485 의료용체중계 MBC·MPD’까지 망라합니다."
         },
         {
-          "start": 97.75,
-          "end": 100.8,
+          "start": 99.68,
+          "end": 102.73,
           "role": "section",
           "text": "둘째, DAIHAN® 라인업입니다."
         },
         {
-          "start": 101.08,
-          "end": 123.55,
+          "start": 103.01,
+          "end": 116.88,
           "role": "body",
-          "text": "제조사 교정성적서와 Traceability를 기본 제공하는, 0.1mg WBA-220/220A, 1mg WBA-320/620/620A, 0.01g WBA-3200/6200, 실속형 BALD·BA·BAS·BAP, 최대 150kg 벤치 및 플랫폼 Bah32P/60P, BAB60/150, 이동식 의자체중계 BAC-M501,"
+          "text": "제조사 교정성적서와 Traceability를 기본 제공하는, 0.1mg WBA-220/220A, 1mg WBA-320/620/620A, 0.01g WBA-3200/6200,"
         },
         {
-          "start": 124.1,
-          "end": 132.64,
+          "start": 117.08,
+          "end": 127.38,
+          "role": "body",
+          "text": "실속형 BALD·BA·BAS·BAP, 최대 150kg 벤치 및 플랫폼 Bah32P/60P, BAB60/150, 이동식 의자체중계 BAC-M501,"
+        },
+        {
+          "start": 127.93,
+          "end": 136.74,
           "role": "closing",
           "text": "그리고 독일 HBM 센서와 5인치터치 실시간 건조곡선을 갖춘 수분측정기 BAL-110M으로 완벽히 구성됩니다."
         }

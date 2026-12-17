@@ -2916,8 +2916,8 @@
       "description": "HB Dry Bath Blocks, Flask/Reaction Mantles & WHM",
       "sortOrder": 9,
       "audioKrUrl": "/group-audio/voice-a-blocks-mantles_kr.mp3?v=34",
-      "audioEnUrl": "/group-audio/voice-a-blocks-mantles_en_us.mp3?v=34",
-      "audioEnInUrl": "/group-audio/voice-a-blocks-mantles_en_in.mp3?v=34",
+      "audioEnUrl": "/group-audio/voice-a-blocks-mantles_en_us.mp3?v=37",
+      "audioEnInUrl": "/group-audio/voice-a-blocks-mantles_en_in.mp3?v=37",
       "krCues": [
         {
           "start": 0.0,
@@ -3061,67 +3061,67 @@
         },
         {
           "start": 59.17,
-          "end": 68.96,
+          "end": 68.36,
           "role": "body",
           "text": "HB-M24 combining heating and 200 to 1,500 rpm high-speed orbital mixing with tool-free magnetic block swapping;"
         },
         {
-          "start": 69.18,
-          "end": 74.82,
+          "start": 68.58,
+          "end": 74.22,
           "role": "body",
           "text": "all-in-one HB-MR24 delivering heating, mixing, and cooling together;"
         },
         {
-          "start": 75.04,
-          "end": 86.25,
+          "start": 74.44,
+          "end": 85.65,
           "role": "body",
           "text": "and 48-well HB-R48 combining Peltier cooling and heating from minus 5 to 95°C at plus or minus 0.1°C accuracy."
         },
         {
-          "start": 86.97,
-          "end": 97.1,
+          "start": 86.37,
+          "end": 96.5,
           "role": "section",
           "text": "Second are Heating Mantles, organized by vessel type into beaker, round-bottom flask, reaction vessel, and 3- and 6-place multi-mantles."
         },
         {
-          "start": 97.4,
-          "end": 118.2,
+          "start": 96.8,
+          "end": 117.0,
           "role": "body",
           "text": "Beaker mantles offer basic or 50 to 1,200 rpm magnetic-stirring options up to 450°C with K-type sensors, Ni-Cr coils, external temperature controllers, 100 to 5,000 milliliter and 100 to 10,000 milliliter capacities, plus fabric-housed variants."
         },
         {
-          "start": 118.42,
-          "end": 141.39,
+          "start": 117.22,
+          "end": 140.38,
           "role": "body",
           "text": "Round-bottom flask mantles cover basic or magnetic-stirring models with built-in controllers, offering standard 450°C models (50 ml to 20 L and 50 ml to 100 L) alongside high-temperature 650°C models (100 ml to 10 L) and basic or top-cover fabric-housed designs."
         },
         {
-          "start": 141.61,
-          "end": 157.09,
+          "start": 140.6,
+          "end": 156.35,
           "role": "body",
           "text": "Reaction-vessel mantles support up to 450°C with basic and magnetic-stirring options across both built-in and external controllers: 50 ml to 20 L models, 100 ml to 20 L built-in controller models,"
         },
         {
-          "start": 157.31,
-          "end": 162.3,
+          "start": 156.57,
+          "end": 161.73,
           "role": "body",
           "text": "and 100 ml to 100 L basic and bottom-outlet models."
         },
         {
-          "start": 162.52,
-          "end": 170.47,
+          "start": 161.95,
+          "end": 169.89,
           "role": "body",
           "text": "Three- and six-place multi-mantles accommodate 250 to 1,000 milliliter DURAN, GLASCO, PYREX,"
         },
         {
-          "start": 170.69,
-          "end": 176.69,
+          "start": 170.11,
+          "end": 177.98,
           "role": "body",
           "text": "and other round-bottom flasks for repetitive Kjeldahl and Soxhlet extraction, reflux,"
         },
         {
-          "start": 177.26,
-          "end": 185.75,
+          "start": 178.55,
+          "end": 187.05,
           "role": "closing",
           "text": "and distillation, paired with optional analog controllers or digital controllers with direct K-type in-liquid temperature sensing."
         }
@@ -3201,37 +3201,37 @@
         },
         {
           "start": 134.82,
-          "end": 161.53,
+          "end": 161.34,
           "role": "body",
           "text": "Round-bottom flask mantles cover basic or magnetic-stirring models with built-in controllers, offering standard 450°C models (50 ml to 20 L and 50 ml to 100 L) alongside high-temperature 650°C models (100 ml to 10 L) and basic or top-cover fabric-housed designs."
         },
         {
-          "start": 161.75,
-          "end": 180.23,
+          "start": 161.56,
+          "end": 179.77,
           "role": "body",
           "text": "Reaction-vessel mantles support up to 450°C with basic and magnetic-stirring options across both built-in and external controllers: 50 ml to 20 L models, 100 ml to 20 L built-in controller models,"
         },
         {
-          "start": 180.45,
-          "end": 187.02,
+          "start": 179.99,
+          "end": 186.4,
           "role": "body",
           "text": "and 100 ml to 100 L basic and bottom-outlet models."
         },
         {
-          "start": 187.24,
-          "end": 196.27,
+          "start": 186.62,
+          "end": 195.64,
           "role": "body",
           "text": "Three- and six-place multi-mantles accommodate 250 to 1,000 milliliter DURAN, GLASCO, PYREX,"
         },
         {
-          "start": 196.49,
-          "end": 203.38,
+          "start": 195.86,
+          "end": 204.34,
           "role": "body",
           "text": "and other round-bottom flasks for repetitive Kjeldahl and Soxhlet extraction, reflux,"
         },
         {
-          "start": 203.95,
-          "end": 214.0,
+          "start": 204.91,
+          "end": 214.96,
           "role": "closing",
           "text": "and distillation, paired with optional analog controllers or digital controllers with direct K-type in-liquid temperature sensing."
         }
@@ -3242,9 +3242,9 @@
       "name": "Rotary Vacuum Evaporators",
       "description": "Premium EVA02/05 & Large-Scale WEV-1001 to WEV-1050",
       "sortOrder": 10,
-      "audioKrUrl": "/group-audio/voice-a-evaporators_kr.mp3?v=34",
-      "audioEnUrl": "/group-audio/voice-a-evaporators_en_us.mp3?v=34",
-      "audioEnInUrl": "/group-audio/voice-a-evaporators_en_in.mp3?v=34",
+      "audioKrUrl": "/group-audio/voice-a-evaporators_kr.mp3?v=37",
+      "audioEnUrl": "/group-audio/voice-a-evaporators_en_us.mp3?v=37",
+      "audioEnInUrl": "/group-audio/voice-a-evaporators_en_in.mp3?v=37",
       "krCues": [
         {
           "start": 0.0,
@@ -3266,57 +3266,57 @@
         },
         {
           "start": 44.29,
-          "end": 58.47,
+          "end": 58.66,
           "role": "section",
           "text": "첫번째, 프리미엄 회전 진공 농축기(Rotary Vacuum Evaporator) 제품은 회전속도 10~300rpm, 0.1~2리터 플라스크 용도의 버티컬타입, 최대온도범위 200도의 프리미엄 EVA시리즈가 있다."
         },
         {
-          "start": 58.75,
-          "end": 77.76,
+          "start": 58.94,
+          "end": 77.97,
           "role": "body",
           "text": "진공 펌프 및 순환 냉각기와 함께 시계방향 또는 반시계 방향 자동 역회전 기능, 10단계, 사용자 안전과 편의를 위한 디지털 컨트롤러, 1,600㎠의 높은 냉각 표면에 정전 시 시료를 보호하기 위해 플라스크가 자동으로 위로 올라가는 195mm 전동 오토 리프팅 기능을 탑재했습니다."
         },
         {
-          "start": 77.96,
-          "end": 98.36,
+          "start": 78.17,
+          "end": 98.72,
           "role": "body",
           "text": "세부모델은 로터리 증발농축기 본체에 끼우는 유리 목(Joint) 부분의 지역별 표준 규격 지름과 길이에 따라 나누는 EVA02-D29, EVA02-A24 모델로 바이어가 사용 중인 로터리 증발농축기의 증기 도입관(Vapor Duct) 규격이 29/32인지 24/40인지 반드시 먼저 확인하면 오발주를 막을 수 있습니다."
         },
         {
-          "start": 98.56,
-          "end": 104.61,
+          "start": 98.92,
+          "end": 105.11,
           "role": "body",
           "text": "추가로 3~5리터 대용량 플라스크용도 EVA05-D29로 구성되어 있습니다."
         },
         {
-          "start": 105.26,
-          "end": 121.65,
+          "start": 105.76,
+          "end": 122.2,
           "role": "section",
           "text": "두번째, 회전식 증발 농축기(Digital Rotary Evaporator) 제품은10~180rpm, 0.5~2리터 규격 제품과 20~130rpm, 대용량 5·10·20 Lit 제품 및 20~110rpm, 50 Lit 제품이 있습니다."
         },
         {
-          "start": 121.93,
-          "end": 136.23,
+          "start": 122.48,
+          "end": 135.92,
           "role": "body",
           "text": "표준 및 파일럿 대용량 WEV 시리즈로 구성된 회전식 증발 농축기(Digital Rotary Evaporator)는 가성비 우수한 0.5~2리터 규격으로 수직형 WEV-1001V와 대각선형 WEV-1001L이 있고,"
         },
         {
-          "start": 136.43,
-          "end": 140.8,
+          "start": 136.12,
+          "end": 140.49,
           "role": "body",
           "text": "PID 제어방식으로 정확한 온도 조절이 가능합니다."
         },
         {
-          "start": 141.0,
-          "end": 157.75,
+          "start": 140.69,
+          "end": 157.01,
           "role": "body",
           "text": "그리고 5·10·20 및 50리터 대용량 규격 제품의 세부 모델명은 WEV-1005, WEV-1010, WEV-1020, WEV-1050으로 0.1리터 규격의 R&D용도부터 50리터 규격의 공장 파일럿까지 전 스케일을 완벽히 대응합니다."
         },
         {
-          "start": 158.3,
-          "end": 167.76,
+          "start": 157.56,
+          "end": 166.94,
           "role": "closing",
-          "text": "PTFE와 빈톤 재료를 이용한 이중 밀봉으로 높은 진공도를 보장하며 전동 리프트, 스테인리스 스틸 수조 적용으로 사용이 간편합니다."
+          "text": "PTFE와 비톤 재료를 이용한 이중 밀봉으로 높은 진공도를 보장하며 전동 리프트, 스테인리스 스틸 수조 적용으로 사용이 간편합니다."
         }
       ],
       "enCues": [
@@ -3346,43 +3346,43 @@
         },
         {
           "start": 41.59,
-          "end": 53.76,
+          "end": 53.08,
           "role": "section",
           "text": "First, our Premium Rotary Vacuum Evaporator EVA series covers 0.1 to 2 liter vertical models up to 200°C at 10 to 300 rpm."
         },
         {
-          "start": 54.06,
-          "end": 66.42,
+          "start": 53.38,
+          "end": 65.74,
           "role": "body",
           "text": "Equipped with clockwise and counterclockwise automatic reverse rotation, 10-step immersion, a digital controller for safety and convenience, a 1,600 square-centimeter condenser surface,"
         },
         {
-          "start": 66.64,
-          "end": 83.65,
+          "start": 65.96,
+          "end": 82.98,
           "role": "body",
           "text": "and a 195-millimeter motorized auto-lift that automatically elevates the flask during power failures, the 0.1 to 2 liter lineup features EVA02-D29 and EVA02-A24 classified by regional glass-joint dimensions—"
         },
         {
-          "start": 83.87,
-          "end": 95.8,
+          "start": 83.2,
+          "end": 95.13,
           "role": "body",
           "text": "confirming whether the buyer's vapor duct uses a 29/32 or 24/40 standard prevents misordering— alongside the 3 to 5 liter EVA05-D29."
         },
         {
-          "start": 96.52,
-          "end": 116.94,
+          "start": 95.85,
+          "end": 115.65,
           "role": "section",
           "text": "Second, our Digital Rotary Evaporator WEV series spans 0.5 to 2 liter units at 10 to 180 rpm (vertical WEV-1001V and diagonal WEV-1001L with precise PID control), 5-, 10-,"
         },
         {
-          "start": 117.24,
-          "end": 133.9,
+          "start": 115.95,
+          "end": 131.55,
           "role": "body",
           "text": "and 20-liter pilot units at 20 to 130 rpm, and 50-liter units at 20 to 110 rpm— covering models WEV-1005, WEV-1010, WEV-1020,"
         },
         {
-          "start": 134.47,
-          "end": 146.45,
+          "start": 132.12,
+          "end": 144.09,
           "role": "closing",
           "text": "and WEV-1050 from 0.1-liter R&D to 50-liter pilot scale, complete with double PTFE and Viton seals and motorized stainless-steel baths."
         }

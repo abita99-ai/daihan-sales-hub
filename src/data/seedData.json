@@ -4091,9 +4091,9 @@
       "name": "Balances & Scales",
       "description": "Kern® & DAIHAN® Analytical, Precision, Counting & Moisture",
       "sortOrder": 13,
-      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=34",
-      "audioEnUrl": "/group-audio/voice-a-balances-scales_en_us.mp3?v=34",
-      "audioEnInUrl": "/group-audio/voice-a-balances-scales_en_in.mp3?v=34",
+      "audioKrUrl": "/group-audio/voice-a-balances-scales_kr.mp3?v=35",
+      "audioEnUrl": "/group-audio/voice-a-balances-scales_en_us.mp3?v=35",
+      "audioEnInUrl": "/group-audio/voice-a-balances-scales_en_in.mp3?v=35",
       "krCues": [
         {
           "start": 0.0,
@@ -4133,33 +4133,33 @@
         },
         {
           "start": 52.67,
-          "end": 80.56,
+          "end": 86.27,
           "role": "body",
-          "text": "US FDA 21 CFR Part 11 및 OLED를 지원하는 0.01mg/0.1mg 프리미엄 ABP 및 ABT, 보급형 콤팩트 ADB/ADJ와 320g 메탈 ACS/ACJ, 1.2m 분리형 흄후드 전용 PCD, 초경량 PCB, 4시간 자동교정 EWJ, 음차식 PNS/PNJ, 24kg 대용량 572, 65kg 카운팅 CKE, 포켓 TGC/CM, 400W 할로겐 수분측정기 DAB,"
+          "text": "‘US FDA 21 CFR Part 11’ 및 ‘OLED를 지원하는 0.01mg/0.1mg 프리미엄 ABP 및 ABT’, ‘보급형 콤팩트 ADB/ADJ’와 ‘320g 메탈 ACS/ACJ’, ‘1.2m 분리형 흄후드 전용 PCD’, ‘초경량 PCB’, ‘4시간 자동교정 EWJ’, ‘음차식 PNS/PNJ’, ‘원더웨잉 EMB’, ‘비중측정 EMB.V’, ‘헤비듀티 12kg, 20kg, 24kg’, ‘대용량 36, 65kg 카운팅 CKE’, ‘포켓형 TGC/CM’, ‘400W 할로겐 수분측정기 DAB,"
         },
         {
-          "start": 80.76,
-          "end": 88.75,
+          "start": 86.47,
+          "end": 97.1,
           "role": "body",
-          "text": "그리고 IP67 HACCP 방수 FOB.NL 및 ISO 13485 의료용 체중계 MBC·MPD까지 망라합니다."
+          "text": "그리고 ‘IP67 HACCP 방수’, ‘소형애완동물용 FOB.NL과 EOB’ 및 키친용, 신생아체중계용, ‘ISO 13485 의료용체중계 MBC·MPD’까지 망라합니다."
         },
         {
-          "start": 89.4,
-          "end": 92.45,
+          "start": 97.75,
+          "end": 100.8,
           "role": "section",
           "text": "둘째, DAIHAN® 라인업입니다."
         },
         {
-          "start": 92.73,
-          "end": 115.27,
+          "start": 101.08,
+          "end": 123.55,
           "role": "body",
-          "text": "제조사 교정성적서와 Traceability를 기본 제공하는, 0.1mg WBA-220/220A, 1mg WBA-320/620/620A, 0.01g WBA-3200/6200, 실속형 BALD·BA·BAS·BAP, 최대 150kg 벤치 및 플랫폼 Bah32P/60P, BAB60/150, 이동식 의자 체중계 BAC-M501,"
+          "text": "제조사 교정성적서와 Traceability를 기본 제공하는, 0.1mg WBA-220/220A, 1mg WBA-320/620/620A, 0.01g WBA-3200/6200, 실속형 BALD·BA·BAS·BAP, 최대 150kg 벤치 및 플랫폼 Bah32P/60P, BAB60/150, 이동식 의자체중계 BAC-M501,"
         },
         {
-          "start": 115.82,
-          "end": 124.36,
+          "start": 124.1,
+          "end": 132.64,
           "role": "closing",
-          "text": "그리고 독일 HBM 센서와 5인치 터치 실시간 건조곡선을 갖춘 수분측정기 BAL-110M으로 완벽히 구성됩니다."
+          "text": "그리고 독일 HBM 센서와 5인치터치 실시간 건조곡선을 갖춘 수분측정기 BAL-110M으로 완벽히 구성됩니다."
         }
       ],
       "enCues": [
@@ -4207,37 +4207,43 @@
         },
         {
           "start": 74.53,
-          "end": 88.21,
+          "end": 85.69,
           "role": "body",
-          "text": "tuning-fork PNS and PNJ; 24-kilogram 572; 65-kilogram counting CKE; pocket TGC and CM; 400-watt halogen moisture analyzer DAB;"
+          "text": "tuning-fork PNS and PNJ; underfloor-weighing EMB; density-measuring EMB.V; heavy-duty 12-, 20-, and 24-kilogram balances;"
         },
         {
-          "start": 88.43,
-          "end": 97.74,
+          "start": 85.91,
+          "end": 96.59,
           "role": "body",
-          "text": "plus IP67 HACCP waterproof FOB.NL and ISO 13485 medical scales MBC and MPD."
+          "text": "high-capacity 36- and 65-kilogram counting scales CKE; pocket TGC and CM; 400-watt halogen moisture analyzer DAB;"
         },
         {
-          "start": 98.46,
-          "end": 115.48,
+          "start": 96.81,
+          "end": 110.25,
+          "role": "body",
+          "text": "plus IP67 HACCP waterproof and small-pet veterinary scales FOB.NL and EOB, kitchen and baby scales, and ISO 13485 medical scales MBC and MPD."
+        },
+        {
+          "start": 110.97,
+          "end": 127.98,
           "role": "section",
           "text": "Second is the DAIHAN® lineup, shipping standard with manufacturer calibration certificates and traceability: 0.1-milligram WBA-220 and WBA-220A, 1-milligram WBA-320, WBA-620,"
         },
         {
-          "start": 115.78,
-          "end": 126.19,
+          "start": 128.28,
+          "end": 138.7,
           "role": "body",
           "text": "and WBA-620A, 0.01-gram WBA-3200 and WBA-6200, economical BALD, BA, BAS,"
         },
         {
-          "start": 126.41,
-          "end": 140.33,
+          "start": 138.92,
+          "end": 152.84,
           "role": "body",
           "text": "and BAP models, 150-kilogram-class bench and platform scales Bah32P, Bah60P, BAB60, and BAB150, mobile patient chair scale BAC-M501,"
         },
         {
-          "start": 140.9,
-          "end": 150.65,
+          "start": 153.41,
+          "end": 163.15,
           "role": "closing",
           "text": "and the BAL-110M halogen moisture analyzer featuring a German HBM load sensor and 5-inch touchscreen with real-time drying curves."
         }
@@ -4287,37 +4293,43 @@
         },
         {
           "start": 82.47,
-          "end": 96.75,
+          "end": 93.85,
           "role": "body",
-          "text": "tuning-fork PNS and PNJ; 24-kilogram 572; 65-kilogram counting CKE; pocket TGC and CM; 400-watt halogen moisture analyzer DAB;"
+          "text": "tuning-fork PNS and PNJ; underfloor-weighing EMB; density-measuring EMB.V; heavy-duty 12-, 20-, and 24-kilogram balances;"
         },
         {
-          "start": 96.97,
-          "end": 107.27,
+          "start": 94.07,
+          "end": 105.56,
           "role": "body",
-          "text": "plus IP67 HACCP waterproof FOB.NL and ISO 13485 medical scales MBC and MPD."
+          "text": "high-capacity 36- and 65-kilogram counting scales CKE; pocket TGC and CM; 400-watt halogen moisture analyzer DAB;"
         },
         {
-          "start": 107.99,
-          "end": 125.77,
+          "start": 105.78,
+          "end": 121.07,
+          "role": "body",
+          "text": "plus IP67 HACCP waterproof and small-pet veterinary scales FOB.NL and EOB, kitchen and baby scales, and ISO 13485 medical scales MBC and MPD."
+        },
+        {
+          "start": 121.79,
+          "end": 139.58,
           "role": "section",
           "text": "Second is the DAIHAN® lineup, shipping standard with manufacturer calibration certificates and traceability: 0.1-milligram WBA-220 and WBA-220A, 1-milligram WBA-320, WBA-620,"
         },
         {
-          "start": 126.07,
-          "end": 136.49,
+          "start": 139.88,
+          "end": 150.29,
           "role": "body",
           "text": "and WBA-620A, 0.01-gram WBA-3200 and WBA-6200, economical BALD, BA, BAS,"
         },
         {
-          "start": 136.71,
-          "end": 153.41,
+          "start": 150.51,
+          "end": 167.22,
           "role": "body",
           "text": "and BAP models, 150-kilogram-class bench and platform scales Bah32P, Bah60P, BAB60, and BAB150, mobile patient chair scale BAC-M501,"
         },
         {
-          "start": 153.98,
-          "end": 165.79,
+          "start": 167.79,
+          "end": 179.59,
           "role": "closing",
           "text": "and the BAL-110M halogen moisture analyzer featuring a German HBM load sensor and 5-inch touchscreen with real-time drying curves."
         }

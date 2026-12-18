@@ -4685,9 +4685,9 @@
           "url": "/catalog-images/mid-dessica_1.jpg"
         },
         {
-          "filename": "mid-dessica_1.jpg",
+          "filename": "mid-dessica_2.jpg",
           "label": "Catalog Photo 2",
-          "url": "/catalog-images/mid-dessica_1.jpg"
+          "url": "/catalog-images/mid-dessica_2.jpg"
         }
       ]
     },
@@ -4773,11 +4773,6 @@
           "filename": "mid-coldtrap_1.jpg",
           "label": "Catalog Photo 1",
           "url": "/catalog-images/mid-coldtrap_1.jpg"
-        },
-        {
-          "filename": "mid-coldtrap_2.jpg",
-          "label": "Catalog Photo 2",
-          "url": "/catalog-images/mid-coldtrap_2.jpg"
         }
       ]
     },
@@ -5347,13 +5342,13 @@
       "images": [
         {
           "filename": "mid-hp_1.jpg",
-          "label": "HP-D165 / HP-D200 (550°C Highlight)",
-          "url": "/catalog-images/mid-hp_1.jpg?v=23"
+          "label": "HP-D165 / HP-D200 (550°C Highlight w/ Probe Stand)",
+          "url": "/catalog-images/mid-hp_1.jpg?v=24"
         },
         {
           "filename": "mid-hp_2.jpg",
-          "label": "HP-20D (380°C Digital Ceramic-Coated)",
-          "url": "/catalog-images/mid-hp_2.jpg?v=23"
+          "label": "HP-D165 (550°C Ø165mm Hi-Light Heating Zone)",
+          "url": "/catalog-images/mid-hp_2.jpg?v=24"
         }
       ]
     },
@@ -5398,14 +5393,14 @@
       ],
       "images": [
         {
-          "filename": "mid-hp_1.jpg",
-          "label": "HP-D165 / HP-D200 (550°C Highlight)",
-          "url": "/catalog-images/mid-hp_1.jpg?v=23"
+          "filename": "sub-hp-500_1.jpg",
+          "label": "HP500 (500°C Solid Ceramic Hot Plate)",
+          "url": "/catalog-images/sub-hp-500_1.jpg?v=24"
         },
         {
-          "filename": "mid-hp_2.jpg",
-          "label": "HP-20D (380°C Digital Ceramic-Coated)",
-          "url": "/catalog-images/mid-hp_2.jpg?v=23"
+          "filename": "sub-hp-500_2.jpg",
+          "label": "HP500S (500°C Full Package w/ PT100 Probe)",
+          "url": "/catalog-images/sub-hp-500_2.jpg?v=24"
         }
       ]
     },
@@ -5468,14 +5463,14 @@
       ],
       "images": [
         {
-          "filename": "mid-hp_1.jpg",
-          "label": "HP-D165 / HP-D200 (550°C Highlight)",
-          "url": "/catalog-images/mid-hp_1.jpg?v=23"
+          "filename": "sub-hp-380-large_1.jpg",
+          "label": "HP-20D / HP-30D (380°C Digital Ceramic-Coated)",
+          "url": "/catalog-images/sub-hp-380-large_1.jpg?v=24"
         },
         {
-          "filename": "mid-hp_2.jpg",
-          "label": "HP-20D (380°C Digital Ceramic-Coated)",
-          "url": "/catalog-images/mid-hp_2.jpg?v=23"
+          "filename": "sub-hp-380-large_2.jpg",
+          "label": "HPLP620R (350°C Large 310×620mm Remote)",
+          "url": "/catalog-images/sub-hp-380-large_2.jpg?v=24"
         }
       ]
     },
@@ -5552,12 +5547,12 @@
         {
           "filename": "mid-ms_1.jpg",
           "label": "MS-20D (Digital 20L Flagship)",
-          "url": "/catalog-images/mid-ms_1.jpg?v=23"
+          "url": "/catalog-images/mid-ms_1.jpg?v=24"
         },
         {
           "filename": "mid-ms_2.jpg",
           "label": "MS-20A (Analog 20L Flagship)",
-          "url": "/catalog-images/mid-ms_2.jpg?v=23"
+          "url": "/catalog-images/mid-ms_2.jpg?v=24"
         }
       ]
     },
@@ -5622,12 +5617,12 @@
         {
           "filename": "mid-msh_1.jpg",
           "label": "MSH-20D (380°C Digital Hotplate Stirrer)",
-          "url": "/catalog-images/mid-msh_1.jpg?v=23"
+          "url": "/catalog-images/mid-msh_1.jpg?v=24"
         },
         {
           "filename": "mid-msh_2.jpg",
           "label": "MSH500 (500°C Solid Ceramic)",
-          "url": "/catalog-images/mid-msh_2.jpg?v=23"
+          "url": "/catalog-images/mid-msh_2.jpg?v=24"
         }
       ]
     },
@@ -5687,13 +5682,13 @@
       "images": [
         {
           "filename": "mid-ovs-hs_1.jpg",
-          "label": "HS-D / HS-T High-Speed Overhead",
-          "url": "/catalog-images/mid-ovs-hs_1.jpg?v=23"
+          "label": "HS-T (High-Speed Remote Overhead Stirrer)",
+          "url": "/catalog-images/mid-ovs-hs_1.jpg?v=24"
         },
         {
           "filename": "mid-ovs-hs_2.jpg",
-          "label": "OVS-S05 BLDC High-Speed",
-          "url": "/catalog-images/mid-ovs-hs_2.jpg?v=23"
+          "label": "OVS-S05 (BLDC High-Speed Overhead Stirrer)",
+          "url": "/catalog-images/mid-ovs-hs_2.jpg?v=24"
         }
       ]
     },
@@ -5747,13 +5742,13 @@
       "images": [
         {
           "filename": "mid-ovs-ht_1.jpg",
-          "label": "HT-DX / HT-T High-Torque Overhead",
-          "url": "/catalog-images/mid-ovs-ht_1.jpg?v=23"
+          "label": "HT-50DX / HT-120DX (High-Torque Overhead Stirrer)",
+          "url": "/catalog-images/mid-ovs-ht_1.jpg?v=24"
         },
         {
           "filename": "mid-ovs-ht_2.jpg",
-          "label": "OVS-T16 / OVS-G30 Planetary BLDC",
-          "url": "/catalog-images/mid-ovs-ht_2.jpg?v=23"
+          "label": "OVS-T16 / OVS-G30 (Planetary BLDC High-Torque)",
+          "url": "/catalog-images/mid-ovs-ht_2.jpg?v=24"
         }
       ]
     },
@@ -5812,13 +5807,13 @@
       "images": [
         {
           "filename": "mid-mixers_1.jpg",
-          "label": "MixR-40 Hematology Tube Roller",
-          "url": "/catalog-images/mid-mixers_1.jpg?v=23"
+          "label": "VM-30 (Multifunction Vortex Mixer)",
+          "url": "/catalog-images/mid-mixers_1.jpg?v=24"
         },
         {
           "filename": "mid-mixers_2.jpg",
-          "label": "Vortex-M / VM-30 Vortex Mixers",
-          "url": "/catalog-images/mid-mixers_2.jpg?v=23"
+          "label": "MixR-40 (5-Roller Hematology Tube Mixer)",
+          "url": "/catalog-images/mid-mixers_2.jpg?v=24"
         }
       ]
     },
@@ -5882,13 +5877,13 @@
       "images": [
         {
           "filename": "mid-shakers_1.jpg",
-          "label": "MixM-1500 / SHKO-300 Orbital",
-          "url": "/catalog-images/mid-shakers_1.jpg?v=23"
+          "label": "SHK2.O / SHK2.R (Compact Digital Orbital Shaker)",
+          "url": "/catalog-images/mid-shakers_1.jpg?v=24"
         },
         {
           "filename": "mid-shakers_2.jpg",
-          "label": "SHO-2D / SHR-2D Digital Shakers",
-          "url": "/catalog-images/mid-shakers_2.jpg?v=23"
+          "label": "SHO-2D / SHR-2D (Large Digital Flask Shaker)",
+          "url": "/catalog-images/mid-shakers_2.jpg?v=24"
         }
       ]
     },
@@ -5938,12 +5933,12 @@
         {
           "filename": "mid-sieve-jar_1.jpg",
           "label": "SKS-208 Vibrating Sieve Shaker",
-          "url": "/catalog-images/mid-sieve-jar_1.jpg?v=23"
+          "url": "/catalog-images/mid-sieve-jar_1.jpg?v=24"
         },
         {
           "filename": "mid-sieve-jar_2.jpg",
-          "label": "CISA BA-200N / JT-M6C",
-          "url": "/catalog-images/mid-sieve-jar_2.jpg?v=23"
+          "label": "JT-M6C (6-Paddle Digital Jar Tester)",
+          "url": "/catalog-images/mid-sieve-jar_2.jpg?v=24"
         }
       ]
     },
@@ -5994,12 +5989,12 @@
         {
           "filename": "mid-hg_1.jpg",
           "label": "HG-15A Direct Homogenizer",
-          "url": "/catalog-images/mid-hg_1.jpg?v=23"
+          "url": "/catalog-images/mid-hg_1.jpg?v=24"
         },
         {
           "filename": "mid-hg_2.jpg",
           "label": "HG-15D Remote Digital Homogenizer",
-          "url": "/catalog-images/mid-hg_2.jpg?v=23"
+          "url": "/catalog-images/mid-hg_2.jpg?v=24"
         }
       ]
     },
@@ -6044,12 +6039,12 @@
         {
           "filename": "mid-hs30e_1.jpg",
           "label": "HS-30E Homogenizing Stirrer",
-          "url": "/catalog-images/mid-hs30e_1.jpg?v=23"
+          "url": "/catalog-images/mid-hs30e_1.jpg?v=24"
         },
         {
           "filename": "mid-hs30e_2.jpg",
           "label": "Cowie® PTFE/Glass Tissue Grinder",
-          "url": "/catalog-images/mid-hs30e_2.jpg?v=23"
+          "url": "/catalog-images/mid-hs30e_2.jpg?v=24"
         }
       ]
     },
@@ -6099,12 +6094,12 @@
         {
           "filename": "mid-uh_1.jpg",
           "label": "UH-300 / 500 / 1000 Ultrasonic",
-          "url": "/catalog-images/mid-uh_1.jpg?v=23"
+          "url": "/catalog-images/mid-uh_1.jpg?v=24"
         },
         {
           "filename": "mid-uh_2.jpg",
           "label": "Sound Proof Box & Probe Set",
-          "url": "/catalog-images/mid-uh_2.jpg?v=23"
+          "url": "/catalog-images/mid-uh_2.jpg?v=24"
         }
       ]
     },
@@ -6158,13 +6153,13 @@
       "images": [
         {
           "filename": "mid-cef-micro_1.jpg",
-          "label": "CF-5 / CF-6 / CF-10 Microcentrifuges",
-          "url": "/catalog-images/mid-cef-micro_1.jpg?v=23"
+          "label": "CF-10 (12-Place Pro Microcentrifuge)",
+          "url": "/catalog-images/mid-cef-micro_1.jpg?v=24"
         },
         {
           "filename": "mid-cef-micro_2.jpg",
-          "label": "CFH-24 / CFH-24R High-Speed",
-          "url": "/catalog-images/mid-cef-micro_2.jpg?v=23"
+          "label": "CFH-24 / CFH-24R (24-Place 5\" TFT High-Speed)",
+          "url": "/catalog-images/mid-cef-micro_2.jpg?v=24"
         }
       ]
     },
@@ -6213,13 +6208,13 @@
       "images": [
         {
           "filename": "mid-cef-clin_1.jpg",
-          "label": "CEF-MHT Micro-Hematocrit (24-Place)",
-          "url": "/catalog-images/mid-cef-clin_1.jpg?v=23"
+          "label": "CEF-MHT (24-Place Micro-Hematocrit Centrifuge)",
+          "url": "/catalog-images/mid-cef-clin_1.jpg?v=24"
         },
         {
           "filename": "mid-cef-clin_2.jpg",
-          "label": "CEF-15 / CEF-50 Clinical",
-          "url": "/catalog-images/mid-cef-clin_2.jpg?v=23"
+          "label": "CEF-50 (50ml Clinical Centrifuge)",
+          "url": "/catalog-images/mid-cef-clin_2.jpg?v=24"
         }
       ]
     },
@@ -6279,12 +6274,12 @@
         {
           "filename": "mid-cef-refrig_1.jpg",
           "label": "CEF-100HR High-Speed Refrigerated",
-          "url": "/catalog-images/mid-cef-refrig_1.jpg?v=23"
+          "url": "/catalog-images/mid-cef-refrig_1.jpg?v=24"
         },
         {
           "filename": "mid-cef-refrig_2.jpg",
           "label": "CEF-250R / 1000R Swing-Out",
-          "url": "/catalog-images/mid-cef-refrig_2.jpg?v=23"
+          "url": "/catalog-images/mid-cef-refrig_2.jpg?v=24"
         }
       ]
     },
@@ -6340,12 +6335,12 @@
         {
           "filename": "mid-inc-gp_1.jpg",
           "label": "ThermoStable™ IG / IF (3-Side Heating)",
-          "url": "/catalog-images/mid-inc-gp_1.jpg?v=23"
+          "url": "/catalog-images/mid-inc-gp_1.jpg?v=24"
         },
         {
           "filename": "mid-inc-gp_2.jpg",
-          "label": "SIF Smart-Lab™ Touch Incubator",
-          "url": "/catalog-images/mid-inc-gp_2.jpg?v=23"
+          "label": "SIF / SIG (4\" Smart-Lab™ Touch Incubator)",
+          "url": "/catalog-images/mid-inc-gp_2.jpg?v=24"
         }
       ]
     },
@@ -6409,13 +6404,13 @@
       "images": [
         {
           "filename": "mid-inc-co2_1.jpg",
-          "label": "IC-20 / ICS-20 Mini CO2 Incubator",
-          "url": "/catalog-images/mid-inc-co2_1.jpg?v=23"
+          "label": "IC-20 / ICS-20 (Mini CO2 Incubator)",
+          "url": "/catalog-images/mid-inc-co2_1.jpg?v=24"
         },
         {
           "filename": "mid-inc-co2_2.jpg",
-          "label": "ICA-100 / 150 & IR/SIR BOD",
-          "url": "/catalog-images/mid-inc-co2_2.jpg?v=23"
+          "label": "ICA-100 / ICA-150 (Air-Jacket CO2 Incubator)",
+          "url": "/catalog-images/mid-inc-co2_2.jpg?v=24"
         }
       ]
     },
@@ -6470,13 +6465,13 @@
       "images": [
         {
           "filename": "mid-inc-sth_1.jpg",
-          "label": "STH / STH-E Smart Temp/Humidity",
-          "url": "/catalog-images/mid-inc-sth_1.jpg?v=23"
+          "label": "STH / STH-E (Smart Temp & Humidity Chamber)",
+          "url": "/catalog-images/mid-inc-sth_1.jpg?v=24"
         },
         {
           "filename": "mid-inc-sth_2.jpg",
-          "label": "GC-450 / GC-1000 Plant Growth",
-          "url": "/catalog-images/mid-inc-sth_2.jpg?v=23"
+          "label": "GC-450 / GC-1000 (Plant Growth Chamber)",
+          "url": "/catalog-images/mid-inc-sth_2.jpg?v=24"
         }
       ]
     },
@@ -6536,13 +6531,13 @@
       "images": [
         {
           "filename": "mid-dessica_1.jpg",
-          "label": "DeLL / DeLH / DeADLL PMMA Desiccator",
-          "url": "/catalog-images/mid-dessica_1.jpg?v=23"
+          "label": "DeLL / DeLH (33L Compact PMMA Desiccator)",
+          "url": "/catalog-images/mid-dessica_1.jpg?v=24"
         },
         {
           "filename": "mid-dessica_2.jpg",
           "label": "Large Auto-Dry / Gas-Purge Cabinet",
-          "url": "/catalog-images/mid-dessica_2.jpg?v=23"
+          "url": "/catalog-images/mid-dessica_2.jpg?v=24"
         }
       ]
     },
@@ -6598,12 +6593,12 @@
         {
           "filename": "mid-ovens_1.jpg",
           "label": "SOF Smart Forced-Air Oven (250°C)",
-          "url": "/catalog-images/mid-ovens_1.jpg?v=23"
+          "url": "/catalog-images/mid-ovens_1.jpg?v=24"
         },
         {
           "filename": "mid-ovens_2.jpg",
           "label": "OV / SOV Gas-Exchange Vacuum Oven",
-          "url": "/catalog-images/mid-ovens_2.jpg?v=23"
+          "url": "/catalog-images/mid-ovens_2.jpg?v=24"
         }
       ]
     },
@@ -6652,13 +6647,13 @@
       "images": [
         {
           "filename": "mid-dryers_1.jpg",
-          "label": "DRYG / DRYF Drying Chamber (90°C)",
-          "url": "/catalog-images/mid-dryers_1.jpg?v=23"
+          "label": "DRYG / DRYF (90°C Drying Chamber)",
+          "url": "/catalog-images/mid-dryers_1.jpg?v=24"
         },
         {
           "filename": "mid-dryers_2.jpg",
-          "label": "DRYL-39 39-Peg Labware Dryer",
-          "url": "/catalog-images/mid-dryers_2.jpg?v=23"
+          "label": "DRYL-39 (39-Peg Labware Dryer)",
+          "url": "/catalog-images/mid-dryers_2.jpg?v=24"
         }
       ]
     },
@@ -6723,12 +6718,12 @@
         {
           "filename": "mid-wb_1.jpg",
           "label": "WCB Internal Circulation Water Bath",
-          "url": "/catalog-images/mid-wb_1.jpg?v=23"
+          "url": "/catalog-images/mid-wb_1.jpg?v=24"
         },
         {
           "filename": "mid-wb_2.jpg",
           "label": "SB Reciprocating Shaking Water Bath",
-          "url": "/catalog-images/mid-wb_2.jpg?v=23"
+          "url": "/catalog-images/mid-wb_2.jpg?v=24"
         }
       ]
     },
@@ -6788,12 +6783,12 @@
         {
           "filename": "mid-chiller_1.jpg",
           "label": "CHI-20/30/50 & CHIXX-30 Chillers",
-          "url": "/catalog-images/mid-chiller_1.jpg?v=23"
+          "url": "/catalog-images/mid-chiller_1.jpg?v=24"
         },
         {
           "filename": "mid-chiller_2.jpg",
           "label": "CL / CR / CH Bath Circulators",
-          "url": "/catalog-images/mid-chiller_2.jpg?v=23"
+          "url": "/catalog-images/mid-chiller_2.jpg?v=24"
         }
       ]
     },
@@ -6837,13 +6832,8 @@
       "images": [
         {
           "filename": "mid-coldtrap_1.jpg",
-          "label": "WCT-40 (-40°C) Cold Trap Bath",
-          "url": "/catalog-images/mid-coldtrap_1.jpg?v=23"
-        },
-        {
-          "filename": "mid-coldtrap_2.jpg",
-          "label": "WCT-80 (-80°C) Cold Trap Bath",
-          "url": "/catalog-images/mid-coldtrap_2.jpg?v=23"
+          "label": "WCT-40 / WCT-80 (-40°C / -80°C Cold Trap Bath)",
+          "url": "/catalog-images/mid-coldtrap_1.jpg?v=24"
         }
       ]
     },
@@ -6902,13 +6892,13 @@
       "images": [
         {
           "filename": "mid-hb_1.jpg",
-          "label": "HB-48 / HB-96D Dry Bath Blocks",
-          "url": "/catalog-images/mid-hb_1.jpg?v=23"
+          "label": "HB-48 / HB-96D (Dry Bath Heating Blocks)",
+          "url": "/catalog-images/mid-hb_1.jpg?v=24"
         },
         {
           "filename": "mid-hb_2.jpg",
-          "label": "HB-M24 / HB-MR24 / HB-R48",
-          "url": "/catalog-images/mid-hb_2.jpg?v=23"
+          "label": "HB-M24 / HB-MR24 (Heating, Cooling & Mixing Block)",
+          "url": "/catalog-images/mid-hb_2.jpg?v=24"
         }
       ]
     },
@@ -6967,13 +6957,13 @@
       "images": [
         {
           "filename": "mid-mantle_1.jpg",
-          "label": "Beaker & Flask Heating Mantles (450/650°C)",
-          "url": "/catalog-images/mid-mantle_1.jpg?v=23"
+          "label": "Beaker & Round Flask Heating Mantles (450/650°C)",
+          "url": "/catalog-images/mid-mantle_1.jpg?v=24"
         },
         {
           "filename": "mid-mantle_2.jpg",
-          "label": "3/6-Place & WHM-C10D Controller",
-          "url": "/catalog-images/mid-mantle_2.jpg?v=23"
+          "label": "3 & 6-Place Extraction Multi-Mantles",
+          "url": "/catalog-images/mid-mantle_2.jpg?v=24"
         }
       ]
     },
@@ -7024,12 +7014,12 @@
         {
           "filename": "mid-eva_1.jpg",
           "label": "EVA02-D29 / A24 Rotary Evaporator",
-          "url": "/catalog-images/mid-eva_1.jpg?v=23"
+          "url": "/catalog-images/mid-eva_1.jpg?v=24"
         },
         {
           "filename": "mid-eva_2.jpg",
           "label": "EVA05-D29 (3~5L Auto-Lift)",
-          "url": "/catalog-images/mid-eva_2.jpg?v=23"
+          "url": "/catalog-images/mid-eva_2.jpg?v=24"
         }
       ]
     },
@@ -7088,13 +7078,13 @@
       "images": [
         {
           "filename": "mid-wev_1.jpg",
-          "label": "WEV-1001V / 1001L Benchtop Evaporator",
-          "url": "/catalog-images/mid-wev_1.jpg?v=23"
+          "label": "WEV-1001V / 1001L (Benchtop Rotary Evaporator)",
+          "url": "/catalog-images/mid-wev_1.jpg?v=24"
         },
         {
           "filename": "mid-wev_2.jpg",
-          "label": "WEV-1005 ~ 1050 Pilot-Scale",
-          "url": "/catalog-images/mid-wev_2.jpg?v=23"
+          "label": "WEV-1005 ~ 1050 (Large & Pilot Rotary Evaporator)",
+          "url": "/catalog-images/mid-wev_2.jpg?v=24"
         }
       ]
     },
@@ -7153,13 +7143,13 @@
       "images": [
         {
           "filename": "mid-ult_1.jpg",
-          "label": "DuoFreez™ (-95°C Dual Compressor)",
-          "url": "/catalog-images/mid-ult_1.jpg?v=23"
+          "label": "DuoFreez™ -95°C / UniFreez™ -86°C Upright ULT",
+          "url": "/catalog-images/mid-ult_1.jpg?v=24"
         },
         {
           "filename": "mid-ult_2.jpg",
-          "label": "UniFreez™ (-86°C Inverter)",
-          "url": "/catalog-images/mid-ult_2.jpg?v=23"
+          "label": "Fre80-86U (Personal Under-Bench -86°C ULT Freezer)",
+          "url": "/catalog-images/mid-ult_2.jpg?v=24"
         }
       ]
     },
@@ -7213,13 +7203,13 @@
       "images": [
         {
           "filename": "mid-ref_1.jpg",
-          "label": "Ref.L SMART Lab Refrigerator (0~10°C)",
-          "url": "/catalog-images/mid-ref_1.jpg?v=23"
+          "label": "Ref.L / Ref.B / Ref.P (Dual Glass-Door Refrigerators)",
+          "url": "/catalog-images/mid-ref_1.jpg?v=24"
         },
         {
           "filename": "mid-ref_2.jpg",
-          "label": "Ref.B Blood Bank & Ref.P Vaccine",
-          "url": "/catalog-images/mid-ref_2.jpg?v=23"
+          "label": "Ref100.P (Compact 105L Vaccine & Pharm Refrigerator)",
+          "url": "/catalog-images/mid-ref_2.jpg?v=24"
         }
       ]
     },
@@ -7279,12 +7269,12 @@
         {
           "filename": "mid-autoclave_1.jpg",
           "label": "Ste.B Benchtop Class-B Autoclave",
-          "url": "/catalog-images/mid-autoclave_1.jpg?v=23"
+          "url": "/catalog-images/mid-autoclave_1.jpg?v=24"
         },
         {
           "filename": "mid-autoclave_2.jpg",
           "label": "MaXterile™ / STE-ALD Vertical",
-          "url": "/catalog-images/mid-autoclave_2.jpg?v=23"
+          "url": "/catalog-images/mid-autoclave_2.jpg?v=24"
         }
       ]
     },
@@ -7327,12 +7317,12 @@
         {
           "filename": "mid-sted_1.jpg",
           "label": "SteD Dry-Heat Sterilizer (230°C)",
-          "url": "/catalog-images/mid-sted_1.jpg?v=23"
+          "url": "/catalog-images/mid-sted_1.jpg?v=24"
         },
         {
           "filename": "mid-sted_2.jpg",
           "label": "Ste020.P Low-Temp Plasma (60°C)",
-          "url": "/catalog-images/mid-sted_2.jpg?v=23"
+          "url": "/catalog-images/mid-sted_2.jpg?v=24"
         }
       ]
     },
@@ -7402,12 +7392,12 @@
         {
           "filename": "mid-bal-kern_1.jpg",
           "label": "Kern® ACS/ACJ 0.1mg Analytical",
-          "url": "/catalog-images/mid-bal-kern_1.jpg?v=23"
+          "url": "/catalog-images/mid-bal-kern_1.jpg?v=24"
         },
         {
           "filename": "mid-bal-kern_2.jpg",
           "label": "Kern® DAB Moisture Analyzer (400W)",
-          "url": "/catalog-images/mid-bal-kern_2.jpg?v=23"
+          "url": "/catalog-images/mid-bal-kern_2.jpg?v=24"
         }
       ]
     },
@@ -7477,12 +7467,12 @@
         {
           "filename": "mid-bal-daihan_1.jpg",
           "label": "DAIHAN® WBA-220A 0.1mg Analytical",
-          "url": "/catalog-images/mid-bal-daihan_1.jpg?v=23"
+          "url": "/catalog-images/mid-bal-daihan_1.jpg?v=24"
         },
         {
           "filename": "mid-bal-daihan_2.jpg",
           "label": "DAIHAN® BAL-110M Moisture Analyzer",
-          "url": "/catalog-images/mid-bal-daihan_2.jpg?v=23"
+          "url": "/catalog-images/mid-bal-daihan_2.jpg?v=24"
         }
       ]
     }

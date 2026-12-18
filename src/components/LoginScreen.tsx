@@ -93,7 +93,7 @@ export const LoginScreen: React.FC = () => {
             D
           </div>
           <div>
-            <h1 className="text-lg font-bold text-slate-900">Daihan Scientific Global Sales Hub</h1>
+            <h1 className="text-lg font-bold text-slate-900">DAIHAN Scientific Global Sales Hub</h1>
             <p className="text-xs text-slate-500 flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" /> Closed B2B Partner Platform
             </p>

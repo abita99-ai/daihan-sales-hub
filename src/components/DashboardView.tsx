@@ -4,6 +4,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Clock,
+  FileText,
   FolderTree,
   Pause,
   Play,
@@ -45,9 +46,11 @@ export const DashboardView: React.FC<Props> = ({
   const [audioTime, setAudioTime] = useState(0);
   const [audioDuration, setAudioDuration] = useState(0);
   const [hoverAudioKey, setHoverAudioKey] = useState<string | null>(null);
+  const [mobileCaptionOpen, setMobileCaptionOpen] = useState(false);
   const [step2AutoPending, setStep2AutoPending] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const step2AutoTimerRef = useRef<number | null>(null);
+  const enChainNextRef = useRef<{ key: string; url: string } | null>(null);
   const bannerTouchStartXRef = useRef<number | null>(null);
   const bannerSwipedRef = useRef(false);
 
@@ -71,7 +74,10 @@ export const DashboardView: React.FC<Props> = ({
 
   const stopGroupAudio = () => {
     clearStep2AutoTimer();
+    enChainNextRef.current = null;
     if (audioRef.current) {
+      audioRef.current.onended = null;
+      audioRef.current.onerror = null;
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
       audioRef.current = null;
@@ -84,9 +90,14 @@ export const DashboardView: React.FC<Props> = ({
     setHoverAudioKey(null);
   };
 
-  const startGroupAudio = (key: string, url?: string) => {
+  const startGroupAudio = (
+    key: string,
+    url?: string,
+    nextChain?: { key: string; url: string }
+  ) => {
     if (!url) return;
     stopGroupAudio();
+    enChainNextRef.current = nextChain || null;
     const audio = new Audio(url);
     audioRef.current = audio;
     setActiveAudioKey(key);
@@ -94,10 +105,17 @@ export const DashboardView: React.FC<Props> = ({
     audio.onloadedmetadata = () => setAudioDuration(audio.duration || 0);
     audio.ontimeupdate = () => setAudioTime(audio.currentTime || 0);
     audio.onended = () => {
+      const next = enChainNextRef.current;
+      if (next) {
+        enChainNextRef.current = null;
+        startGroupAudio(next.key, next.url);
+        return;
+      }
       setIsAudioPlaying(false);
       setAudioTime(0);
     };
     audio.onerror = () => {
+      enChainNextRef.current = null;
       setIsAudioPlaying(false);
     };
     audio.play().catch(() => {
@@ -143,6 +161,26 @@ export const DashboardView: React.FC<Props> = ({
     startGroupAudio(key, url);
   };
 
+  const toggleMobileCombinedEn = (prefix: string, enUsUrl?: string, enInUrl?: string) => {
+    clearStep2AutoTimer();
+    const usKey = `${prefix}-us`;
+    const inKey = `${prefix}-in`;
+    if ((activeAudioKey === usKey || activeAudioKey === inKey) && audioRef.current) {
+      if (audioRef.current.paused) {
+        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
+      } else {
+        audioRef.current.pause();
+        setIsAudioPlaying(false);
+      }
+      return;
+    }
+    if (enUsUrl) {
+      startGroupAudio(usKey, enUsUrl, enInUrl ? { key: inKey, url: enInUrl } : undefined);
+    } else if (enInUrl) {
+      startGroupAudio(inKey, enInUrl);
+    }
+  };
+
   const seekAudioExact = (sec: number) => {
     const a = audioRef.current;
     if (!a) return;
@@ -167,15 +205,25 @@ export const DashboardView: React.FC<Props> = ({
     seekAudioExact(ratio * maxD);
   };
 
-  const renderHoverTranscript = (btnKey: string, cues?: TranscriptCue[], langLabel?: string) => {
-    if (hoverAudioKey !== btnKey || !cues || cues.length === 0) return null;
+  const renderTranscriptBox = (
+    btnKey: string,
+    cues?: TranscriptCue[],
+    langLabel?: string,
+    mode: 'popup' | 'inline' = 'popup'
+  ) => {
+    if (!cues || cues.length === 0) return null;
     const anchor = activeAudioKey === btnKey ? audioTime : 0;
     const winStart = anchor <= 0 ? 0 : Math.max(0, anchor - 10);
     const winEnd = anchor <= 0 ? 20 : anchor + 10;
     const visibleCues = cues.filter((c) => c.end >= winStart && c.start <= winEnd).slice(0, 4);
 
+    const boxCls =
+      mode === 'popup'
+        ? 'pointer-events-none hidden sm:block absolute right-0 top-full mt-2 z-50 w-[min(calc(100vw-2rem),28rem)] rounded-2xl bg-slate-950/95 text-white border border-sky-400/40 shadow-2xl p-3.5 text-left backdrop-blur-sm'
+        : 'sm:hidden w-full rounded-xl bg-slate-950/95 text-white border border-sky-400/40 shadow-lg p-3 text-left';
+
     return (
-      <div className="pointer-events-none absolute right-0 top-full mt-2 z-50 w-[min(90vw,28rem)] rounded-2xl bg-slate-950/95 text-white border border-sky-400/40 shadow-2xl p-3.5 text-left backdrop-blur-sm">
+      <div className={boxCls}>
         <div className="flex items-center justify-between text-[11px] font-bold text-sky-300 border-b border-white/10 pb-1.5 mb-2">
           <span>{langLabel} • {anchor <= 0 ? 'Preview (0:00 ~ 0:20)' : `±10초 구간 (${fmtTime(winStart)} ~ ${fmtTime(winEnd)})`}</span>
           <span className="text-slate-400">{fmtTime(anchor)}</span>
@@ -224,12 +272,18 @@ export const DashboardView: React.FC<Props> = ({
 
     if (tracks.length === 0) return null;
     const activeTrack = tracks.find((t) => t.key === activeAudioKey) || null;
+    const hoveredTrack = tracks.find((t) => t.key === hoverAudioKey) || null;
+    const mobileCaptionTrack = activeTrack || tracks[0];
+    const hasEn = Boolean(enUsUrl || enInUrl);
+    const isMobileEnActive = activeAudioKey === `${prefix}-us` || activeAudioKey === `${prefix}-in`;
+    const isKrActive = activeAudioKey === `${prefix}-kr`;
     const progressPct = audioDuration > 0 ? Math.min(100, Math.max(0, (audioTime / audioDuration) * 100)) : 0;
     const tickCount = audioDuration > 0 ? Math.min(36, Math.max(1, Math.floor(audioDuration / 10))) : 12;
 
     return (
-      <div className="flex flex-col items-stretch sm:items-end gap-2.5 shrink-0 w-full sm:w-auto">
-        <div className="flex items-center justify-end gap-2 flex-wrap">
+      <div className="relative flex flex-col items-stretch sm:items-end gap-2.5 shrink-0 w-full sm:w-auto">
+        {/* Desktop (PC): KR · EN(US) · EN(IN) + 멈춤 + right-aligned hover caption */}
+        <div className="hidden sm:flex items-center justify-end gap-2 flex-wrap">
           {tracks.map((tr) => {
             const isActive = activeAudioKey === tr.key;
             const activeCls =
@@ -239,7 +293,6 @@ export const DashboardView: React.FC<Props> = ({
             return (
               <div
                 key={tr.key}
-                className="relative"
                 onMouseEnter={() => setHoverAudioKey(tr.key)}
                 onMouseLeave={() => setHoverAudioKey(null)}
               >
@@ -257,7 +310,6 @@ export const DashboardView: React.FC<Props> = ({
                   )}
                   <span>{isActive ? tr.active : tr.idle}</span>
                 </button>
-                {renderHoverTranscript(tr.key, tr.cues, tr.hover)}
               </div>
             );
           })}
@@ -273,6 +325,78 @@ export const DashboardView: React.FC<Props> = ({
             </button>
           )}
         </div>
+        {hoveredTrack && renderTranscriptBox(hoveredTrack.key, hoveredTrack.cues, hoveredTrack.hover, 'popup')}
+
+        {/* Mobile: spacious [KR] · [EN (US→IN)] · [자막] + [멈춤] */}
+        <div className="flex sm:hidden items-center justify-end gap-2 flex-wrap">
+          {krUrl && (
+            <button
+              type="button"
+              onClick={() => toggleGroupAudio(`${prefix}-kr`, krUrl)}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold border transition ${
+                isKrActive
+                  ? 'bg-sky-400 text-[#0f2942] border-sky-300 shadow-sm'
+                  : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+              }`}
+            >
+              {isKrActive ? (
+                isAudioPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />
+              ) : (
+                <Volume2 className="w-4 h-4" />
+              )}
+              <span>KR</span>
+            </button>
+          )}
+          {hasEn && (
+            <button
+              type="button"
+              onClick={() => toggleMobileCombinedEn(prefix, enUsUrl, enInUrl)}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold border transition ${
+                isMobileEnActive
+                  ? 'bg-emerald-400 text-[#0f2942] border-emerald-300 shadow-sm'
+                  : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+              }`}
+              title="EN(US) 1회 후 EN(IN) 1회 연속 재생"
+            >
+              {isMobileEnActive ? (
+                isAudioPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />
+              ) : (
+                <Volume2 className="w-4 h-4" />
+              )}
+              <span>
+                {activeAudioKey === `${prefix}-us`
+                  ? 'EN (US)'
+                  : activeAudioKey === `${prefix}-in`
+                  ? 'EN (IN)'
+                  : 'EN'}
+              </span>
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={() => setMobileCaptionOpen((v) => !v)}
+            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold border transition ${
+              mobileCaptionOpen
+                ? 'bg-amber-400 text-[#0f2942] border-amber-300 shadow-sm'
+                : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+            }`}
+          >
+            <FileText className="w-4 h-4" />
+            <span>자막</span>
+          </button>
+          {(activeTrack || (prefix.startsWith('top-') && step2AutoPending)) && (
+            <button
+              type="button"
+              onClick={stopGroupAudio}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-bold border border-rose-300/60 bg-rose-500/85 hover:bg-rose-500 text-white transition shadow-xs"
+              title="음성 정지"
+            >
+              <Square className="w-3.5 h-3.5 fill-current" />
+              <span>멈춤</span>
+            </button>
+          )}
+        </div>
+
         {prefix.startsWith('top-') && step2AutoPending && !activeTrack && (
           <div className="text-[11px] font-semibold text-emerald-300 text-right">
             2초 후 EN(US) 음성 자동 재생…
@@ -349,6 +473,15 @@ export const DashboardView: React.FC<Props> = ({
             </div>
           </div>
         )}
+
+        {mobileCaptionOpen &&
+          mobileCaptionTrack &&
+          renderTranscriptBox(
+            mobileCaptionTrack.key,
+            mobileCaptionTrack.cues,
+            mobileCaptionTrack.hover,
+            'inline'
+          )}
       </div>
     );
   };

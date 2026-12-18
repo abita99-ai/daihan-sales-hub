@@ -40,7 +40,7 @@ const MainShell: React.FC = () => {
               D
             </div>
             <div>
-              <div className="text-sm font-bold leading-tight">Daihan Global Sales Hub</div>
+              <div className="text-sm font-bold leading-tight">DAIHAN Scientific Global Sales Hub</div>
               <div className="text-[10px] text-sky-200 hidden sm:block">
                 {currentUser.fullName} • {currentUser.tier} ({currentUser.country})
               </div>

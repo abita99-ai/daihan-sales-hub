@@ -4,8 +4,7 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
-  Pause,
-  Play,
+  ListOrdered,
   Shuffle,
   Volume2,
   VolumeX,
@@ -26,20 +25,23 @@ function createShuffledOrder(length: number, avoidFirst?: number): number[] {
   return arr;
 }
 
+type PlaybackMode = 'idle' | 'category' | 'random';
+
 export const FlashcardsView: React.FC = () => {
   const { categories, flashcards, flashcardProgress, setCardStatus } = useHub();
   const [catFilter, setCatFilter] = useState<string>('all');
   const [idx, setIdx] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [autoContinue, setAutoContinue] = useState(true);
-  const [randomMode, setRandomMode] = useState(false);
+  const [playbackMode, setPlaybackMode] = useState<PlaybackMode>('idle');
+  const [playSeq, setPlaySeq] = useState(0);
   const [shuffledOrder, setShuffledOrder] = useState<number[]>([]);
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const autoTimerRef = useRef<number | null>(null);
-  const autoContinueRef = useRef(true);
-  autoContinueRef.current = autoContinue;
+  const playbackModeRef = useRef<PlaybackMode>('idle');
+  playbackModeRef.current = playbackMode;
+  const randomMode = playbackMode === 'random';
 
   const deck = useMemo(() => {
     return flashcards.filter((c) => {
@@ -116,11 +118,11 @@ export const FlashcardsView: React.FC = () => {
   };
 
   const scheduleAutoNext = (side: 'front' | 'back') => {
-    if (!autoContinueRef.current || deckLengthRef.current === 0) return;
+    if (playbackModeRef.current === 'idle' || deckLengthRef.current === 0) return;
     clearAutoTimer();
     autoTimerRef.current = window.setTimeout(() => {
       autoTimerRef.current = null;
-      if (!autoContinueRef.current || deckLengthRef.current === 0) return;
+      if (playbackModeRef.current === 'idle' || deckLengthRef.current === 0) return;
       if (side === 'front') {
         setFlipped(true);
       } else {
@@ -155,12 +157,12 @@ export const FlashcardsView: React.FC = () => {
     }
   };
 
-  // Auto-start audio whenever card or side changes
+  // Auto-start audio when card/side changes once playback has started
   useEffect(() => {
-    if (!current) return;
+    if (!current || playbackMode === 'idle') return;
     playSideAudio(flipped ? 'back' : 'front');
     return () => stopAudio();
-  }, [current?.id, flipped]);
+  }, [current?.id, flipped, playbackMode, playSeq]);
 
   const handlePrev = () => {
     if (deck.length === 0) return;
@@ -182,20 +184,27 @@ export const FlashcardsView: React.FC = () => {
     advanceToNextCard();
   };
 
-  const toggleRandomMode = () => {
+  const startCategoryOrder = () => {
     clearAutoTimer();
     setFlipped(false);
-    if (!randomMode) {
-      const curDeckIdx = idx % Math.max(1, deck.length);
-      setShuffledOrder(createShuffledOrder(deck.length, curDeckIdx));
-      setRandomMode(true);
+    if (playbackMode === 'random') {
       setIdx(0);
-    } else {
-      const curDeckIdx =
-        shuffledOrder.length === deck.length ? shuffledOrder[idx % Math.max(1, deck.length)] : 0;
-      setRandomMode(false);
-      setIdx(curDeckIdx);
     }
+    setPlaybackMode('category');
+    setPlaySeq((s) => s + 1);
+  };
+
+  const startRandomOrder = () => {
+    clearAutoTimer();
+    setFlipped(false);
+    const avoidIdx =
+      playbackMode === 'random' && shuffledOrder.length === deck.length
+        ? shuffledOrder[idx % Math.max(1, deck.length)]
+        : idx % Math.max(1, deck.length);
+    setShuffledOrder(createShuffledOrder(deck.length, avoidIdx));
+    setIdx(0);
+    setPlaybackMode('random');
+    setPlaySeq((s) => s + 1);
   };
 
   return (
@@ -213,29 +222,29 @@ export const FlashcardsView: React.FC = () => {
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              onClick={toggleRandomMode}
-              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-bold transition ${
-                randomMode ? 'bg-[#0f2942] text-white shadow-xs' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+              onClick={startCategoryOrder}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold transition ${
+                playbackMode === 'category'
+                  ? 'bg-[#0f2942] text-white shadow-xs'
+                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
-              title="Fisher-Yates non-repeating random order"
+              title="카테고리별 순서대로 자동 진행"
             >
-              <Shuffle className="w-4 h-4" />
-              Random: {randomMode ? 'ON' : 'OFF'}
+              <ListOrdered className="w-4 h-4" />
+              카테고리별 순서
             </button>
             <button
               type="button"
-              onClick={() => {
-                setAutoContinue((prev) => {
-                  if (prev) clearAutoTimer();
-                  return !prev;
-                });
-              }}
-              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-bold transition ${
-                autoContinue ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+              onClick={startRandomOrder}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold transition ${
+                playbackMode === 'random'
+                  ? 'bg-[#0f2942] text-white shadow-xs'
+                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
+              title="카드 순서 랜덤으로 자동 진행"
             >
-              {autoContinue ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
-              Auto-Next 2s: {autoContinue ? 'ON' : 'OFF'}
+              <Shuffle className="w-4 h-4" />
+              랜덤 순서
             </button>
           </div>
         </div>
@@ -248,11 +257,14 @@ export const FlashcardsView: React.FC = () => {
             const nextLen =
               nextCat === 'all' ? flashcards.length : categoryCounts[nextCat] || 0;
             setCatFilter(nextCat);
-            if (randomMode) {
+            if (playbackMode === 'random') {
               setShuffledOrder(createShuffledOrder(nextLen));
             }
             setIdx(0);
             setFlipped(false);
+            if (playbackMode !== 'idle') {
+              setPlaySeq((s) => s + 1);
+            }
           }}
           className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm font-semibold bg-slate-50"
         >
@@ -287,6 +299,9 @@ export const FlashcardsView: React.FC = () => {
             className="perspective-1000 cursor-pointer select-none"
             onClick={() => {
               clearAutoTimer();
+              if (playbackMode === 'idle') {
+                setPlaybackMode('category');
+              }
               setFlipped((f) => !f);
             }}
             onTouchStart={(e) => setTouchStartX(e.touches[0].clientX)}
@@ -330,7 +345,9 @@ export const FlashcardsView: React.FC = () => {
                     <div className="text-base sm:text-lg font-semibold text-sky-200">{current.termKo}</div>
                   )}
                   <div className="text-xs sm:text-sm text-slate-300 pt-2">
-                    Tap card to flip
+                    {playbackMode === 'idle'
+                      ? 'Tap card to start (or choose a mode above)'
+                      : 'Tap card to flip • Auto-next 2s'}
                   </div>
                 </div>
 

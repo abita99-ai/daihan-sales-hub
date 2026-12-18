@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
+  ChevronLeft,
   ChevronRight,
   Clock,
   FolderTree,
@@ -11,6 +12,7 @@ import {
   RotateCw,
   Search,
   Sparkles,
+  Square,
   Volume2,
   WifiOff,
   CheckCircle2,
@@ -43,7 +45,11 @@ export const DashboardView: React.FC<Props> = ({
   const [audioTime, setAudioTime] = useState(0);
   const [audioDuration, setAudioDuration] = useState(0);
   const [hoverAudioKey, setHoverAudioKey] = useState<string | null>(null);
+  const [step2AutoPending, setStep2AutoPending] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const step2AutoTimerRef = useRef<number | null>(null);
+  const bannerTouchStartXRef = useRef<number | null>(null);
+  const bannerSwipedRef = useRef(false);
 
   const trackBarRef = useRef<HTMLDivElement | null>(null);
   const draggingTrackRef = useRef(false);
@@ -55,7 +61,16 @@ export const DashboardView: React.FC<Props> = ({
     return `${m}:${String(r).padStart(2, '0')}`;
   };
 
+  const clearStep2AutoTimer = () => {
+    if (step2AutoTimerRef.current !== null) {
+      window.clearTimeout(step2AutoTimerRef.current);
+      step2AutoTimerRef.current = null;
+    }
+    setStep2AutoPending(false);
+  };
+
   const stopGroupAudio = () => {
+    clearStep2AutoTimer();
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
@@ -69,25 +84,8 @@ export const DashboardView: React.FC<Props> = ({
     setHoverAudioKey(null);
   };
 
-  useEffect(() => {
-    return () => stopGroupAudio();
-  }, []);
-
-  useEffect(() => {
-    stopGroupAudio();
-  }, [selectedTopId, selectedMidId]);
-
-  const toggleGroupAudio = (key: string, url?: string) => {
+  const startGroupAudio = (key: string, url?: string) => {
     if (!url) return;
-    if (activeAudioKey === key && audioRef.current) {
-      if (audioRef.current.paused) {
-        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
-      } else {
-        audioRef.current.pause();
-        setIsAudioPlaying(false);
-      }
-      return;
-    }
     stopGroupAudio();
     const audio = new Audio(url);
     audioRef.current = audio;
@@ -102,7 +100,47 @@ export const DashboardView: React.FC<Props> = ({
     audio.onerror = () => {
       setIsAudioPlaying(false);
     };
-    audio.play().catch(() => setIsAudioPlaying(false));
+    audio.play().catch(() => {
+      setIsAudioPlaying(false);
+    });
+  };
+
+  useEffect(() => {
+    return () => stopGroupAudio();
+  }, []);
+
+  useEffect(() => {
+    stopGroupAudio();
+    const top = categories.find((c) => c.id === selectedTopId) || null;
+    const mid = middleGroups.find((m) => m.id === selectedMidId) || null;
+    if (top && !mid && !query.trim() && top.audioEnUrl) {
+      setStep2AutoPending(true);
+      const enUrl = top.audioEnUrl;
+      const trackKey = `top-${top.id}-us`;
+      step2AutoTimerRef.current = window.setTimeout(() => {
+        step2AutoTimerRef.current = null;
+        setStep2AutoPending(false);
+        startGroupAudio(trackKey, enUrl);
+      }, 2000);
+    }
+    return () => {
+      clearStep2AutoTimer();
+    };
+  }, [selectedTopId, selectedMidId]);
+
+  const toggleGroupAudio = (key: string, url?: string) => {
+    if (!url) return;
+    clearStep2AutoTimer();
+    if (activeAudioKey === key && audioRef.current) {
+      if (audioRef.current.paused) {
+        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
+      } else {
+        audioRef.current.pause();
+        setIsAudioPlaying(false);
+      }
+      return;
+    }
+    startGroupAudio(key, url);
   };
 
   const seekAudioExact = (sec: number) => {
@@ -223,7 +261,23 @@ export const DashboardView: React.FC<Props> = ({
               </div>
             );
           })}
+          {(activeTrack || (prefix.startsWith('top-') && step2AutoPending)) && (
+            <button
+              type="button"
+              onClick={stopGroupAudio}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold border border-rose-300/60 bg-rose-500/85 hover:bg-rose-500 text-white transition shadow-xs"
+              title="음성 정지"
+            >
+              <Square className="w-3.5 h-3.5 fill-current" />
+              <span>멈춤</span>
+            </button>
+          )}
         </div>
+        {prefix.startsWith('top-') && step2AutoPending && !activeTrack && (
+          <div className="text-[11px] font-semibold text-emerald-300 text-right">
+            2초 후 EN(US) 음성 자동 재생…
+          </div>
+        )}
 
         {/* Clickable full-range (0:00 ~ end) progress bar + 뒤로 / 앞으로 buttons */}
         {activeTrack && (
@@ -346,36 +400,39 @@ export const DashboardView: React.FC<Props> = ({
 
   return (
     <div className="space-y-6">
-      {/* Search Bar & Offline Status */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-3">
+      {/* Search Bar & Offline Status (scaled ~80%) */}
+      <div className="bg-white rounded-xl border border-slate-200 p-3 sm:p-3.5 shadow-sm space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 className="text-lg font-bold text-slate-900">Quick Product Lookup</h2>
-            <p className="text-sm text-slate-500">
+            <h2 className="text-sm sm:text-base font-bold text-slate-900">Quick Product Lookup</h2>
+            <p className="text-xs text-slate-500">
               Search by Model Name, Article No. (e.g., DH.HtpD0165), or Keyword
             </p>
           </div>
-          <div className="flex items-center gap-2 text-xs">
+          <div className="flex items-center gap-1.5 text-[11px]">
             {!isOnline ? (
-              <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-amber-100 text-amber-800 font-semibold">
-                <WifiOff className="w-3.5 h-3.5" /> Offline Mode (Cached)
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 font-semibold">
+                <WifiOff className="w-3 h-3" /> Offline Mode (Cached)
               </span>
             ) : offlineReady ? (
-              <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 font-semibold">
-                <CheckCircle2 className="w-3.5 h-3.5" /> Offline Ready
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold">
+                <CheckCircle2 className="w-3 h-3" /> Offline Ready
               </span>
             ) : null}
           </div>
         </div>
 
         <div className="relative">
-          <Search className="w-5 h-5 text-slate-400 absolute left-3.5 top-3.5" />
+          <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
           <input
             type="text"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              clearStep2AutoTimer();
+              setQuery(e.target.value);
+            }}
             placeholder="Search HP-D165, MSH500, OVS-G30, Fre400-E95, Kern ABP, DH.WHP01500..."
-            className="w-full pl-11 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-base focus:bg-white focus:ring-2 focus:ring-sky-500 outline-none"
+            className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-sky-500 outline-none"
           />
         </div>
       </div>
@@ -432,35 +489,90 @@ export const DashboardView: React.FC<Props> = ({
             <>
               {activeBanner && (
                 <div
-                  onClick={() => onSelectSeries(activeBanner.id)}
-                  className="cursor-pointer rounded-2xl bg-gradient-to-r from-[#0f2942] via-[#173d61] to-[#1d4e78] text-white p-5 sm:p-6 shadow-md hover:shadow-lg transition"
+                  onTouchStart={(e) => {
+                    bannerTouchStartXRef.current = e.touches[0].clientX;
+                    bannerSwipedRef.current = false;
+                  }}
+                  onTouchEnd={(e) => {
+                    if (bannerTouchStartXRef.current === null || newReleases.length <= 1) return;
+                    const dx = e.changedTouches[0].clientX - bannerTouchStartXRef.current;
+                    bannerTouchStartXRef.current = null;
+                    if (Math.abs(dx) > 35) {
+                      bannerSwipedRef.current = true;
+                      setBannerIdx((i) =>
+                        dx < 0
+                          ? (i + 1) % newReleases.length
+                          : (i - 1 + newReleases.length) % newReleases.length
+                      );
+                    }
+                  }}
+                  onClick={() => {
+                    if (bannerSwipedRef.current) {
+                      bannerSwipedRef.current = false;
+                      return;
+                    }
+                    onSelectSeries(activeBanner.id);
+                  }}
+                  className="cursor-pointer select-none touch-pan-y rounded-xl bg-gradient-to-r from-[#0f2942] via-[#173d61] to-[#1d4e78] text-white p-3.5 sm:p-4 shadow-md hover:shadow-lg transition"
                 >
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="space-y-1.5 max-w-2xl">
-                      <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-sky-400/20 text-sky-200">
-                        <Sparkles className="w-3.5 h-3.5" /> New Training Highlight ({bannerIdx + 1}/{newReleases.length})
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="space-y-1 max-w-2xl min-w-0">
+                      <span className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-400/20 text-sky-200">
+                        <Sparkles className="w-3 h-3" /> New Training Highlight ({bannerIdx + 1}/{newReleases.length})
                       </span>
-                      <h3 className="text-xl sm:text-2xl font-bold leading-snug">{activeBanner.name}</h3>
-                      <p className="text-sm text-slate-200">{activeBanner.tagline}</p>
+                      <h3 className="text-base sm:text-lg font-bold leading-snug">{activeBanner.name}</h3>
+                      <p className="text-xs sm:text-sm text-slate-200 line-clamp-1">{activeBanner.tagline}</p>
                     </div>
-                    <div className="hidden sm:flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white/15 text-sm font-semibold shrink-0">
-                      <PlayCircle className="w-4 h-4" /> Study Now
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      {newReleases.length > 1 && (
+                        <>
+                          <button
+                            type="button"
+                            aria-label="Previous highlight"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setBannerIdx((i) => (i - 1 + newReleases.length) % newReleases.length);
+                            }}
+                            className="p-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white transition"
+                          >
+                            <ChevronLeft className="w-4 h-4" />
+                          </button>
+                          <button
+                            type="button"
+                            aria-label="Next highlight"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setBannerIdx((i) => (i + 1) % newReleases.length);
+                            }}
+                            className="p-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white transition"
+                          >
+                            <ChevronRight className="w-4 h-4" />
+                          </button>
+                        </>
+                      )}
+                      <div className="hidden sm:flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/15 text-xs font-semibold">
+                        <PlayCircle className="w-3.5 h-3.5" /> Study Now
+                      </div>
                     </div>
                   </div>
-                  <div className="flex gap-1.5 mt-4">
-                    {newReleases.map((item, i) => (
-                      <button
-                        key={item.id}
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setBannerIdx(i);
-                        }}
-                        className={`h-1.5 rounded-full transition-all ${
-                          i === bannerIdx ? 'w-8 bg-sky-300' : 'w-2.5 bg-white/30'
-                        }`}
-                      />
-                    ))}
+                  <div className="flex items-center justify-between mt-2.5 gap-2">
+                    <div className="flex gap-1.5">
+                      {newReleases.map((item, i) => (
+                        <button
+                          key={item.id}
+                          type="button"
+                          aria-label={`Highlight ${i + 1}`}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setBannerIdx(i);
+                          }}
+                          className={`h-1.5 rounded-full transition-all ${
+                            i === bannerIdx ? 'w-7 bg-sky-300' : 'w-2 bg-white/30'
+                          }`}
+                        />
+                      ))}
+                    </div>
+                    <span className="text-[10px] text-sky-200/80 sm:hidden">Swipe left/right</span>
                   </div>
                 </div>
               )}

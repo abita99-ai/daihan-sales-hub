@@ -8377,18 +8377,6 @@
       "backAudioUrl": "/flashcard-audio/fc-93_back.mp3?v=39"
     },
     {
-      "id": "fc-94",
-      "categoryId": "miscellaneous",
-      "term": "Apparatus",
-      "meaning": "Technical equipment or complete set of instruments arranged together for a scientific experiment or industrial task.",
-      "example": "Always inspect every joint in your distillation apparatus before applying vacuum or heat.",
-      "termKo": "실험 기구 / 장치 세트 (Apparatus)",
-      "meaningKo": "특정 실험이나 작업을 수행하기 위해 조합된 기구·장치 일체(a piece of laboratory apparatus).",
-      "exampleKo": "가열과 감압을 시작하기 전에 증류 장치(Apparatus)의 모든 연결 조인트를 먼저 점검하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-94_front.mp3?v=39",
-      "backAudioUrl": "/flashcard-audio/fc-94_back.mp3?v=39"
-    },
-    {
       "id": "fc-95",
       "categoryId": "miscellaneous",
       "term": "Electrophoresis",
@@ -8437,18 +8425,6 @@
       "backAudioUrl": "/flashcard-audio/fc-98_back.mp3?v=39"
     },
     {
-      "id": "fc-99",
-      "categoryId": "miscellaneous",
-      "term": "Gemination",
-      "meaning": "Doubling, twinning, or growing in matched pairs (used in biology for paired structures and linguistics for consonant doubling).",
-      "example": "In biological morphology, gemination describes cells or structures developing in paired twins.",
-      "termKo": "쌍생 / 중복 (Gemination)",
-      "meaningKo": "생물학에서 쌍을 이루어 자라는 쌍생 현상이나 언어학에서 음운·어구가 이중으로 중복되는 현상을 뜻하는 용어.",
-      "exampleKo": "생물 형태학에서 Gemination은 조직이나 구조가 한 쌍(Twin)으로 분화하는 현상을 가리킵니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-99_front.mp3?v=39",
-      "backAudioUrl": "/flashcard-audio/fc-99_back.mp3?v=39"
-    },
-    {
       "id": "fc-100",
       "categoryId": "miscellaneous",
       "term": "Reagent",
@@ -8483,18 +8459,6 @@
       "exampleKo": "배양기와 항온수조의 표시 온도 검증을 위해 교정된 기준 온도계(Thermometer)로 정기 점검하세요.",
       "frontAudioUrl": "/flashcard-audio/fc-102_front.mp3?v=39",
       "backAudioUrl": "/flashcard-audio/fc-102_back.mp3?v=39"
-    },
-    {
-      "id": "fc-103",
-      "categoryId": "miscellaneous",
-      "term": "Purify / Purification",
-      "meaning": "Process of removing contaminants, dissolved salts, or unwanted side products to obtain pure water, solvents, or biological compounds.",
-      "example": "Water purification plants combine filtration, deionization, and UV treatment to produce lab-grade ultrapure water.",
-      "termKo": "정화하다 / 정제 (Purify / Purification)",
-      "meaningKo": "물이나 시료 속에 섞여 있는 불순물·오염물질을 제거해 순수한 상태로 만드는 과정(Water Purification: 정수·정제).",
-      "exampleKo": "실험실 정수(Water Purification) 시스템은 여과·이온교환·UV 처리를 거쳐 초순수를 생산합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-103_front.mp3?v=39",
-      "backAudioUrl": "/flashcard-audio/fc-103_back.mp3?v=39"
     },
     {
       "id": "fc-104",
@@ -8591,18 +8555,6 @@
       "exampleKo": "감염성 우려가 있는 객담(Sputum) 검체는 생물안전작업대(BSC) 내에서 처리하고 고압멸균 폐기해야 합니다.",
       "frontAudioUrl": "/flashcard-audio/fc-111_front.mp3?v=39",
       "backAudioUrl": "/flashcard-audio/fc-111_back.mp3?v=39"
-    },
-    {
-      "id": "fc-112",
-      "categoryId": "miscellaneous",
-      "term": "Scoop",
-      "meaning": "Small shovel-like spoon or ladle used to transfer dry powders, granules, or reagents accurately onto a weighing boat.",
-      "example": "Use a clean stainless-steel powder scoop when dosing solid reagents on a 0.1 mg analytical balance.",
-      "termKo": "스쿠프 / 계량 숟갈 (Scoop)",
-      "meaningKo": "분말·과립형 시약이나 재료를 덜어낼 때 사용하는 작은 국자·삽 모양 도구 및 한 숟갈 분량.",
-      "exampleKo": "정밀 저울에서 분말 시약을 계량할 때는 정전기가 적은 스테인리스 스쿠프(Scoop)를 사용하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-112_front.mp3?v=39",
-      "backAudioUrl": "/flashcard-audio/fc-112_back.mp3?v=39"
     },
     {
       "id": "fc-113",

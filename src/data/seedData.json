@@ -7492,13 +7492,13 @@
       "id": "fc-01",
       "categoryId": "hotplates-stirrers",
       "term": "PID Control",
-      "meaning": "Feedback algorithm calculating heating rate to hit setpoint with zero overshoot.",
+      "meaning": "Proportional-Integral-Derivative feedback algorithm that calculates heating rate to hold setpoint temperature steadily with zero overshoot.",
       "example": "Use Digital PID hotplates when 1°C overshoot ruins synthesis.",
       "termKo": "PID 제어",
-      "meaningKo": "온도 상승 속도를 계산해 목표 온도를 초과하지 않고 정밀 유지하는 제어 방식",
+      "meaningKo": "비례·적분·미분(PID) 피드백으로 가열 속도를 계산해 목표 온도를 초과(오버슈트)하지 않고 정밀하게 유지하는 제어 방식",
       "exampleKo": "1°C 과열도 허용되지 않는 합성 실험에는 디지털 PID 핫플레이트를 제안하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-01_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-01_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-01_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-01_back.mp3?v=39"
     },
     {
       "id": "fc-02",
@@ -7509,32 +7509,32 @@
       "termKo": "열충격 저항성",
       "meaningKo": "급격한 온도 변화에도 깨지지 않고 버티는 글라스 세라믹 소재의 내구성",
       "exampleKo": "넥스트레마 글라스는 중앙이 550°C여도 가장자리는 상온을 유지하며 깨지지 않습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-02_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-02_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-02_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-02_back.mp3?v=39"
     },
     {
       "id": "fc-03",
       "categoryId": "hotplates-stirrers",
       "term": "BLAC / BLDC Motor",
-      "meaning": "Brushless motor with zero physical brush friction, preventing sparks and wear.",
+      "meaning": "Brushless AC/DC electric motor with zero physical brush contact friction, preventing ignition sparks and extending service life.",
       "example": "Recommend MSH500 with a BLAC motor inside fume hoods with flammable vapors.",
       "termKo": "브러시리스 모터(BLAC/BLDC)",
-      "meaningKo": "물리적 브러시 마찰이 없어 스파크가 발생하지 않는 고내구성 모터",
+      "meaningKo": "물리적 브러시 마찰이 없어 점화 스파크를 방지하고 수명이 긴 브러시리스 모터(BLAC/BLDC)",
       "exampleKo": "휘발성 용매가 있는 흄 후드에는 스파크 없는 BLAC 모터 탑재 MSH500을 추천하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-03_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-03_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-03_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-03_back.mp3?v=39"
     },
     {
       "id": "fc-04",
       "categoryId": "hotplates-stirrers",
       "term": "Dual K-Type Failsafe",
       "meaning": "Two independent sensors: primary PID control plus secondary hardware over-temp cutoff.",
-      "example": "If the primary sensor fails, the second K-Type sensor physically cuts power.",
+      "example": "If the primary sensor fails and thermal runaway starts, the secondary K-Type sensor immediately cuts main power.",
       "termKo": "듀얼 K-Type 안전 센서",
       "meaningKo": "주 제어 센서 외에 과열 시 전원을 물리적으로 차단하는 이중 안전 센서",
-      "exampleKo": "주 센서가 고장 나 열 폭주가 시작되면 보조 센서가 즉시 주 전원을 차단합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-04_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-04_back.mp3"
+      "exampleKo": "주 센서가 고장 나 열 폭주가 시작되면 보조 K-Type 센서가 즉시 주 전원을 차단합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-04_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-04_back.mp3?v=39"
     },
     {
       "id": "fc-05",
@@ -7545,44 +7545,44 @@
       "termKo": "달걀형 마그네틱 바",
       "meaningKo": "둥근 바닥 플라스크의 곡면에 완벽 밀착되도록 설계된 타원형 교반 막대",
       "exampleKo": "둥근 플라스크에는 달걀형 바를 써야 덜컹거림 없이 조용하게 회전합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-05_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-05_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-05_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-05_back.mp3?v=39"
     },
     {
       "id": "fc-06",
       "categoryId": "hotplates-stirrers",
       "term": "Cowie® Glass-Covered Bar",
-      "meaning": "Glass-encapsulated stir bar rated up to 400°C for strong acids (except HF).",
-      "example": "Switch to glass-covered bars above 327°C where PTFE Teflon melts.",
+      "meaning": "Borosilicate glass-encapsulated magnetic stir bar rated up to 400°C for strong acids (except hydrofluoric acid, HF).",
+      "example": "Switch to Cowie glass-covered bars above 300°C or with strong acids where PTFE coatings degrade.",
       "termKo": "유리 코팅 마그네틱 바",
-      "meaningKo": "테플론이 녹는 327°C 이상 고온 및 초강산 환경(불산 제외)용 특수 바",
-      "exampleKo": "500°C 핫플레이트에서 강산을 다룰 때는 유리 코팅 마그네틱 바가 필수입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-06_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-06_back.mp3"
+      "meaningKo": "테플론이 손상되는 고온(최대 400°C) 및 초강산 환경(단, 불산 HF 제외)에서 사용하는 붕규산 유리 코팅 교반 막대",
+      "exampleKo": "PTFE 코팅이 손상되는 300°C 이상 고온이나 강산 환경에서는 유리 코팅 마그네틱 바로 교체하세요.",
+      "frontAudioUrl": "/flashcard-audio/fc-06_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-06_back.mp3?v=39"
     },
     {
       "id": "fc-07",
       "categoryId": "overhead-stirrers",
       "term": "Viscosity (mPas)",
-      "meaning": "Fluid resistance to flow measured in millipascal-seconds (water ≈ 1, honey ≈ 10,000).",
+      "meaning": "Measure of a fluid's internal resistance to flow, expressed in mPas (water ≈ 1, honey ≈ 10,000).",
       "example": "OVS-G30 handles ultra-thick slurries up to 350,000 mPas.",
       "termKo": "점도 (mPas)",
-      "meaningKo": "유체의 끈적임 정도를 나타내는 단위(물 약 1, 꿀 약 10,000 mPas)",
+      "meaningKo": "유체가 흐를 때 저항하는 끈적임의 정도를 나타내는 점도 지표(단위 mPas: 물 약 1, 꿀 약 10,000 mPas)",
       "exampleKo": "OVS-G30은 최대 350,000 mPas의 초고점도 슬러리까지 교반합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-07_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-07_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-07_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-07_back.mp3?v=39"
     },
     {
       "id": "fc-08",
       "categoryId": "overhead-stirrers",
       "term": "Torque (Ncm)",
-      "meaning": "Rotational twisting force needed to spin an impeller through dense media.",
-      "example": "High gear-ratio motors deliver up to 800 Ncm of twisting force.",
+      "meaning": "Rotational twisting force measured in Ncm, required to keep an impeller turning smoothly through thick viscous media.",
+      "example": "60:1 planetary gear motors deliver up to 800 Ncm of twisting force.",
       "termKo": "토크 (Ncm)",
-      "meaningKo": "고점도 유체 속에서 임펠러를 돌리는 회전력(뉴턴·센티미터)",
-      "exampleKo": "60:1 유성 기어 감속기는 최대 800 Ncm의 강력한 회전 토크를 제공합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-08_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-08_back.mp3"
+      "meaningKo": "고점도 유체 속에서 임펠러가 멈추지 않고 회전하도록 미는 비틀림 회전력(단위: 뉴턴·센티미터, Ncm)",
+      "exampleKo": "60:1 유성 기어 감속 모터는 최대 800 Ncm의 강력한 회전 토크를 제공합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-08_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-08_back.mp3?v=39"
     },
     {
       "id": "fc-09",
@@ -7593,80 +7593,80 @@
       "termKo": "관통형(Push-Through) 샤프트",
       "meaningKo": "모터 본체를 움직이지 않고 교반봉 높이만 위아래로 조절할 수 있는 구조",
       "exampleKo": "관통형 샤프트 덕분에 비커를 교체할 때 모터를 풀 필요가 없습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-09_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-09_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-09_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-09_back.mp3?v=39"
     },
     {
       "id": "fc-10",
       "categoryId": "overhead-stirrers",
       "term": "Planetary Gear",
-      "meaning": "Compact high-ratio gear train multiplying motor torque for ultra-viscous pastes.",
+      "meaning": "Compact high-ratio gear train using sun-and-planet gears to multiply motor torque for stirring ultra-viscous pastes and slurries.",
       "example": "OVS-G30 uses a 60:1 planetary gear to reach 800 Ncm.",
       "termKo": "유성 기어 (Planetary Gear)",
-      "meaningKo": "모터의 회전력을 극대화해 초고점도 교반용 초고토크를 내는 감속 기어",
+      "meaningKo": "태양 기어와 유성 기어 조합으로 감속비를 높여 초고점도 페이스트·슬러리 교반용 초고토크를 생성하는 감속 기어",
       "exampleKo": "OVS-G30은 60:1 유성 기어로 800 Ncm 토크를 구현합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-10_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-10_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-10_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-10_back.mp3?v=39"
     },
     {
       "id": "fc-11",
       "categoryId": "shakers-mixers",
       "term": "Hemolysis",
-      "meaning": "Rupture of red blood cells from excessive shear stress, ruining blood samples.",
-      "example": "Pitch MixR-40 Tube Rollers instead of vortexers to prevent hemolysis.",
+      "meaning": "Rupture of red blood cell membranes caused by excessive mechanical shear stress or rough shaking, releasing hemoglobin and ruining blood samples.",
+      "example": "Pitch 360° gentle tube rollers like MixR-40 instead of vortexers to prevent hemolysis in blood labs.",
       "termKo": "용혈 (Hemolysis)",
-      "meaningKo": "과도한 흔들림으로 적혈구 세포막이 파열되어 혈액 시료가 손상되는 현상",
+      "meaningKo": "과도한 전단 응력이나 거친 흔들림으로 적혈구 세포막이 터져 헤모글로빈이 유출되며 혈액 시료가 손상되는 현상",
       "exampleKo": "혈액 검사실에는 용혈을 방지하는 360° 수평 회전 튜브 롤러 MixR-40을 제안하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-11_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-11_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-11_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-11_back.mp3?v=39"
     },
     {
       "id": "fc-12",
       "categoryId": "shakers-mixers",
       "term": "Orbital vs Reciprocating",
-      "meaning": "Circular swirling motion versus linear back-and-forth shaking.",
+      "meaning": "Orbital motion swirls flasks in a smooth horizontal circle for gentle mixing and aeration, whereas Reciprocating motion drives a linear back-and-forth stroke for vigorous extraction.",
       "example": "SHK-2.0 offers orbital swirling for aeration or reciprocating for extraction.",
       "termKo": "선회(Orbital) vs 왕복(Reciprocating)",
-      "meaningKo": "원형으로 돌리는 운동과 직선으로 앞뒤로 흔드는 진탕 운동의 구분",
-      "exampleKo": "세포 배양 산소 공급은 선회형, 강력한 용매 추출에는 왕복형이 유리합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-12_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-12_back.mp3"
+      "meaningKo": "선회(Orbital)는 수평 원형 회전으로 부드러운 혼합과 산소 공급에 적합하고, 왕복(Reciprocating)은 직선 앞뒤 운동으로 강력한 용매 추출에 적합합니다.",
+      "exampleKo": "SHK-2.0은 세포 배양 산소 공급용 선회형과 강력한 용매 추출용 왕복형을 모두 지원합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-12_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-12_back.mp3?v=39"
     },
     {
       "id": "fc-13",
       "categoryId": "shakers-mixers",
       "term": "Flocculation",
-      "meaning": "Coagulants clumping fine suspended dirt into heavy flocs during water treatment.",
+      "meaning": "Water treatment process where added coagulants cause fine suspended particles to clump together into larger, heavy flocs that settle out easily.",
       "example": "JTM6C Jar Tester's bottom fluorescent lights reveal flocculation instantly.",
       "termKo": "응집 (Flocculation)",
-      "meaningKo": "수처리 과정에서 응집제를 넣어 미세 부유 입자를 큰 덩어리(Floc)로 뭉치는 공정",
+      "meaningKo": "수처리 공정에서 응집제를 투입해 물속 미세 부유 입자들을 크고 무거운 덩어리(Floc)로 뭉쳐 가라앉히는 과정",
       "exampleKo": "JTM6C 자 테스터의 하부 조명은 탁한 물 속 응집 순간을 선명하게 보여줍니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-13_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-13_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-13_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-13_back.mp3?v=39"
     },
     {
       "id": "fc-14",
       "categoryId": "shakers-mixers",
       "term": "3D Electromagnetic Sieving",
-      "meaning": "Three-dimensional spiral pulse motion preventing brittle pharmaceutical powders from crushing.",
+      "meaning": "Three-dimensional vertical and circular electromagnetic pulse motion that separates particles cleanly without crushing brittle pharmaceutical powders.",
       "example": "CISA BA-200N handles both dry and wet API sieving gently.",
       "termKo": "3D 전자기 체질",
-      "meaningKo": "전자기 펄스로 3차원 나선형 움직임을 만들어 분말 파쇄를 막는 체 진동 방식",
+      "meaningKo": "전자기 펄스로 상하·회전 3차원 움직임을 만들어 부서지기 쉬운 제약 분말이 파쇄되지 않고 정밀 분급되도록 하는 체 진동 방식",
       "exampleKo": "제약 원료의약품(API)은 분말이 깨지지 않는 CISA 3D 체 진동기가 필수입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-14_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-14_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-14_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-14_back.mp3?v=39"
     },
     {
       "id": "fc-15",
       "categoryId": "homogenizers",
       "term": "Rotor-Stator Shearing",
-      "meaning": "High-speed inner blades (27,000 rpm) drawing tissue into a stationary slotted tube.",
-      "example": "Use HG-15D with HT1018 tool for rapid 10–1,000 ml homogenization.",
+      "meaning": "Mechanical homogenization where high-speed inner rotor blades (up to 27,000 rpm) draw tissue into a stationary slotted outer stator tube to shear and disperse samples rapidly.",
+      "example": "Use HG-15D (up to 27,000 rpm) with HT1018 tool for rapid 10–1,000 ml tissue homogenization.",
       "termKo": "로터-스테이터 전단",
-      "meaningKo": "초고속 회전 날이 고정 관 안으로 시료를 흡입해 찢어 분산시키는 원리",
-      "exampleKo": "HG-15D는 27,000 rpm 로터-스테이터 방식으로 조직을 빠르게 균질화합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-15_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-15_back.mp3"
+      "meaningKo": "초고속으로 회전하는 내부 날(로터, 최대 27,000 rpm)이 고정된 외부 슬롯 관(스테이터) 안으로 시료를 흡입해 강하게 전단·분산시키는 균질화 원리",
+      "exampleKo": "HG-15D는 최대 27,000 rpm과 HT1018 분산 툴 조합으로 10~1,000 mL 조직 시료를 빠르게 균질화합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-15_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-15_back.mp3?v=39"
     },
     {
       "id": "fc-16",
@@ -7677,20 +7677,20 @@
       "termKo": "초음파 공동현상 (Cavitation)",
       "meaningKo": "초음파 진동으로 미세 진공 기포가 생성·붕괴하며 충격파를 내는 물리 현상",
       "exampleKo": "UH-500의 공동현상은 단단한 세균 세포벽 파쇄와 나노입자 분산에 탁월합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-16_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-16_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-16_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-16_back.mp3?v=39"
     },
     {
       "id": "fc-17",
       "categoryId": "homogenizers",
       "term": "PTFE Pestle & Glass Mortar",
-      "meaning": "Precision Teflon pestle spinning at 200–5,000 rpm inside a borosilicate tube.",
+      "meaning": "Gentle tissue homogenization system using a precision PTFE (Teflon) pestle spinning at 200–5,000 rpm inside a tight-fitting borosilicate glass mortar tube.",
       "example": "Pair HS-30E with a Cowie® Tissue Grinder to keep organelles intact.",
       "termKo": "테플론 막자 & 유리 모르타르",
-      "meaningKo": "유리관 안에서 테플론 막자를 저속 고토크로 돌려 조직을 부드럽게 갈아내는 기구",
+      "meaningKo": "붕규산 유리관(모르타르) 내부에서 정밀 테플론 막자(페슬)가 200~5,000 rpm으로 회전하며 세포 소기관 손상을 최소화해 조직을 부드럽게 갈아내는 기구",
       "exampleKo": "세포 내 소기관을 보존하려면 HS-30E와 Cowie 티슈 그라인더 조합을 쓰세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-17_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-17_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-17_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-17_back.mp3?v=39"
     },
     {
       "id": "fc-18",
@@ -7701,44 +7701,32 @@
       "termKo": "방음 박스 (Sound Proof Box)",
       "meaningKo": "초음파 공동현상 시 발생하는 고주파 소음을 차단하는 전용 밀폐 박스",
       "exampleKo": "UH 시리즈는 높이 조절 테이블이 포함된 방음 박스를 기본 제공합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-18_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-18_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-18_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-18_back.mp3?v=39"
     },
     {
       "id": "fc-19",
       "categoryId": "centrifuges",
       "term": "RCF (Relative Centrifugal Force)",
-      "meaning": "Outward separating force expressed as multiples of Earth's gravity (× g).",
+      "meaning": "True outward separating force generated by a centrifuge rotor, expressed as multiples of Earth's gravity (× g) rather than rotational speed (RPM) alone.",
       "example": "Always verify required RCF (× g), not just RPM, when matching rotors.",
       "termKo": "상대원심력 (RCF / g-force)",
-      "meaningKo": "회전에 의해 발생하는 원심력을 지구 중력의 배수(× g)로 나타낸 값",
+      "meaningKo": "원심분리기 로터 회전에 의해 시료에 작용하는 실제 원심 분리력으로, 단순 회전수(RPM)가 아닌 지구 중력의 배수(× g)로 표기한 값",
       "exampleKo": "원심분리기 사양 확인 시 RPM뿐 아니라 프로토콜의 RCF(× g)를 꼭 확인하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-19_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-19_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-19_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-19_back.mp3?v=39"
     },
     {
       "id": "fc-20",
       "categoryId": "centrifuges",
       "term": "Supernatant",
-      "meaning": "Clear liquid layer sitting above the solid pellet after centrifugation.",
+      "meaning": "Clear liquid upper layer resting above the compacted solid pellet at the bottom of a tube after centrifugation.",
       "example": "Active -20°C cooling protects proteins in the supernatant from friction heat.",
       "termKo": "상등액 (Supernatant)",
-      "meaningKo": "원심분리 후 바닥에 가라앉은 침전물 위쪽에 남는 맑은 액체층",
+      "meaningKo": "원심분리 후 튜브 바닥에 가라앉은 고체 침전물(Pellet) 위쪽에 분리되어 남는 맑은 상층 액체",
       "exampleKo": "-20°C 냉장 원심분리기는 마찰열로 상등액 내 단백질이 변성되는 것을 막아줍니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-20_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-20_back.mp3"
-    },
-    {
-      "id": "fc-21",
-      "categoryId": "centrifuges",
-      "term": "Micro-Hematocrit",
-      "meaning": "Measurement of packed red blood cell volume % using tiny capillary tubes.",
-      "example": "CEF-MHT spins 24 capillary tubes at 12,000 rpm for hematocrit testing.",
-      "termKo": "마이크로 헤마토크릿",
-      "meaningKo": "모세관 튜브를 고속 회전시켜 혈액 내 적혈구 용적 비율을 측정하는 검사",
-      "exampleKo": "CEF-MHT는 24개 모세관 튜브를 12,000 rpm으로 돌려 헤마토크릿을 측정합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-21_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-21_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-20_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-20_back.mp3?v=39"
     },
     {
       "id": "fc-22",
@@ -7749,8 +7737,8 @@
       "termKo": "자연대류(G) vs 강제순환(F)",
       "meaningKo": "팬 없이 자연 열대류를 이용하는 방식과 내부 팬으로 공기를 순환시키는 방식",
       "exampleKo": "오픈 배지는 건조 방지를 위해 IG, 잦은 도어 개폐에는 3분 회복 IF를 선택하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-22_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-22_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-22_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-22_back.mp3?v=39"
     },
     {
       "id": "fc-23",
@@ -7761,8 +7749,8 @@
       "termKo": "3면 가열 구조 (3-Side Heating)",
       "meaningKo": "챔버의 좌·우·후면(또는 바닥) 3면에서 동시에 가열해 온도 편차를 없앤 설계",
       "exampleKo": "3면 가열 구조 덕분에 내부 모서리 냉점 없이 균일한 온도를 유지합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-23_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-23_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-23_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-23_back.mp3?v=39"
     },
     {
       "id": "fc-24",
@@ -7773,20 +7761,20 @@
       "termKo": "생화학적 산소 요구량 (BOD)",
       "meaningKo": "수질 오염도 측정을 위해 20°C에서 미생물이 소비하는 산소량을 재는 표준 시험",
       "exampleKo": "여름철 실온에서도 20°C를 유지하려면 냉각 기능이 있는 BOD 배양기가 필수입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-24_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-24_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-24_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-24_back.mp3?v=39"
     },
     {
       "id": "fc-25",
       "categoryId": "ovens-desiccators",
       "term": "Fluctuation vs Variation",
-      "meaning": "Fluctuation is stability at one point over time; Variation is uniformity across corners.",
+      "meaning": "Fluctuation measures temperature stability at a single point over time, whereas Spatial Variation measures temperature uniformity differences across corners inside a chamber.",
       "example": "SOF Forced-Air ovens achieve ±0.3°C fluctuation and ±1.0°C spatial variation.",
-      "termKo": "Fluctuation vs Variation",
-      "meaningKo": "Fluctuation은 한 지점의 시간별 변동폭, Variation은 챔버 내 공간 균일도",
+      "termKo": "온도 변동폭(Fluctuation) vs 공간 편차(Variation)",
+      "meaningKo": "Fluctuation은 챔버 내 한 지점의 시간에 따른 온도 변동폭이며, Variation은 챔버 각 모서리 위치 간의 온도 균일도 편차입니다.",
       "exampleKo": "SOF 강제순환 오븐은 ±0.3°C 안정도와 ±1.0°C 공간 균일도를 구현합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-25_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-25_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-25_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-25_back.mp3?v=39"
     },
     {
       "id": "fc-26",
@@ -7797,8 +7785,8 @@
       "termKo": "HEPA-H13 필터",
       "meaningKo": "공기 중 0.3µm 미세먼지와 오염 입자를 99.95% 포집하는 초고효율 필터",
       "exampleKo": "반도체·제약 클린룸 공정에는 HEPA-H13 필터가 탑재된 WOC 오븐을 제안합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-26_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-26_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-26_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-26_back.mp3?v=39"
     },
     {
       "id": "fc-27",
@@ -7809,20 +7797,20 @@
       "termKo": "불활성 가스 치환 (N2/Ar 퍼징)",
       "meaningKo": "질소나 아르곤 가스를 주입해 내부 산소와 습기를 밀어내 산화를 막는 기술",
       "exampleKo": "이차전지 연구실에서는 4개 챔버가 독립된 DeW4S 가스치환 데시케이터를 선호합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-27_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-27_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-27_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-27_back.mp3?v=39"
     },
     {
       "id": "fc-28",
       "categoryId": "ovens-desiccators",
       "term": "UV-Amber PMMA (520nm)",
-      "meaning": "Transparent amber acrylic blocking UV light at 520nm and below.",
+      "meaning": "Transparent amber-tinted acrylic (PMMA) panel engineered to filter out damaging UV wavelengths of 520 nm and below while letting users inspect samples inside.",
       "example": "DeADLL.UV protects photosensitive reagents and fluorescent dyes from light decay.",
       "termKo": "UV 차단 호박색 PMMA",
-      "meaningKo": "520nm 이하 자외선 영역을 차단해 감광성 시약 변질을 막는 투명 아크릴 패널",
+      "meaningKo": "내부 시료를 눈으로 확인하면서도 감광성 시약·형광 염료를 변질시키는 520nm 이하 자외선 파장을 차단하는 투명 호박색 아크릴(PMMA) 소재",
       "exampleKo": "형광 염료나 비타민 등 빛에 민감한 시료는 DeADLL.UV 모델에 보관하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-28_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-28_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-28_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-28_back.mp3?v=39"
     },
     {
       "id": "fc-29",
@@ -7833,20 +7821,20 @@
       "termKo": "MERV 프리필터",
       "meaningKo": "외부 먼지를 걸러내 깨끗한 열풍만 기구 내부로 불어넣는 건열풍 필터",
       "exampleKo": "DRYL-39는 기본 1개 장착 외에 여분 MERV 필터 2개를 추가로 제공합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-29_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-29_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-29_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-29_back.mp3?v=39"
     },
     {
       "id": "fc-30",
       "categoryId": "baths-circulators",
       "term": "External Circulation",
-      "meaning": "Pumping constant-temp fluid out through insulated hoses to external reactors.",
-      "example": "WCB pumps 5 L/min externally, while Heavy-Duty CHI chillers hit 27m lift.",
+      "meaning": "Pumping constant-temperature fluid out of a bath through insulated hoses to circulate across external reactors, condensers, or viscometers.",
+      "example": "WCB baths pump 5 L/min externally, while Heavy-Duty CHI chillers deliver up to 27 m lift head.",
       "termKo": "외부 순환 (External Circulation)",
-      "meaningKo": "항온수를 펌프로 끌어내어 실리콘·단열 호스를 통해 외부 반응기로 보내는 기능",
-      "exampleKo": "회전진공농축기나 자켓 반응기에 일정 온도의 유체를 공급할 때 필수 기능입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-30_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-30_back.mp3"
+      "meaningKo": "항온수·열매체를 펌프로 끌어내어 단열 호스를 통해 외부 반응기, 농축기 응축관, 점도계 등으로 순환 공급하는 기능",
+      "exampleKo": "WCB 항온수조는 분당 5L 외부 순환이 가능하며, CHI 칠러는 최대 27m 양정으로 외부 반응기와 농축기에 냉각수를 공급합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-30_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-30_back.mp3?v=39"
     },
     {
       "id": "fc-31",
@@ -7857,20 +7845,20 @@
       "termKo": "세라믹 화이버 단열재",
       "meaningKo": "250°C 고온 오일배스의 열이 외벽으로 전달되지 않도록 막는 50mm 초고온 단열재",
       "exampleKo": "WHB 오일배스는 50mm 세라믹 단열재로 에너지 손실과 작업자 화상을 방지합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-31_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-31_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-31_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-31_back.mp3?v=39"
     },
     {
       "id": "fc-32",
       "categoryId": "baths-circulators",
       "term": "Soxhlet Extraction",
-      "meaning": "Continuous solvent evaporation and condensation cycling to extract solids.",
+      "meaning": "Continuous reflux extraction method that repeatedly evaporates, condenses, and siphons hot solvent through a solid sample to extract lipids or target compounds.",
       "example": "WEB-4, WEB-6, and WEB-8 Extraction Baths fit 250–500ml Soxhlet flasks.",
       "termKo": "속슬렛 추출 (Soxhlet Extraction)",
-      "meaningKo": "용매를 증발·응축시켜 고체 시료에서 지방 등 성분을 연속 추출하는 표준 기법",
+      "meaningKo": "용매를 가열·증발·응축시켜 고체 시료층을 반복 순환시키며 지방이나 유효 성분을 연속 추출하는 표준 화학 추출법",
       "exampleKo": "WEB 4/6/8구 추출용 항온수조는 속슬렛 및 COD 측정 작업에 최적화되어 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-32_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-32_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-32_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-32_back.mp3?v=39"
     },
     {
       "id": "fc-33",
@@ -7881,92 +7869,80 @@
       "termKo": "초저온 동결 트랩 (Cold Trap)",
       "meaningKo": "진공 라인의 유해·부식성 증기를 영하 40~80°C로 얼려 펌프를 보호하는 장치",
       "exampleKo": "진공 오븐과 WCT-80을 함께 설치하면 진공 펌프 수명이 획기적으로 늘어납니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-33_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-33_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-33_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-33_back.mp3?v=39"
     },
     {
       "id": "fc-34",
       "categoryId": "blocks-mantles",
-      "term": "Peltier Cooling (HB-R48)",
-      "meaning": "Solid-state thermoelectric cooling without noisy compressors or refrigerants.",
-      "example": "HB-R48 uses dual Peltier elements to cool blocks rapidly down to -5°C.",
-      "termKo": "펠티어 열전 냉각",
-      "meaningKo": "컴프레서나 냉매 없이 전류로 열을 이동시켜 무소음·무진동 냉각을 구현하는 기술",
-      "exampleKo": "HB-R48은 듀얼 펠티어 소자로 블록 온도를 -5°C까지 빠르게 낮춥니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-34_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-34_back.mp3"
+      "term": "Peltier Cooling",
+      "meaning": "Solid-state thermoelectric cooling that transfers heat directly via electric current without noisy compressors, vibration, or chemical refrigerants.",
+      "example": "Cooling dry bath blocks use dual Peltier elements to chill tubes rapidly down to -5°C.",
+      "termKo": "펠티어 열전 냉각 (Peltier Cooling)",
+      "meaningKo": "컴프레서나 화학 냉매 없이 반도체 소자에 전류를 흘려 열을 이동시킴으로써 무소음·무진동 냉각을 구현하는 열전 냉각 기술",
+      "exampleKo": "냉각 겸용 드라이 블록은 듀얼 펠티어 소자를 이용해 블록 온도를 -5°C까지 빠르게 낮춥니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-34_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-34_back.mp3?v=39"
     },
     {
       "id": "fc-35",
       "categoryId": "blocks-mantles",
       "term": "Magnet Block Adhesion",
-      "meaning": "Tool-free magnetic mounting for swapping 24-hole dry bath blocks in seconds.",
+      "meaning": "Tool-free magnetic mounting mechanism that locks dry bath heating blocks into place by magnetic force, enabling block swaps in seconds without screws.",
       "example": "Techs swap blocks on HB-M24 and HB-MR24 with zero screws.",
       "termKo": "자석 흡착 블록 교체",
-      "meaningKo": "나사나 공구 없이 자석 방식으로 히팅 블록을 손쉽게 탈부착하는 기능",
+      "meaningKo": "드라이 배스 히팅 블록 교체 시 나사나 공구 없이 자석 흡착 방식으로 몇 초 만에 블록을 탈부착할 수 있는 편의 구조",
       "exampleKo": "HB-M24와 HB-MR24는 자석 흡착식으로 블록 교체 시간을 획기적으로 줄여줍니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-35_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-35_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-35_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-35_back.mp3?v=39"
     },
     {
       "id": "fc-36",
       "categoryId": "blocks-mantles",
       "term": "Bottom-Outlet Mantle",
-      "meaning": "Heating mantle with a bottom opening to accommodate reactor drain valves.",
+      "meaning": "Specialized heating mantle built with a center bottom opening so glass reaction vessels with lower drain valves can be emptied directly without removing the heater.",
       "example": "Pitch Bottom-Outlet mantles for 500ml–100L pilot glass reaction vessels.",
       "termKo": "하단 배출형 히팅맨틀",
-      "meaningKo": "반응조 하단의 배출 밸브가 그대로 통과할 수 있도록 바닥이 개방된 맨틀",
+      "meaningKo": "반응조 바닥 중앙이 개방되어 있어 히팅맨틀을 분리하지 않고도 반응기 하단 드레인 밸브를 통해 생성물을 바로 배출할 수 있는 특수 맨틀",
       "exampleKo": "하부 드레인 밸브가 있는 대용량 반응조에는 하단 배출형 맨틀을 제안해야 합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-36_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-36_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-36_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-36_back.mp3?v=39"
     },
     {
       "id": "fc-37",
       "categoryId": "blocks-mantles",
       "term": "Kjeldahl Digestion",
-      "meaning": "High-temp acid digestion method quantifying total nitrogen and protein content.",
+      "meaning": "Classic analytical method using high-temperature sulfuric acid digestion inside flask mantles to convert organic nitrogen into ammonium for total protein quantification.",
       "example": "3 & 6-place Multiuse Heating Mantles are ideal for Kjeldahl and reflux runs.",
       "termKo": "킬달 분해법 (Kjeldahl)",
-      "meaningKo": "진한 황산과 가열로 시료를 분해해 총 질소 및 단백질 함량을 정량하는 국제 표준법",
+      "meaningKo": "진한 황산과 고온 가열로 시료를 분해해 총 질소 및 단백질 함량을 정량하는 국제 표준 분석법",
       "exampleKo": "3·6구 다용도 히팅맨틀은 킬달 분해와 속슬렛 추출 반복 실험에 최적입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-37_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-37_back.mp3"
-    },
-    {
-      "id": "fc-38",
-      "categoryId": "evaporators",
-      "term": "Vacuum Boiling-Point Depression",
-      "meaning": "Lowering pressure inside a rotating flask so solvents evaporate gently at low temp.",
-      "example": "EVA02 evaporates fragile compounds under vacuum without thermal charring.",
-      "termKo": "감압 끓는점 하강",
-      "meaningKo": "진공으로 압력을 낮춰 열에 약한 물질이 타지 않도록 저온에서 용매를 증발시키는 원리",
-      "exampleKo": "회전진공농축기는 감압을 통해 물도 30°C 부근에서 부드럽게 증발시킵니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-38_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-38_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-37_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-37_back.mp3?v=39"
     },
     {
       "id": "fc-39",
       "categoryId": "evaporators",
       "term": "Power-Failure Auto-Lift",
       "meaning": "Motorized 195mm lift that automatically raises the flask out of the hot bath if power drops.",
-      "example": "EVA02/EVA05 protect high-value samples automatically during blackouts.",
+      "example": "EVA02 and EVA05 protect valuable samples automatically during sudden blackouts.",
       "termKo": "정전 시 자동 상승 리프트",
       "meaningKo": "전원이 차단되면 전동 리프트가 플라스크를 온수 수조 밖으로 자동 들어 올리는 안전 기능",
-      "exampleKo": "EVA02/05는 정전 시 195mm 자동 상승 기능으로 수개월간 합성한 시료를 보호합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-39_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-39_back.mp3"
+      "exampleKo": "EVA02/05는 갑작스러운 정전 시 195mm 자동 상승 기능으로 귀중한 시료가 손상되는 것을 방지합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-39_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-39_back.mp3?v=39"
     },
     {
       "id": "fc-40",
       "categoryId": "evaporators",
       "term": "DIN-29/32 vs ASTM-24/40",
-      "meaning": "European/Asian standard glass taper joint (DIN) vs North American standard (ASTM).",
+      "meaning": "Two regional standard tapered ground-glass joint sizes on rotary evaporators: European/Asian standard DIN-29/32 versus North American standard ASTM-24/40.",
       "example": "Stock EVA02-D29 for DIN labs and EVA02-A24 for ASTM labs.",
       "termKo": "DIN vs ASTM 글라스 조인트",
-      "meaningKo": "유럽·아시아 표준 규격(DIN-29/32)과 북미 표준 규격(ASTM-24/40)의 유리 연결부 규격",
+      "meaningKo": "회전진공농축기 유리 연결부의 지역별 테이퍼 조인트 표준 규격으로, 유럽·아시아용 DIN-29/32와 북미용 ASTM-24/40으로 구분됩니다.",
       "exampleKo": "북미 고객에게는 EVA02-A24를, 유럽·아시아 고객에게는 EVA02-D29를 제안하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-40_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-40_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-40_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-40_back.mp3?v=39"
     },
     {
       "id": "fc-41",
@@ -7977,8 +7953,8 @@
       "termKo": "진공 스위칭 밸브",
       "meaningKo": "시스템 전체 진공을 깨지 않고도 농축액·회수액을 연속 배출할 수 있는 밸브",
       "exampleKo": "대용량 WEV-1050은 진공 스위칭 밸브로 연속 증류 작업이 가능합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-41_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-41_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-41_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-41_back.mp3?v=39"
     },
     {
       "id": "fc-42",
@@ -7989,56 +7965,56 @@
       "termKo": "유리화 (Vitrification)",
       "meaningKo": "얼음 결정이 생기기 전에 물 분자를 유리처럼 매끄럽게 굳혀 세포 손상을 막는 동결법",
       "exampleKo": "-20°C는 얼음 결정이 세포를 찢지만, -95°C DuoFreez는 유리화로 DNA를 보존합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-42_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-42_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-42_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-42_back.mp3?v=39"
     },
     {
       "id": "fc-43",
       "categoryId": "freezers-fridges",
       "term": "Filter-Free Condenser",
-      "meaning": "Condenser design eliminating dust filters that clog and overheat compressors.",
+      "meaning": "Open-channel refrigeration condenser design that prevents dust accumulation without foam air filters, eliminating filter cleaning and preventing compressor overheating.",
       "example": "Filter-Free ULT freezers cut maintenance and lower compressor heat.",
       "termKo": "필터 프리 응축기",
-      "meaningKo": "먼지 필터 청소 없이도 방열 효율을 유지해 컴프레서 과열을 막는 구조",
+      "meaningKo": "먼지 거름망 필터 없이도 열교환 핀이 막히지 않도록 설계해 필터 청소 번거로움과 컴프레서 과열 고장을 막아주는 냉동 응축기 구조",
       "exampleKo": "필터 프리 설계는 유지보수 부담을 없애고 초저온 냉동고 수명을 늘려줍니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-43_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-43_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-43_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-43_back.mp3?v=39"
     },
     {
       "id": "fc-44",
       "categoryId": "freezers-fridges",
       "term": "Automatic Vacuum Breaker",
-      "meaning": "Pressure-equalization valve preventing vacuum door-lock after closing an ultra-cold door.",
+      "meaning": "Automated pressure-equalization valve on ULT freezers that relieves internal negative vacuum pressure created when ultra-cold air cools, letting operators reopen the door immediately.",
       "example": "Techs can reopen UniFreez doors immediately without waiting minutes.",
       "termKo": "자동 진공 해제 장치",
-      "meaningKo": "문을 닫은 직후 냉각 수축으로 생기는 문 잠김 현상을 즉시 해소해 주는 장치",
+      "meaningKo": "초저온 냉동고 도어를 닫은 직후 내부 공기 수축으로 생기는 진공 흡착을 자동 해소해 대기 시간 없이 즉시 문을 다시 열 수 있게 하는 압력 평형 장치",
       "exampleKo": "자동 진공 해제 장치 덕분에 시료를 넣은 직후에도 문을 바로 다시 열 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-44_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-44_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-44_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-44_back.mp3?v=39"
     },
     {
       "id": "fc-45",
       "categoryId": "freezers-fridges",
       "term": "Dual Eva-Defrost",
-      "meaning": "Alternating two evaporators to melt frost naturally with zero temperature spikes.",
+      "meaning": "Defrosting system that alternates two independent evaporators so frost melts naturally on one while the other keeps cooling, preventing temperature spikes.",
       "example": "SMART Ref.B Blood Bank Fridges keep 4°C±2°C rock-steady during defrost.",
       "termKo": "교대 이중 증발기 제상",
-      "meaningKo": "두 개의 증발기가 번갈아 자연 제상을 수행해 열 충격 없이 성에를 제거하는 기술",
-      "exampleKo": "혈액 냉장고 Ref.B는 이중 제상으로 제상 중에도 온도 급등을 원천 차단합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-45_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-45_back.mp3"
+      "meaningKo": "두 개의 독립 증발기가 번갈아 가동되며 한쪽이 냉각하는 동안 다른 쪽 성에를 자연 제상해 온도 상승 없이 정밀 온도를 지키는 기술",
+      "exampleKo": "SMART Ref.B 혈액 냉장고는 이중 제상 기술로 제상 중에도 4°C±2°C를 흔들림 없이 유지합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-45_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-45_back.mp3?v=39"
     },
     {
       "id": "fc-46",
       "categoryId": "sterilizers",
-      "term": "Rapid Cooling System (SteD)",
-      "meaning": "High-power cooling fan dropping a 230°C dry-heat sterilizer to 50°C in ~50 minutes.",
-      "example": "Clinics retrieve sterilized dental and surgical tools much faster with SteD.",
-      "termKo": "급속 냉각 시스템 (SteD)",
-      "meaningKo": "멸균 종료 후 230°C 챔버를 약 50분 만에 50°C로 식혀주는 전용 냉각 팬",
-      "exampleKo": "치과·병원에서는 멸균 후 기구를 바로 꺼낼 수 있는 SteD 급속 냉각을 선호합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-46_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-46_back.mp3"
+      "term": "Rapid Cooling System",
+      "meaning": "High-power forced cooling fan integrated into dry-heat sterilizers to drop chamber temperature from 230°C down to a safe 50°C in roughly 50 minutes after sterilization.",
+      "example": "Clinics retrieve sterilized dental and surgical tools much faster thanks to the built-in rapid cooling fan.",
+      "termKo": "급속 냉각 시스템 (Rapid Cooling)",
+      "meaningKo": "건열 멸균 종료 후 고출력 냉각 팬으로 230°C 챔버를 약 50분 만에 안전한 50°C 수준으로 빠르게 식혀주는 전용 냉각 시스템",
+      "exampleKo": "치과·병원에서는 멸균 후 기구를 기다리지 않고 바로 꺼낼 수 있는 급속 냉각 팬 시스템을 선호합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-46_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-46_back.mp3?v=39"
     },
     {
       "id": "fc-47",
@@ -8049,140 +8025,44 @@
       "termKo": "저온 플라즈마 멸균",
       "meaningKo": "50~60°C 저온 과산화수소 증기로 열에 약한 의료기기를 독성 잔류물 없이 멸균",
       "exampleKo": "고가 연성 내시경이나 플라스틱 기구는 스팀 대신 18L 플라즈마 멸균기를 제안하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-47_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-47_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-47_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-47_back.mp3?v=39"
     },
     {
       "id": "fc-48",
       "categoryId": "balances-scales",
       "term": "Readability [d]",
-      "meaning": "Smallest weight increment a balance can display (e.g., 0.01 mg Semi-Micro, 0.1 mg Analytical).",
+      "meaning": "Smallest weight increment a balance can display digitally (for example, 0.01 mg on Semi-Micro balances or 0.1 mg on Analytical balances).",
       "example": "Kern® ABP 100-5M reads down to 0.01 mg for trace pharmaceutical weighing.",
       "termKo": "최소표시 [d] (Readability)",
-      "meaningKo": "저울 화면에 표시되는 가장 작은 무게 눈금 단위(0.01 mg 세미마이크로 등)",
+      "meaningKo": "전자저울 화면에 표시할 수 있는 가장 작은 무게 눈금 단위(예: 세미마이크로 0.01 mg, 분석천평 0.1 mg)",
       "exampleKo": "미량 의약품 계량에는 최소표시 0.01 mg급 Kern ABP 100-5M을 추천하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-48_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-48_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-48_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-48_back.mp3?v=39"
     },
     {
       "id": "fc-49",
       "categoryId": "balances-scales",
       "term": "Auto Internal Calibration (Int-CAL)",
-      "meaning": "Built-in motorized calibration weight adjusting automatically for temperature drift.",
+      "meaning": "Built-in motorized calibration weight system that automatically adjusts balance accuracy whenever ambient temperature shifts or set time intervals elapse.",
       "example": "Int-CAL keeps 0.01 mg analytical balances accurate without manual weights.",
       "termKo": "자동 내부교정 (Int-CAL)",
-      "meaningKo": "내장 분동으로 온도 변화 등에 따른 오차를 자동 보정해 주는 정밀 기능",
+      "meaningKo": "내장된 전동 분동을 이용해 주변 온도 변화나 일정 시간 경과에 따른 계량 오차를 자동으로 보정해 주는 정밀 기능",
       "exampleKo": "초정밀 분석천평은 외부 분동 없이도 정확도를 유지하는 Int-CAL 모델이 유리합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-49_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-49_back.mp3"
+      "frontAudioUrl": "/flashcard-audio/fc-49_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-49_back.mp3?v=39"
     },
     {
       "id": "fc-50",
       "categoryId": "balances-scales",
       "term": "Halogen Moisture Analyzer",
-      "meaning": "Rapid loss-on-drying instrument measuring % moisture in 1–110g samples at 1 mg readability.",
+      "meaning": "Fast loss-on-drying instrument using a 400 W halogen lamp and built-in 1 mg balance to measure sample moisture percentage (1–110 g) within minutes.",
       "example": "QC labs get moisture % results in minutes instead of waiting hours in an oven.",
       "termKo": "할로겐 수분측정기",
-      "meaningKo": "할로겐 램프로 시료를 가열하면서 무게 감소량을 실시간 계산해 수분 함량(%)을 측정",
+      "meaningKo": "고출력 할로겐 램프로 시료(1~110g)를 급속 가열하며 1mg 단위로 무게 감소량을 실시간 계산해 수분 함량(%)을 몇 분 만에 측정하는 분석기",
       "exampleKo": "품질관리 현장에서 수 시간 걸리는 오븐 건조 대신 몇 분 만에 수분(%)을 측정합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-50_front.mp3",
-      "backAudioUrl": "/flashcard-audio/fc-50_back.mp3"
-    },
-    {
-      "id": "fc-51",
-      "categoryId": "ovens-desiccators",
-      "term": "Drying Chamber (DRYG / DRYF)",
-      "meaning": "Practical low-temperature dryer up to 90°C (±1.0°C) with default door viewing window in 105L & 155L.",
-      "example": "Use DRYG (fanless gravity) for light powders and DRYF (forced-air fan) for fast drying of wet glassware.",
-      "termKo": "드라잉 챔버 (DRYG / DRYF 시리즈)",
-      "meaningKo": "최대 90°C(±1.0°C) 실용 저온 건조기로 105·155L 용량과 도어 투시창을 기본 탑재합니다.",
-      "exampleKo": "날리기 쉬운 분말은 무풍 자연대류 DRYG를, 물기 많은 초자류 급속 건조는 강제순환 DRYF를 제안합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-51_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-51_back.mp3?v=25"
-    },
-    {
-      "id": "fc-52",
-      "categoryId": "incubators",
-      "term": "Incubator (ThermoStable™ IG / IF / SIF)",
-      "meaning": "Precision bioreactor (R.T.+5~70°C, ±0.2°C at 37°C) with 3-side heating zone for cell & microbe growth.",
-      "example": "Choose IG (gravity) to prevent agar dry-out, or IF/SIF (forced-air) for <3-minute temp recovery after door opening.",
-      "termKo": "정밀 배양기 (ThermoStable™ IG / IF / SIF)",
-      "meaningKo": "최고 온도 70°C지만 37°C 기준 ±0.2°C 최고 정밀도와 3면 가열을 갖춘 세포·미생물 배양기입니다.",
-      "exampleKo": "배지 건조·포자 비산 방지는 IG(자연대류), 도어 개방 후 3분 내 급속 복원은 IF/SIF(강제순환)를 선택합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-52_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-52_back.mp3?v=25"
-    },
-    {
-      "id": "fc-53",
-      "categoryId": "ovens-desiccators",
-      "term": "Drying Oven (ON / SON & OF / SOF)",
-      "meaning": "High-temp drying & baking oven (Gravity ON/SON up to 230°C; Forced OF/SOF up to 250°C) with 3-side heating & double-latch lock.",
-      "example": "S-series (SON/SOF) adds a 4-inch Smart-Lab™ touchscreen, WiRe™ mobile remote control, and USB data logging.",
-      "termKo": "정밀 건조기 / 오븐 (ON/SON & OF/SOF)",
-      "meaningKo": "230°C(자연대류 ON/SON)~250°C(강제순환 OF/SOF) 고온 건조·베이킹 장비로 3면 가열 및 이중 래치 도어를 적용했습니다.",
-      "exampleKo": "S 시리즈(SON/SOF)는 4인치 풀터치스크린, WiRe™ 모바일 원격 제어, 자동 데이터 로깅을 지원합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-53_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-53_back.mp3?v=25"
-    },
-    {
-      "id": "fc-54",
-      "categoryId": "sterilizers",
-      "term": "Dry-Heat Sterilizer (SteD-17 / 30 / 50)",
-      "meaning": "Medical & lab forced-air dry-heat sterilizer up to 230°C (17/32/50L) with 3-side heating, preset cycles, rapid cooling & thermal printer.",
-      "example": "SteD sterilizes at 190°C (3 min) or 160°C (1 hr), cools to 50°C in ~50 minutes, and prints validation records.",
-      "termKo": "건열 멸균기 (SteD-17 / 30 / 50 시리즈)",
-      "meaningKo": "최대 230°C 3면 강제순환 건열 멸균기(17/32/50L)로 프리셋, 급속 냉각, 써멀 프린터를 모두 갖췄습니다.",
-      "exampleKo": "190°C 3분 / 160°C 1시간 원터치 멸균 후 약 50분 만에 50°C까지 급속 냉각하고 멸균 기록을 출력합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-54_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-54_back.mp3?v=25"
-    },
-    {
-      "id": "fc-55",
-      "categoryId": "ovens-desiccators",
-      "term": "4 Major Thermal Lines Comparison & Model Codes",
-      "meaning": "Chamber (90°C) vs Incubator (70°C, ±0.2°C) vs Oven (230~250°C) vs SteD Sterilizer (230°C + rapid cool & printer).",
-      "example": "Decode DAIHAN codes: I=Incubator, O=Oven, Ste=Sterilizer; G=Gravity, F=Forced; S=Smart 4-inch Touch + WiRe™.",
-      "termKo": "DAIHAN 4대 주요 장비군(드라잉 챔버·배양기·건조기·건열 멸균기) 비교 정리",
-      "meaningKo": "온도/정밀도/목적(90°C 저온건조 vs 70°C ±0.2°C 배양 vs 230~250°C 고온건조 vs 230°C 멸균+급속냉각·프린터)으로 구분합니다.",
-      "exampleKo": "모델명 알파벳 약어: I(배양기)·O(오븐)·Ste(멸균기), G(자연대류)·F(강제순환), S(스마트 터치+WiRe™ 앱)로 즉시 구분됩니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-55_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-55_back.mp3?v=25"
-    },
-    {
-      "id": "fc-56",
-      "categoryId": "hotplates-stirrers",
-      "term": "Magnetic Stirrer Bars: Plain & Octagonal",
-      "meaning": "Plain Bar (L15~80mm, smooth cylinder) handles routine beakers; Octagonal Bar (L13~75mm) has 8 edges + center pivot ring for strong vortex.",
-      "example": "Choose Octagonal bars when you need lower friction against the beaker floor and a deeper mixing vortex.",
-      "termKo": "마그네틱 바 종류 ①: 플레인형 & 옥타고날형",
-      "meaningKo": "플레인형(L15~80mm)은 원통형 범용 바이며, 옥타고날형(L13~75mm)은 8각 모서리와 중앙 피봇 링으로 와류(Vortex)를 극대화합니다.",
-      "exampleKo": "일반 비커·플라스크 기본 교반에는 플레인형을, 바닥 마찰 감소와 강한 와류가 필요할 때는 옥타고날형을 사용합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-56_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-56_back.mp3?v=25"
-    },
-    {
-      "id": "fc-57",
-      "categoryId": "hotplates-stirrers",
-      "term": "Magnetic Stirrer Bars: Oval, Cross & Cowie® Glass",
-      "meaning": "Oval/Egg (L10~70mm) fits round-bottom flasks; Cross (L10~60mm) lifts heavy suspensions; Cowie® Glass-Covered (L6~60mm) resists up to 400°C.",
-      "example": "Use Cowie® borosilicate glass-covered bars for extreme heat or super-acids where PTFE coatings degrade (except HF).",
-      "termKo": "마그네틱 바 종류 ②: 오발형, 크로스형 & 고온 글라스 바",
-      "meaningKo": "오발형(둥근바닥플라스크 밀착), 크로스형(고점도·침전물 현탁액용 깊은 와류), Cowie® 글라스 커버 바(최대 400°C·초강산용)로 구분됩니다.",
-      "exampleKo": "고온(최대 400°C)이나 초강산 반응에서는 PTFE 손상을 막는 유리 캡슐 바(단, 불산 HF 제외)를 사용합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-57_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-57_back.mp3?v=25"
-    },
-    {
-      "id": "fc-58",
-      "categoryId": "hotplates-stirrers",
-      "term": "Magnetic Bar Selection: Vessel & Size Matching",
-      "meaning": "Match bar shape to vessel bottom (flat → Octagonal/Plain; curved → Oval; slurry → Cross) and size length to ~60–75% of vessel ID.",
-      "example": "On MS-20D/MS-20A (180×180mm plate), a 3cm bar is included and bars up to 5cm are supported for 20L stirring.",
-      "termKo": "마그네틱 바 비교 & 규격 선택 기준",
-      "meaningKo": "용기 바닥 형태(평저=옥타고날/플레인, 둥근바닥=오발, 고점도=크로스)와 내경의 60~75% 길이에 맞춰 선정합니다.",
-      "exampleKo": "대표 자력교반기 MS-20D/MS-20A는 3cm 바가 기본 포함되며 최대 5cm 바까지(최대 20L 교반) 지원합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-58_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-58_back.mp3?v=25"
+      "frontAudioUrl": "/flashcard-audio/fc-50_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-50_back.mp3?v=39"
     },
     {
       "id": "fc-59",
@@ -8193,8 +8073,8 @@
       "termKo": "마그네틱 바 사용 시 주의점 (탈조·고온·불산)",
       "meaningKo": "급가속 시 자력이 풀리는 탈조(Spin-out)에 주의하고, PTFE는 ~260°C 이하로 제한하며 글라스 바는 불산(HF)에 사용 금지입니다.",
       "exampleKo": "세라믹/유리 상판 충격 방지를 위해 바를 비스듬히 투입하고, 디지털 모델의 소프트 스타트와 회수 봉(Retriever) 사용을 권장합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-59_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-59_back.mp3?v=25"
+      "frontAudioUrl": "/flashcard-audio/fc-59_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-59_back.mp3?v=39"
     },
     {
       "id": "fc-60",
@@ -8205,8 +8085,8 @@
       "termKo": "교반(Stirring) vs 진탕(Shaking) 비교",
       "meaningKo": "Stirring은 내부 바/임펠러로 고전단·고점도(최대 350,000 mPas) 단일 용기 혼합을, Shaking은 용기 전체를 흔들어 저전단·다량 배양을 수행합니다.",
       "exampleKo": "화학 용해·고점도 합성은 교반기(Stirrer), 전단에 민감한 세포 배양·통기·다수 플라스크/젤 염색은 쉐이커(Shaker)를 추천합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-60_front.mp3?v=25",
-      "backAudioUrl": "/flashcard-audio/fc-60_back.mp3?v=25"
+      "frontAudioUrl": "/flashcard-audio/fc-60_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-60_back.mp3?v=39"
     },
     {
       "id": "fc-61",
@@ -8217,32 +8097,20 @@
       "termKo": "임펠러 (Impeller)",
       "meaningKo": "교반기 샤프트에 장착되어 회전을 통해 액체를 밀어내고 혼합하는 날개 바퀴 또는 교반 날개.",
       "exampleKo": "저점도 용액에는 프로펠러형 임펠러를, 고점도 페이스트에는 앵커형 임펠러를 선택하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-61_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-61_back.mp3?v=38"
-    },
-    {
-      "id": "fc-62",
-      "categoryId": "shakers-mixers",
-      "term": "Vortex / Vortex Mixer",
-      "meaning": "Swirling whirlpool motion created in a liquid; benchtop mixers spin tube bases rapidly to form a vortex.",
-      "example": "Touch the microtube gently onto the vortex mixer cup to mix reagents in seconds.",
-      "termKo": "볼텍스 / 소용돌이 (Vortex)",
-      "meaningKo": "액체 속에 형성되는 회전 소용돌이 운동 및 튜브 바닥을 고속 진동시켜 시약을 즉시 섞는 장비.",
-      "exampleKo": "마이크로튜브를 볼텍스 믹서 컵에 가볍게 누르면 몇 초 만에 시약이 균일하게 섞입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-62_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-62_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-61_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-61_back.mp3?v=39"
     },
     {
       "id": "fc-63",
       "categoryId": "shakers-mixers",
       "term": "Rockers vs Rotators",
       "meaning": "Rockers tilt gently up and down like a seesaw; Rotators invert tubes continuously 360° vertically or at a tilt angle.",
-      "example": "Choose a rocker for blot staining trays and a 360° rotator for blood tube gentle inversion.",
+      "example": "Choose a rocker for blot staining trays and a 360° rotator for gentle inversion of blood tubes.",
       "termKo": "락커(Rockers) vs 로테이터(Rotators)",
       "meaningKo": "락커는 시소처럼 위아래로 완만히 틸팅하는 진탕기이고, 로테이터는 수직 또는 경사각으로 360° 천천히 뒤집으며 회전하는 혼합기입니다.",
       "exampleKo": "블롯 염색 트레이에는 락커를, 혈액 튜브의 부드러운 전도 혼합에는 360° 로테이터를 추천하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-63_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-63_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-63_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-63_back.mp3?v=39"
     },
     {
       "id": "fc-64",
@@ -8253,20 +8121,8 @@
       "termKo": "배플 / 칸막이 (Baffle)",
       "meaningKo": "액체·빛·소리의 흐름을 차단하거나 회전 와류를 깨뜨려 교반·산소 용존 효율을 높이는 내부 칸막이 또는 요철.",
       "exampleKo": "오비탈 쉐이커에서 배플이 있는 삼각플라스크를 사용하면 기체-액체 산소 전달 효율이 크게 높아집니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-64_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-64_back.mp3?v=38"
-    },
-    {
-      "id": "fc-65",
-      "categoryId": "shakers-mixers",
-      "term": "Jar (Wide-Mouth Container)",
-      "meaning": "Wide-mouthed cylindrical glass or plastic vessel used for sample storage and multi-position water treatment Jar Testers.",
-      "example": "A 6-position Jar Tester compares coagulant dosages simultaneously across identical 1-liter jars.",
-      "termKo": "자 / 단지 (Jar)",
-      "meaningKo": "입구가 넓은 원통형 병·단지로, 시약 보관이나 수질 응집 시험(Jar Test)용 표준 용기로 쓰입니다.",
-      "exampleKo": "6구 자 테스터(Jar Tester)는 동일한 1리터 자(Jar)에서 응집제 투입량을 동시에 비교 평가할 때 사용합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-65_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-65_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-64_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-64_back.mp3?v=39"
     },
     {
       "id": "fc-66",
@@ -8277,8 +8133,8 @@
       "termKo": "균질화하다 (Homogenize)",
       "meaningKo": "서로 섞이지 않거나 불균일한 시료(미생물·단백질·세포·시약)를 균일한 상태(Homogenized)로 파쇄·혼합하는 과정.",
       "exampleKo": "조직 시료를 고르게 균질화해야 재현성 높은 단백질 추출 수율을 얻을 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-66_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-66_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-66_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-66_back.mp3?v=39"
     },
     {
       "id": "fc-67",
@@ -8289,56 +8145,44 @@
       "termKo": "원추형 관 / 코니칼 튜브 (Conical Tube)",
       "meaningKo": "바닥이 원뿔 모양으로 좁아져 원심분리 후 침전물(Pellet)을 한 점에 깔끔하게 모으기 좋은 15/50mL 표준 튜브.",
       "exampleKo": "스윙아웃 로터에 50mL 코니칼 튜브를 원심분리하면 세포가 바닥 끝부분에 깔끔히 모입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-67_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-67_back.mp3?v=38"
-    },
-    {
-      "id": "fc-68",
-      "categoryId": "centrifuges",
-      "term": "Serum",
-      "meaning": "Clear yellowish fluid separated from clotted blood after centrifugation, containing proteins and antibodies without clotting factors.",
-      "example": "Clinical centrifuges spin coagulated blood tubes for 10 minutes to harvest clean serum.",
-      "termKo": "혈청 / 장액 (Serum)",
-      "meaningKo": "혈액이 응고된 뒤 원심분리로 분리되는 투명한 황색 액체 성분(면역 혈청, 항체 검사 등에 활용).",
-      "exampleKo": "임상 원심분리기로 응고 혈액 튜브를 10분간 회전시켜 맑은 혈청(Serum)을 분리합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-68_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-68_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-67_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-67_back.mp3?v=39"
     },
     {
       "id": "fc-69",
       "categoryId": "incubators",
       "term": "TC-Treated (Tissue Culture-Treated)",
-      "meaning": "Plasma or corona surface treatment converting hydrophobic polystyrene labware into hydrophilic surfaces so adherent cells attach and grow.",
-      "example": "Adherent mammalian cells fail to attach in standard dishes unless TC-treated cultureware is used.",
+      "meaning": "Special surface treatment on plastic dishes and plates so cells stick to the bottom and grow easily.",
+      "example": "Use TC-treated dishes for growing cells that need to attach to the plate surface.",
       "termKo": "조직 배양 표면 처리 (TC-Treated)",
-      "meaningKo": "소수성 폴리스티렌 배양 용기 표면을 플라즈마·코로나 처리해 친수성으로 개질함으로써 부착성 세포가 바닥에 잘 붙어 자라게 한 처리.",
-      "exampleKo": "부착성 세포는 일반 플라스틱 디쉬에서는 떠다니므로 반드시 TC-Treated 처리된 배양 용기를 사용해야 합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-69_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-69_back.mp3?v=38"
+      "meaningKo": "플라스틱 배양 용기 표면을 특수 처리해 세포가 바닥에 잘 붙어 자라도록 만든 기술",
+      "exampleKo": "바닥에 붙어 자라는 세포를 배양할 때는 반드시 TC-Treated 처리된 용기를 추천하세요.",
+      "frontAudioUrl": "/flashcard-audio/fc-69_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-69_back.mp3?v=39"
     },
     {
       "id": "fc-70",
-      "categoryId": "incubators",
+      "categoryId": "miscellaneous",
       "term": "Mammalian (Cell Culture)",
       "meaning": "Relating to mammals; in cell biology, mammalian cell culture requires tightly controlled 37°C warmth, humidity, and 5% CO2.",
       "example": "CO2 incubators maintain exact pH and temperature for sensitive mammalian cell lines.",
       "termKo": "포유류의 / 포유류 세포 (Mammalian)",
       "meaningKo": "포유류와 관련된 생명과학 용어로, 포유류 세포 배양은 정밀한 37°C 항온·고습도·5% CO2 환경이 필수입니다.",
       "exampleKo": "CO2 배양기는 민감한 포유류 세포주(Mammalian Cell)의 pH와 온도를 정밀하게 유지합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-70_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-70_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-70_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-70_back.mp3?v=39"
     },
     {
       "id": "fc-71",
-      "categoryId": "incubators",
+      "categoryId": "miscellaneous",
       "term": "Aerobic",
-      "meaning": "Requiring or taking place in the presence of free oxygen (used for aerobic microbes, cellular respiration, or exercise).",
+      "meaning": "Requiring or taking place in the presence of free oxygen, such as aerobic bacteria and cell respiration (opposite of anaerobic).",
       "example": "Shaking incubators aerate liquid broths continuously to accelerate aerobic bacterial growth.",
       "termKo": "호기성의 / 유산소의 (Aerobic)",
-      "meaningKo": "생존 및 대사 과정에서 산소를 필요로 하는 성질(호기성 미생물 배양 및 유산소 호흡).",
+      "meaningKo": "생존과 대사 과정에 산소가 필요한 성질(호기성 미생물 배양 및 유산소 호흡, 반대는 혐기성 Anaerobic).",
       "exampleKo": "진탕 배양기는 액체 배지에 산소를 지속적으로 공급해 호기성 박테리아의 증식을 촉진합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-71_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-71_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-71_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-71_back.mp3?v=39"
     },
     {
       "id": "fc-72",
@@ -8349,20 +8193,8 @@
       "termKo": "이슬점 (Dew-Point)",
       "meaningKo": "공기 중 수증기가 포화 상태에 도달해 물방울(응결)로 맺히기 시작하는 온도 기준.",
       "exampleKo": "항온항습기 운용 시 이슬점(Dew-Point) 이하로 급랭하지 않도록 제어해야 시료 표면 결로를 막을 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-72_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-72_back.mp3?v=38"
-    },
-    {
-      "id": "fc-73",
-      "categoryId": "ovens-desiccators",
-      "term": "Desiccator Cabinet",
-      "meaning": "Airtight dry storage cabinet protecting moisture- or oxygen-sensitive reagents, precision optics, and electronics using silica gel, N2 gas, or electronic dehumidification.",
-      "example": "Daihan offers 33 L manual, gas-exchangeable, 3 W auto-dry, and UV-blocking desiccator cabinets.",
-      "termKo": "데시케이터 건조 보관함 (Desiccator)",
-      "meaningKo": "습기·산소에 취약한 시료, 시약, 정밀 전자부품, 광학 렌즈를 실리카겔·가스치환·전자제습 방식으로 건조 보관하는 밀폐 캐비닛.",
-      "exampleKo": "대한과학은 범용 33L부터 대용량 가스치환형, 자동제습형, UV 차단형까지 다양한 데시케이터를 제공합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-73_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-73_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-72_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-72_back.mp3?v=39"
     },
     {
       "id": "fc-74",
@@ -8373,8 +8205,8 @@
       "termKo": "PMMA (폴리메틸 메타크릴레이트 / 아크릴)",
       "meaningKo": "빛 투과율 92% 이상의 고투명 엔지니어링 아크릴 플라스틱으로, 일반 유리보다 가볍고 충격에 잘 깨지지 않는 소재.",
       "exampleKo": "PMMA 재질의 데시케이터는 유리보다 맑은 시인성과 뛰어난 내파손성을 동시에 제공합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-74_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-74_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-74_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-74_back.mp3?v=39"
     },
     {
       "id": "fc-75",
@@ -8385,8 +8217,8 @@
       "termKo": "비활성 / 불활성 기체 (Inert Gas)",
       "meaningKo": "다른 원소와 화학 반응을 일으키지 않는 안정한 성질 및 질소·아르곤·헬륨·네온 같은 비활성 가스.",
       "exampleKo": "진공 오븐 내부를 불활성 가스로 치환하면 고온 건조 중 시료 산화를 원천 차단할 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-75_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-75_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-75_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-75_back.mp3?v=39"
     },
     {
       "id": "fc-76",
@@ -8397,8 +8229,8 @@
       "termKo": "항온 (Constant Temperature)",
       "meaningKo": "주변 기온 변화에도 내부 시스템 온도가 일정하게 유지되는 상태로, 효소 반응 및 세포 대사에 필수입니다.",
       "exampleKo": "효소 활성 실험에서는 37°C 항온 상태를 흔들림 없이 유지하는 정밀 항온수조가 필수적입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-76_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-76_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-76_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-76_back.mp3?v=39"
     },
     {
       "id": "fc-77",
@@ -8409,8 +8241,8 @@
       "termKo": "비열 (Specific Heat Capacity)",
       "meaningKo": "물질 1g의 온도를 1°C 올리는 데 필요한 열량으로, 물은 비열이 매우 커 온도가 쉽게 요동치지 않는 이상적인 열 완충재입니다.",
       "exampleKo": "물은 공기보다 비열이 훨씬 커서 항온수조가 외부 열 변화에도 안정적인 온도를 유지합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-77_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-77_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-77_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-77_back.mp3?v=39"
     },
     {
       "id": "fc-78",
@@ -8421,44 +8253,20 @@
       "termKo": "디지털 퍼지 제어 (Digital Fuzzy Logic Control)",
       "meaningKo": "목표 온도에 가까워질수록 전력 공급을 미세하게 줄여 목표치 초과(Overshoot)를 방지하는 지능형 온도 제어 알고리즘.",
       "exampleKo": "단순 ON/OFF와 달리 디지털 퍼지 제어는 오버슈트 없이 평탄한 온도 프로파일을 구현합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-78_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-78_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-78_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-78_back.mp3?v=39"
     },
     {
       "id": "fc-79",
       "categoryId": "baths-circulators",
       "term": "Kinematic Viscosity & Viscometer",
-      "meaning": "Kinematic viscosity equals dynamic viscosity divided by fluid density (cSt = mm²/s, water ≈ 1 cSt at 20°C); measured using capillary viscometers inside constant-temp baths.",
-      "example": "Place up to five capillary viscometers into Daihan's Transparent Viscosity Bath for accurate ASTM oil testing.",
+      "meaning": "Kinematic viscosity shows how fast a liquid flows under gravity, and a viscometer is the glass tube tool used to measure it.",
+      "example": "Put the glass viscometer into a constant-temperature bath to check how smoothly oil flows.",
       "termKo": "동점도 & 점도계 (Kinematic Viscosity & Viscometer)",
-      "meaningKo": "절대점도(Pa·s / cP)를 밀도로 나눈 중력 하 유동성 지표(단위 St / cSt = mm²/s)와 이를 정밀 항온 조건에서 측정하는 점도계.",
-      "exampleKo": "대한과학 투명 정밀 점도계용 항온수조에는 최대 5개의 모세관 점도계를 동시에 거치할 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-79_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-79_back.mp3?v=38"
-    },
-    {
-      "id": "fc-80",
-      "categoryId": "blocks-mantles",
-      "term": "Heating Mantle (vs Fireplace Mantel)",
-      "meaning": "Laboratory heating mantle wraps glass flasks directly with insulated Ni-Cr coils; note spelling 'mantel' means a fireplace shelf.",
-      "example": "Use a round-bottom heating mantle up to 450°C or 650°C—never confuse lab 'mantle' with fireplace 'mantel'.",
-      "termKo": "가열 맨틀 (Heating Mantle vs Mantel)",
-      "meaningKo": "니크롬 열선과 유리섬유 단열재로 둥근 플라스크·비커를 감싸 가열하는 실험 장비(철자가 비슷한 Mantel은 벽난로 선반을 뜻함).",
-      "exampleKo": "실험실 가열 장비는 Heating Mantle로 표기하며, 벽난로 선반을 뜻하는 Mantel과 구분해야 합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-80_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-80_back.mp3?v=38"
-    },
-    {
-      "id": "fc-81",
-      "categoryId": "evaporators",
-      "term": "Vacuum Evaporator / Evaporator",
-      "meaning": "Concentrating instrument removing volatile solvents rapidly via gentle heating and vacuum-lowered boiling points without damaging samples.",
-      "example": "Our rotary vacuum evaporator concentrates heat-sensitive botanical extracts gently at 40°C under vacuum.",
-      "termKo": "진공 증발 농축기 (Vacuum Evaporator)",
-      "meaningKo": "내부를 진공 상태로 감압해 끓는점을 낮추고 열에 약한 시료의 변성 없이 용매만 빠르게 증발·농축하는 장치.",
-      "exampleKo": "로터리 진공 농축기를 사용하면 열에 민감한 천연 추출물도 40°C 저온에서 손상 없이 농축할 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-81_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-81_back.mp3?v=38"
+      "meaningKo": "동점도는 중력 아래 액체가 얼마나 쉽게 흐르는지를 뜻하며, 점도계(Viscometer)는 이를 정밀 항온수조 안에서 측정하는 기구입니다.",
+      "exampleKo": "오일이나 액체의 점도를 정확히 재려면 항온수조 안에 유리 점도계를 넣어 일정 온도에서 측정합니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-79_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-79_back.mp3?v=39"
     },
     {
       "id": "fc-82",
@@ -8469,8 +8277,8 @@
       "termKo": "극저온의 / 초저온의 (Cryogenic)",
       "meaningKo": "극저온 저장 시스템, 초저온 냉동 및 액체 질소 영역의 초저온 환경을 뜻하는 과학·냉동공학 용어.",
       "exampleKo": "-86°C 초저온 냉동고나 액체질소 극저온 저장고에는 반드시 Cryogenic 전용 바이알을 사용해야 합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-82_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-82_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-82_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-82_back.mp3?v=39"
     },
     {
       "id": "fc-83",
@@ -8481,44 +8289,8 @@
       "termKo": "멸균(Sterilization) vs 소독(Disinfection)",
       "meaningKo": "멸균은 세균 포자(Spore)까지 100% 사멸시키는 최고 수준 공정이고, 소독은 병원균을 안전한 수준으로 줄이나 포자는 남을 수 있는 과정입니다.",
       "exampleKo": "수술 기구는 오토클레이브나 플라즈마로 완전 멸균해야 하며, 일반 작업대는 알코올이나 UV로 소독합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-83_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-83_back.mp3?v=38"
-    },
-    {
-      "id": "fc-84",
-      "categoryId": "sterilizers",
-      "term": "Autoclave (Steam Sterilizer)",
-      "meaning": "Pressurized saturated-steam sterilizer operating at 121°C to 134°C (45–60 min) for non-toxic sterilization of glassware, media, and surgical steel.",
-      "example": "Glassware and stainless instruments withstand 121°C–134°C autoclave steam cycles with zero chemical residue.",
-      "termKo": "오토클레이브 / 고압증기 멸균기 (Autoclave)",
-      "meaningKo": "밀폐 압력하 순수 수증기로 121~134°C 초고온에서 약 45분~1시간 동안 금속·내열유리·배지를 무독성 멸균하는 장비.",
-      "exampleKo": "내열 유리초자와 스테인리스 수술 도구는 화학 잔류물 없는 고압증기 멸균기(오토클레이브)가 표준입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-84_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-84_back.mp3?v=38"
-    },
-    {
-      "id": "fc-85",
-      "categoryId": "sterilizers",
-      "term": "UV Sterilizer",
-      "meaning": "Sanitizing cabinet emitting ultraviolet radiation (typically 254nm UV-C) to disinfect surfaces of tools, labware, and clean workspaces.",
-      "example": "Use a UV sterilizer cabinet for quick surface sanitization of scissors and goggles between lab sessions.",
-      "termKo": "자외선 살균기 (UV Sterilizer)",
-      "meaningKo": "자외선(UV) 조사를 통해 실험 도구·보호구·기구 표면의 미생물을 비가열 방식으로 소독·살균하는 장치.",
-      "exampleKo": "가위나 보안경 등 열에 약한 소형 도구의 표면 간이 소독에는 자외선 살균기가 유용합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-85_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-85_back.mp3?v=38"
-    },
-    {
-      "id": "fc-86",
-      "categoryId": "miscellaneous",
-      "term": "Glassware",
-      "meaning": "Laboratory vessels made of glass, grouped by purpose: storage/reaction (Erlenmeyer flasks, beakers, test tubes, Petri dishes, vials) vs volumetric measurement (graduated cylinders, pipettes, burettes, volumetric flasks).",
-      "example": "Pair Daihan borosilicate glassware with our DRYL-39 dryer pegs for spot-free drying after washing.",
-      "termKo": "초자기구 (Glassware)",
-      "meaningKo": "실험실에서 사용하는 유리 기구로, 보관·반응용(삼각플라스크·비커·시험관·페트리디시·바이알)과 정밀 측정용(메스실린더·피펫·뷰렛·부피플라스크)으로 나뉩니다.",
-      "exampleKo": "세척한 초자기구(Glassware)는 DRYL-39 랩웨어 건조기에 꽂아 위생적으로 건조하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-86_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-86_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-83_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-83_back.mp3?v=39"
     },
     {
       "id": "fc-87",
@@ -8529,8 +8301,8 @@
       "termKo": "플라스크 (Flask)",
       "meaningKo": "화학·생물 실험에서 혼합, 가열, 증류, 배양에 사용하는 병 형태의 실험 용기(삼각·둥근바닥·부피 플라스크 등).",
       "exampleKo": "마그네틱 교반기 위 250mL 삼각플라스크에 두 시약을 넣고 천천히 혼합하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-87_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-87_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-87_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-87_back.mp3?v=39"
     },
     {
       "id": "fc-88",
@@ -8541,8 +8313,8 @@
       "termKo": "뷰렛 (Burette / Buret)",
       "meaningKo": "끝부분에 정밀 콕(밸브)이 달려 있어 화학 적정 시 정확한 부피의 액체를 한 방울씩 적하하는 눈금 유리관.",
       "exampleKo": "뷰렛의 콕을 미세하게 조절해 적정 종말점(Endpoint)을 정밀하게 찾아내세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-88_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-88_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-88_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-88_back.mp3?v=39"
     },
     {
       "id": "fc-89",
@@ -8553,8 +8325,8 @@
       "termKo": "소결 / 소결물 (Sinter / Sintering)",
       "meaningKo": "가루 상태의 물질을 압축한 뒤 녹는점 이하의 온도에서 가열해 입자끼리 엉겨 굳게 만드는 현상 및 다공성 유리·세라믹·합금 제조 공법.",
       "exampleKo": "소결 유리 필터(Sintered Glass Filter)는 진공 여과 시 미세 침전물을 걸러내는 데 사용됩니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-89_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-89_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-89_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-89_back.mp3?v=39"
     },
     {
       "id": "fc-90",
@@ -8565,8 +8337,8 @@
       "termKo": "PES 멤브레인 필터 (폴리에테르설폰)",
       "meaningKo": "유리전이온도(Tg) 220~230°C, 연속사용 ~200°C까지 고온·강산·강알칼리·반복 살균에 견디는 투명 엔지니어링 플라스틱 여과막.",
       "exampleKo": "배지 멸균 여과에는 단백질 흡착이 적고 내화학성이 뛰어난 PES 멤브레인 필터가 널리 쓰입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-90_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-90_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-90_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-90_back.mp3?v=39"
     },
     {
       "id": "fc-91",
@@ -8577,8 +8349,8 @@
       "termKo": "PCR (중합효소 연쇄 반응)",
       "meaningKo": "변성(~95°C)·결합(50~65°C)·신장(~72°C) 3단계 온도 순환을 약 30회 반복해 극소량 DNA를 1시간 만에 수십억 배 증폭하는 핵심 생명공학 기술.",
       "exampleKo": "PCR 기술을 이용하면 극미량의 바이러스나 머리카락 한 올의 유전자도 빠르게 증폭해 진단할 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-91_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-91_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-91_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-91_back.mp3?v=39"
     },
     {
       "id": "fc-92",
@@ -8589,8 +8361,8 @@
       "termKo": "크로마토그래피 (Chromatography / GC)",
       "meaningKo": "혼합물 속 성분들을 이동상(가스 또는 액체)과 고정상 간 속도 차이로 분리해 정성·정량 분석하는 핵심 분석화학 기법.",
       "exampleKo": "시료 속 휘발성 유기 성분을 가스 크로마토그래피(GC)로 분리해 함량을 측정했습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-92_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-92_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-92_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-92_back.mp3?v=39"
     },
     {
       "id": "fc-93",
@@ -8601,8 +8373,8 @@
       "termKo": "생체 조직 검사 (Biopsy)",
       "meaningKo": "질병 확진을 위해 생체에서 조직이나 액체(액체 생검)를 채취해 현미경·분자 진단을 수행하는 의학 검사.",
       "exampleKo": "생검(Biopsy)으로 채취한 조직은 병리 염색 또는 균질화 후 분자 진단 검사에 활용됩니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-93_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-93_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-93_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-93_back.mp3?v=39"
     },
     {
       "id": "fc-94",
@@ -8613,8 +8385,8 @@
       "termKo": "실험 기구 / 장치 세트 (Apparatus)",
       "meaningKo": "특정 실험이나 작업을 수행하기 위해 조합된 기구·장치 일체(a piece of laboratory apparatus).",
       "exampleKo": "가열과 감압을 시작하기 전에 증류 장치(Apparatus)의 모든 연결 조인트를 먼저 점검하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-94_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-94_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-94_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-94_back.mp3?v=39"
     },
     {
       "id": "fc-95",
@@ -8625,8 +8397,8 @@
       "termKo": "전기영동 (Electrophoresis)",
       "meaningKo": "전기장을 걸어 전하를 띤 생체분자(DNA·단백질 등)를 크기와 전하량에 따라 겔(Gel) 위에서 분리하는 물리·화학 분석법.",
       "exampleKo": "PCR로 증폭된 DNA 단편 크기는 아가로스 겔 전기영동으로 즉시 확인할 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-95_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-95_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-95_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-95_back.mp3?v=39"
     },
     {
       "id": "fc-96",
@@ -8637,8 +8409,8 @@
       "termKo": "격막 / 다이어프램 펌프 (Diaphragm)",
       "meaningKo": "내부 칸막이·진동판(횡격막) 구조를 이용해 오일 없이도 청정 진공을 형성하는 내화학성 진공 여과·농축용 펌프.",
       "exampleKo": "진공 여과 세트나 로터리 농축기에는 용매 증기에 강한 PTFE 다이어프램 펌프가 이상적입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-96_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-96_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-96_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-96_back.mp3?v=39"
     },
     {
       "id": "fc-97",
@@ -8649,8 +8421,8 @@
       "termKo": "적외선 (Infrared / IR)",
       "meaningKo": "가시광선 적색보다 파장이 긴 전자기파(열선)로, 적외선 온도 센서, 할로겐 가열 램프, IR 백금이 멸균기 등에 활용됩니다.",
       "exampleKo": "적외선(IR) 센서는 뜨거운 시료 표면에 접촉하지 않고도 복사열을 이용해 온도를 감지합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-97_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-97_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-97_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-97_back.mp3?v=39"
     },
     {
       "id": "fc-98",
@@ -8661,8 +8433,8 @@
       "termKo": "자외선 (Ultraviolet / UV)",
       "meaningKo": "가시광선 보라색보다 파장이 짧은 고에너지 광선으로, 살균 소독(UV-C)에 쓰이거나 시약 변질(광분해)의 원인이 됩니다.",
       "exampleKo": "빛에 민감한 시약은 520nm 이하 자외선을 차단하는 호박색 데시케이터에 보관해야 변질을 막을 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-98_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-98_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-98_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-98_back.mp3?v=39"
     },
     {
       "id": "fc-99",
@@ -8673,8 +8445,8 @@
       "termKo": "쌍생 / 중복 (Gemination)",
       "meaningKo": "생물학에서 쌍을 이루어 자라는 쌍생 현상이나 언어학에서 음운·어구가 이중으로 중복되는 현상을 뜻하는 용어.",
       "exampleKo": "생물 형태학에서 Gemination은 조직이나 구조가 한 쌍(Twin)으로 분화하는 현상을 가리킵니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-99_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-99_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-99_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-99_back.mp3?v=39"
     },
     {
       "id": "fc-100",
@@ -8685,8 +8457,8 @@
       "termKo": "시약 (Reagent)",
       "meaningKo": "화학 분석, 합성, 검출 반응에 사용되는 고순도 화학 물질.",
       "exampleKo": "흡습성이 강한 분석용 시약은 순도 유지를 위해 건조 데시케이터 내부에 보관해야 합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-100_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-100_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-100_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-100_back.mp3?v=39"
     },
     {
       "id": "fc-101",
@@ -8697,8 +8469,8 @@
       "termKo": "전기로 / 용해로 (Furnace)",
       "meaningKo": "일반 건조기(최대 250°C)보다 훨씬 높은 1,000°C 이상 초고온에서 회화(Ashing), 하소, 금속 용해, 세라믹 소결을 수행하는 가열로.",
       "exampleKo": "고객이 1,000°C 회화 실험을 요청하면 건조 오븐이 아닌 고온 전기로(Muffle Furnace)를 안내해야 합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-101_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-101_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-101_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-101_back.mp3?v=39"
     },
     {
       "id": "fc-102",
@@ -8709,8 +8481,8 @@
       "termKo": "온도계 / 체온계 (Thermometer)",
       "meaningKo": "섭씨(°C) 등의 눈금이나 디지털 센서를 통해 시료·챔버·신체의 온도를 측정하는 기구.",
       "exampleKo": "배양기와 항온수조의 표시 온도 검증을 위해 교정된 기준 온도계(Thermometer)로 정기 점검하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-102_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-102_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-102_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-102_back.mp3?v=39"
     },
     {
       "id": "fc-103",
@@ -8721,8 +8493,8 @@
       "termKo": "정화하다 / 정제 (Purify / Purification)",
       "meaningKo": "물이나 시료 속에 섞여 있는 불순물·오염물질을 제거해 순수한 상태로 만드는 과정(Water Purification: 정수·정제).",
       "exampleKo": "실험실 정수(Water Purification) 시스템은 여과·이온교환·UV 처리를 거쳐 초순수를 생산합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-103_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-103_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-103_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-103_back.mp3?v=39"
     },
     {
       "id": "fc-104",
@@ -8733,8 +8505,8 @@
       "termKo": "혈관의 / 도관의 (Vascular)",
       "meaningKo": "동물·인체의 혈관이나 식물의 물관·체관처럼 체액이 이동하는 관(맥관)과 관련된 의학·생물학 용어.",
       "exampleKo": "혈관(Vascular) 질환 연구에서는 환자 혈액 시료의 신속한 원심분리와 초저온 보관이 중요합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-104_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-104_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-104_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-104_back.mp3?v=39"
     },
     {
       "id": "fc-105",
@@ -8745,8 +8517,8 @@
       "termKo": "병변 / 병소 / 손상 부위 (Lesion)",
       "meaningKo": "질병이나 외상으로 인해 조직·장기(피부 병변, 뇌 병소 등)가 손상되거나 비정상적으로 변형된 부위.",
       "exampleKo": "병리과에서는 병변(Lesion) 생검 조직을 염색해 양성·악성 여부를 정밀 판독합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-105_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-105_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-105_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-105_back.mp3?v=39"
     },
     {
       "id": "fc-106",
@@ -8757,8 +8529,8 @@
       "termKo": "망막의 (Retinal)",
       "meaningKo": "눈의 가장 안쪽에서 빛을 감지해 시신경으로 전달하는 조직인 망막과 관련된 의학 형용사.",
       "exampleKo": "안과 연구실에서는 망막(Retinal) 미세 혈관 분석과 조직 배양 연구를 병행합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-106_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-106_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-106_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-106_back.mp3?v=39"
     },
     {
       "id": "fc-107",
@@ -8769,8 +8541,8 @@
       "termKo": "심혈관의 (Cardiovascular)",
       "meaningKo": "심장(Cardio)과 혈관(Vascular) 계통 전체와 관련된 의학 전문 형용사.",
       "exampleKo": "심혈관(Cardiovascular) 질환 바이오마커 검사에서는 냉장 원심분리기를 통한 혈청 분리가 필수입니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-107_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-107_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-107_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-107_back.mp3?v=39"
     },
     {
       "id": "fc-108",
@@ -8781,8 +8553,8 @@
       "termKo": "정맥 내의 / 정맥 주사의 (Intravenous / IV)",
       "meaningKo": "약물이나 수액을 혈관(정맥) 안으로 직접 주입하는 투여 방식(약어 IV).",
       "exampleKo": "정맥 주사(Intravenous)용 수액제와 주사제는 생산 과정에서 철저한 멸균 및 무균 검증을 거칩니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-108_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-108_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-108_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-108_back.mp3?v=39"
     },
     {
       "id": "fc-109",
@@ -8793,8 +8565,8 @@
       "termKo": "소변 (Urine)",
       "meaningKo": "신장에서 걸러져 배출되는 체액 시료로, 임상검사실에서 요침사 원심분리 및 성분 분석에 사용됩니다.",
       "exampleKo": "임상 소변(Urine) 검체는 세포 파손 없이 요침사를 모으기 위해 저속 임상 원심분리기로 처리합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-109_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-109_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-109_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-109_back.mp3?v=39"
     },
     {
       "id": "fc-110",
@@ -8805,8 +8577,8 @@
       "termKo": "채혈 / 정맥 천자 (Venepuncture)",
       "meaningKo": "진단용 혈액 검체 채취나 정맥 주사를 위해 주사바늘로 정맥을 뚫는 의료 시술(미국식 철자 Venipuncture).",
       "exampleKo": "채혈(Venepuncture)로 얻은 전혈은 헤마토크릿 측정이나 혈청 분리를 위해 즉시 원심분리기 튜브로 옮깁니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-110_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-110_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-110_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-110_back.mp3?v=39"
     },
     {
       "id": "fc-111",
@@ -8817,8 +8589,8 @@
       "termKo": "가래 / 객담 (Sputum)",
       "meaningKo": "호흡기·기관지·폐에서 기침을 통해 배출되는 점액성 분비물로, 결핵균·폐렴균 등 호흡기 감염 진단에 쓰입니다.",
       "exampleKo": "감염성 우려가 있는 객담(Sputum) 검체는 생물안전작업대(BSC) 내에서 처리하고 고압멸균 폐기해야 합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-111_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-111_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-111_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-111_back.mp3?v=39"
     },
     {
       "id": "fc-112",
@@ -8829,8 +8601,8 @@
       "termKo": "스쿠프 / 계량 숟갈 (Scoop)",
       "meaningKo": "분말·과립형 시약이나 재료를 덜어낼 때 사용하는 작은 국자·삽 모양 도구 및 한 숟갈 분량.",
       "exampleKo": "정밀 저울에서 분말 시약을 계량할 때는 정전기가 적은 스테인리스 스쿠프(Scoop)를 사용하세요.",
-      "frontAudioUrl": "/flashcard-audio/fc-112_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-112_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-112_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-112_back.mp3?v=39"
     },
     {
       "id": "fc-113",
@@ -8841,8 +8613,8 @@
       "termKo": "섬광 / 신틸레이션 (Scintillation)",
       "meaningKo": "방사선·입자가 형광 물질과 충돌할 때 발생하는 미세한 빛의 번쩍임(신틸레이션 분석기 및 전용 바이알 활용).",
       "exampleKo": "액체 신틸레이션(Scintillation) 계수기는 전용 바이알 속 방사성 동위원소의 미세 섬광 신호를 측정합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-113_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-113_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-113_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-113_back.mp3?v=39"
     },
     {
       "id": "fc-114",
@@ -8853,8 +8625,8 @@
       "termKo": "흡인기 / 아스피레이터 (Aspirator)",
       "meaningKo": "배양 용기·시험관의 상층액이나 폐액, 구강 분비물 등을 진공 흡입력으로 안전하게 빨아들이는 장치.",
       "exampleKo": "세포 배양 후 배지 상층액을 제거할 때는 무오일 진공 흡인기(Aspirator)를 사용하면 오염을 줄일 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-114_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-114_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-114_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-114_back.mp3?v=39"
     },
     {
       "id": "fc-115",
@@ -8865,8 +8637,8 @@
       "termKo": "염색법 / 전자현미경 염색법 (Staining Method)",
       "meaningKo": "투명한 세포나 조직에 색소·중금속염을 입혀 광학현미경 또는 전자현미경(TEM)의 관찰 대비도를 높이는 전처리 기법.",
       "exampleKo": "전자현미경 염색법(Electron Staining Method)을 적용하면 세포 소기관 막 구조를 선명히 구분할 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-115_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-115_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-115_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-115_back.mp3?v=39"
     },
     {
       "id": "fc-116",
@@ -8877,8 +8649,8 @@
       "termKo": "다기관 매니폴드 (Manifold)",
       "meaningKo": "하나의 진공·가스 유로를 여러 갈래 포트로 분기·집합시켜 다수 시료를 동시 처리하는 다관 장치(동결건조기·여과 매니폴드 등).",
       "exampleKo": "6구 진공 여과 매니폴드(Manifold)를 사용하면 여섯 개의 수질 시료를 한 번에 여과할 수 있습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-116_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-116_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-116_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-116_back.mp3?v=39"
     },
     {
       "id": "fc-117",
@@ -8889,8 +8661,8 @@
       "termKo": "적정 (Titration)",
       "meaningKo": "뷰렛으로 농도를 아는 표준 시약을 조금씩 가해 반응 완결점(종말점) 부피로 미지 시료의 농도를 정량하는 분석법.",
       "exampleKo": "산·염기 적정(Titration) 시 마그네틱 교반기로 일정하게 섞어주면 종말점 판정 정확도가 높아집니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-117_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-117_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-117_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-117_back.mp3?v=39"
     },
     {
       "id": "fc-118",
@@ -8901,8 +8673,8 @@
       "termKo": "증류기 / 반박하다 (Retort)",
       "meaningKo": "명사로는 화학용 목이 긴 증류기(또는 레토르트 가압 살균 장치), 동사로는 재빠르게 응수·반박하다는 뜻을 가진 다의어.",
       "exampleKo": "화학·식품 분야에서 Retort는 증류기 또는 고압 가열 살균을 뜻하며, 일상 영어에서는 날카로운 응수를 의미합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-118_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-118_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-118_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-118_back.mp3?v=39"
     },
     {
       "id": "fc-119",
@@ -8913,8 +8685,8 @@
       "termKo": "염분측정기 (Salinity Meter)",
       "meaningKo": "용액이나 해수·식염수·식품 속 녹아 있는 소금(염분) 농도를 정밀 측정하는 수질·식품 계측기.",
       "exampleKo": "HACCP 식품 생산 라인에서는 디지털 염분측정기(Salinity Meter)로 염수 농도를 상시 점검합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-119_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-119_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-119_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-119_back.mp3?v=39"
     },
     {
       "id": "fc-120",
@@ -8925,8 +8697,8 @@
       "termKo": "습구흑구온도지수 (WBGT)",
       "meaningKo": "건구·습구·흑구 온도를 종합해 체감 열 스트레스를 평가하는 지수로, 특히 습구 온도 비중이 70%를 차지합니다.",
       "exampleKo": "산업 현장에서는 습구 온도 비중 70%가 반영된 WBGT 지수로 작업자 온열 질환 위험을 관리합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-120_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-120_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-120_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-120_back.mp3?v=39"
     },
     {
       "id": "fc-121",
@@ -8937,20 +8709,20 @@
       "termKo": "응고제 / 응혈제 (Coagulant)",
       "meaningKo": "혈액·우유·수질 속 미세 부유 입자 등을 서로 엉겨 굳게 만드는 응고 물질.",
       "exampleKo": "정수장에서는 자 테스터(Jar Tester)를 이용해 가장 적은 비용으로 최대 효과를 내는 응고제(Coagulant) 투입량을 찾습니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-121_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-121_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-121_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-121_back.mp3?v=39"
     },
     {
       "id": "fc-122",
       "categoryId": "miscellaneous",
       "term": "Connoisseur",
-      "meaning": "Expert judge with refined knowledge and taste in specialized fields such as food, wine, jewelry, or craftsmanship.",
+      "meaning": "Expert judge with refined knowledge and taste in specialized fields such as food, wine, jewelry, or fine craftsmanship.",
       "example": "Cheese connoisseurs immediately notice subtle texture differences caused by different coagulants.",
       "termKo": "감정가 / 분별사 (Connoisseur)",
-      "meaningKo": "음식·보석·예술·장비 등의 품질과 풍미를 정교하게 감별할 줄 아는 숙련된 전문가.",
+      "meaningKo": "음식·와인·보석·공예품 등의 품질과 풍미를 정교하게 감별할 줄 아는 숙련된 감정가 및 전문가.",
       "exampleKo": "전문 감정가(Connoisseur)들은 응고제 종류에 따른 치즈 질감의 미세한 차이도 구별해 냅니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-122_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-122_back.mp3?v=38"
+      "frontAudioUrl": "/flashcard-audio/fc-122_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-122_back.mp3?v=39"
     },
     {
       "id": "fc-123",
@@ -8960,9 +8732,9 @@
       "example": "Because oil and water are immiscible, separatory funnels or high-shear homogenizers are required depending on the goal.",
       "termKo": "혼합되지 않는 (Immiscible)",
       "meaningKo": "물과 등유(기름)처럼 분자 간 결합이 일어나지 않아 섞이지 않고 층이 분리되는 액체의 성질.",
-      "exampleKo": "물과 기름처럼 혼합되지 않는(Immiscible) 두 액체를 안정한 에멀전으로 만들려면 고속 호모지나이저의 강한 전단력이 필요합니다.",
-      "frontAudioUrl": "/flashcard-audio/fc-123_front.mp3?v=38",
-      "backAudioUrl": "/flashcard-audio/fc-123_back.mp3?v=38"
+      "exampleKo": "물과 기름처럼 혼합되지 않는(Immiscible) 두 액체는 목적에 따라 분액깔때기로 분리하거나 고속 호모지나이저로 균질 에멀전으로 만듭니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-123_front.mp3?v=39",
+      "backAudioUrl": "/flashcard-audio/fc-123_back.mp3?v=39"
     }
   ],
   "youtubeChannelUrl": "https://www.youtube.com/channel/UC7ApXCy76vUzIKdbb_Yp9yw"

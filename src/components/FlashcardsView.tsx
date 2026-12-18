@@ -4,7 +4,8 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
-  RotateCcw,
+  Pause,
+  Play,
   Volume2,
   VolumeX,
 } from 'lucide-react';
@@ -14,32 +15,73 @@ import { speakDualAccentTwice, stopSpeaking } from '../utils/tts';
 export const FlashcardsView: React.FC = () => {
   const { categories, flashcards, flashcardProgress, setCardStatus } = useHub();
   const [catFilter, setCatFilter] = useState<string>('all');
-  const [modeFilter, setModeFilter] = useState<'all' | 'review'>('all');
   const [idx, setIdx] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
+  const [autoContinue, setAutoContinue] = useState(true);
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const autoTimerRef = useRef<number | null>(null);
+  const autoContinueRef = useRef(true);
+  autoContinueRef.current = autoContinue;
 
   const deck = useMemo(() => {
     return flashcards.filter((c) => {
       if (catFilter !== 'all' && c.categoryId !== catFilter) return false;
-      if (modeFilter === 'review' && flashcardProgress[c.id] === 'known') return false;
       return true;
     });
-  }, [flashcards, catFilter, modeFilter, flashcardProgress]);
+  }, [flashcards, catFilter]);
 
-  const knownCount = flashcards.filter((c) => flashcardProgress[c.id] === 'known').length;
+  const deckLengthRef = useRef(deck.length);
+  deckLengthRef.current = deck.length;
+
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const f of flashcards) {
+      counts[f.categoryId] = (counts[f.categoryId] || 0) + 1;
+    }
+    return counts;
+  }, [flashcards]);
+
+  const knownCount = useMemo(
+    () => flashcards.filter((c) => flashcardProgress[c.id] === 'known').length,
+    [flashcards, flashcardProgress]
+  );
   const current = deck[idx % Math.max(1, deck.length)];
 
+  const clearAutoTimer = () => {
+    if (autoTimerRef.current !== null) {
+      window.clearTimeout(autoTimerRef.current);
+      autoTimerRef.current = null;
+    }
+  };
+
   const stopAudio = () => {
+    clearAutoTimer();
     if (audioRef.current) {
+      audioRef.current.onended = null;
+      audioRef.current.onerror = null;
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
       audioRef.current = null;
     }
     stopSpeaking();
     setIsPlaying(false);
+  };
+
+  const scheduleAutoNext = (side: 'front' | 'back') => {
+    if (!autoContinueRef.current || deckLengthRef.current === 0) return;
+    clearAutoTimer();
+    autoTimerRef.current = window.setTimeout(() => {
+      autoTimerRef.current = null;
+      if (!autoContinueRef.current || deckLengthRef.current === 0) return;
+      if (side === 'front') {
+        setFlipped(true);
+      } else {
+        setFlipped(false);
+        setIdx((i) => (i + 1) % deckLengthRef.current);
+      }
+    }, 2000);
   };
 
   const playSideAudio = (side: 'front' | 'back') => {
@@ -50,7 +92,10 @@ export const FlashcardsView: React.FC = () => {
       const audio = new Audio(url);
       audioRef.current = audio;
       setIsPlaying(true);
-      audio.onended = () => setIsPlaying(false);
+      audio.onended = () => {
+        setIsPlaying(false);
+        scheduleAutoNext(side);
+      };
       audio.onerror = () => setIsPlaying(false);
       audio.play().catch(() => {
         setIsPlaying(false);
@@ -58,11 +103,14 @@ export const FlashcardsView: React.FC = () => {
     } else {
       const text = side === 'front' ? current.term : `${current.meaning}. Example: ${current.example}`;
       setIsPlaying(true);
-      speakDualAccentTwice(text, () => setIsPlaying(false));
+      speakDualAccentTwice(text, () => {
+        setIsPlaying(false);
+        scheduleAutoNext(side);
+      });
     }
   };
 
-  // Auto-start audio whenever card or side changes (3x: 2x US Female + 1x Indian Male)
+  // Auto-start audio whenever card or side changes
   useEffect(() => {
     if (!current) return;
     playSideAudio(flipped ? 'back' : 'front');
@@ -71,19 +119,22 @@ export const FlashcardsView: React.FC = () => {
 
   const handlePrev = () => {
     if (deck.length === 0) return;
+    clearAutoTimer();
     setFlipped(false);
     setIdx((i) => (i - 1 + deck.length) % deck.length);
   };
 
   const handleNext = () => {
     if (deck.length === 0) return;
+    clearAutoTimer();
     setFlipped(false);
     setIdx((i) => (i + 1) % deck.length);
   };
 
-  const handleClassify = (status: 'review' | 'known') => {
+  const handleMarkKnown = () => {
     if (!current) return;
-    setCardStatus(current.id, status);
+    clearAutoTimer();
+    setCardStatus(current.id, 'known');
     setFlipped(false);
     setIdx((i) => (i + 1) % Math.max(1, deck.length));
   };
@@ -97,42 +148,30 @@ export const FlashcardsView: React.FC = () => {
               <BookOpen className="w-5 h-5 text-sky-700" /> Technical Vocabulary Flashcards ({flashcards.length})
             </h2>
             <p className="text-sm text-slate-600">
-              Mastered: {knownCount} / {flashcards.length} • Auto-plays 3× (2× US Female + 1× Indian Male)
+              Mastered: {knownCount} / {flashcards.length}
             </p>
           </div>
-          <div className="flex gap-2">
-            <button
-              type="button"
-              onClick={() => {
-                setModeFilter('all');
-                setIdx(0);
-                setFlipped(false);
-              }}
-              className={`px-3.5 py-2 rounded-xl text-sm font-bold ${
-                modeFilter === 'all' ? 'bg-[#0f2942] text-white' : 'bg-slate-100 text-slate-700'
-              }`}
-            >
-              All ({flashcards.length})
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setModeFilter('review');
-                setIdx(0);
-                setFlipped(false);
-              }}
-              className={`px-3.5 py-2 rounded-xl text-sm font-bold ${
-                modeFilter === 'review' ? 'bg-amber-600 text-white' : 'bg-slate-100 text-slate-700'
-              }`}
-            >
-              Need Review
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={() => {
+              setAutoContinue((prev) => {
+                if (prev) clearAutoTimer();
+                return !prev;
+              });
+            }}
+            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold transition ${
+              autoContinue ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+            }`}
+          >
+            {autoContinue ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
+            Auto-Next 2s: {autoContinue ? 'ON' : 'OFF'}
+          </button>
         </div>
 
         <select
           value={catFilter}
           onChange={(e) => {
+            clearAutoTimer();
             setCatFilter(e.target.value);
             setIdx(0);
             setFlipped(false);
@@ -142,12 +181,12 @@ export const FlashcardsView: React.FC = () => {
           <option value="all">All Categories ({flashcards.length} cards)</option>
           {categories.map((c) => (
             <option key={c.id} value={c.id}>
-              {c.name} ({flashcards.filter((f) => f.categoryId === c.id).length})
+              {c.name} ({categoryCounts[c.id] || 0})
             </option>
           ))}
-          {flashcards.some((f) => f.categoryId === 'miscellaneous') && (
+          {(categoryCounts['miscellaneous'] || 0) > 0 && (
             <option value="miscellaneous">
-              Miscellaneous ({flashcards.filter((f) => f.categoryId === 'miscellaneous').length})
+              Miscellaneous ({categoryCounts['miscellaneous']})
             </option>
           )}
         </select>
@@ -155,11 +194,10 @@ export const FlashcardsView: React.FC = () => {
 
       {!current ? (
         <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-3">
-          <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
-          <div className="text-lg font-bold text-slate-900">All cards in this deck are mastered!</div>
+          <div className="text-lg font-bold text-slate-900">No flashcards in this category yet.</div>
           <button
             type="button"
-            onClick={() => setModeFilter('all')}
+            onClick={() => setCatFilter('all')}
             className="px-5 py-2.5 rounded-xl bg-sky-700 text-white text-sm font-semibold"
           >
             Show All Cards
@@ -169,13 +207,16 @@ export const FlashcardsView: React.FC = () => {
         <>
           <div
             className="perspective-1000 cursor-pointer select-none"
-            onClick={() => setFlipped((f) => !f)}
+            onClick={() => {
+              clearAutoTimer();
+              setFlipped((f) => !f);
+            }}
             onTouchStart={(e) => setTouchStartX(e.touches[0].clientX)}
             onTouchEnd={(e) => {
               if (touchStartX === null) return;
               const dx = e.changedTouches[0].clientX - touchStartX;
-              if (dx > 60) handleClassify('known');
-              else if (dx < -60) handleClassify('review');
+              if (dx > 60) handlePrev();
+              else if (dx < -60) handleNext();
               setTouchStartX(null);
             }}
           >
@@ -211,7 +252,7 @@ export const FlashcardsView: React.FC = () => {
                     <div className="text-base sm:text-lg font-semibold text-sky-200">{current.termKo}</div>
                   )}
                   <div className="text-xs sm:text-sm text-slate-300 pt-2">
-                    Tap card to flip • Auto-plays 2× US Female + 1× Indian Male
+                    Tap card to flip
                   </div>
                 </div>
 
@@ -256,14 +297,14 @@ export const FlashcardsView: React.FC = () => {
                 </div>
 
                 <div className="text-center text-xs text-slate-400">
-                  Swipe left: Need Review • Swipe right: Got it
+                  Swipe left: Next • Swipe right: Prev
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Prev / Next Navigation + Classification Controls */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          {/* Prev / Next Navigation + Got it Control */}
+          <div className="grid grid-cols-3 gap-2.5">
             <button
               type="button"
               onClick={handlePrev}
@@ -273,14 +314,7 @@ export const FlashcardsView: React.FC = () => {
             </button>
             <button
               type="button"
-              onClick={() => handleClassify('review')}
-              className="py-3 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-sm sm:text-base flex items-center justify-center gap-1.5 transition"
-            >
-              <RotateCcw className="w-4 h-4" /> Need Review
-            </button>
-            <button
-              type="button"
-              onClick={() => handleClassify('known')}
+              onClick={handleMarkKnown}
               className="py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-1.5 transition"
             >
               <CheckCircle2 className="w-4 h-4" /> Got it!

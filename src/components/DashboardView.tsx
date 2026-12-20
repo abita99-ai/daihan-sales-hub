@@ -23,12 +23,21 @@ import { useHub } from '../context/HubContext';
 import { ProductSeries, TranscriptCue } from '../types';
 import companyIntroData from '../data/companyIntro.json';
 
+export interface GroupAudioStatus {
+  label: string;
+  isPlaying: boolean;
+  chainPending: boolean;
+  onTogglePlay: () => void;
+  onStop: () => void;
+}
+
 interface Props {
   selectedTopId: string | null;
   selectedMidId: string | null;
   onChangeTopId: (id: string | null) => void;
   onChangeMidId: (id: string | null) => void;
   onSelectSeries: (seriesId: string) => void;
+  onAudioStatusChange?: (status: GroupAudioStatus | null) => void;
 }
 
 const SILENT_WAV =
@@ -40,6 +49,7 @@ export const DashboardView: React.FC<Props> = ({
   onChangeTopId,
   onChangeMidId,
   onSelectSeries,
+  onAudioStatusChange,
 }) => {
   const { categories, middleGroups, seriesList, recentSeriesIds, isOnline, offlineReady } = useHub();
   const [query, setQuery] = useState('');
@@ -60,6 +70,12 @@ export const DashboardView: React.FC<Props> = ({
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const activeAudioKeyRef = useRef<string | null>(null);
   activeAudioKeyRef.current = activeAudioKey;
+  const step2AutoPendingRef = useRef(false);
+  step2AutoPendingRef.current = step2AutoPending;
+  const step2ChainPendingRef = useRef(false);
+  step2ChainPendingRef.current = step2ChainPending;
+  const prevTopIdRef = useRef<string | null>(selectedTopId);
+  const prevMidIdRef = useRef<string | null>(selectedMidId);
   const step2AutoTimerRef = useRef<number | null>(null);
   const chainTimerRef = useRef<number | null>(null);
   const enChainNextRef = useRef<{ key: string; url: string; delayMs?: number } | null>(null);
@@ -180,6 +196,8 @@ export const DashboardView: React.FC<Props> = ({
         startGroupAudio(next.key, next.url);
         return;
       }
+      activeAudioKeyRef.current = null;
+      setActiveAudioKey(null);
       setIsAudioPlaying(false);
       setAudioTime(0);
     };
@@ -195,13 +213,46 @@ export const DashboardView: React.FC<Props> = ({
   };
 
   useEffect(() => {
-    return () => stopGroupAudio();
+    return () => {
+      onAudioStatusChange?.(null);
+      stopGroupAudio();
+    };
   }, []);
 
   useEffect(() => {
-    stopGroupAudio();
+    const prevTopId = prevTopIdRef.current;
+    const prevMidId = prevMidIdRef.current;
+    prevTopIdRef.current = selectedTopId;
+    prevMidIdRef.current = selectedMidId;
+
     const top = categories.find((c) => c.id === selectedTopId) || null;
     const mid = middleGroups.find((m) => m.id === selectedMidId) || null;
+    const midHasOwnAudio = Boolean(
+      mid && (mid.audioKrUrl || mid.audioEnUrl || mid.audioEnInUrl)
+    );
+    const sameTop = prevTopId === selectedTopId && Boolean(top);
+    const curKey = activeAudioKeyRef.current || '';
+    const isThisTopAudioRunning =
+      Boolean(top) &&
+      (curKey.startsWith(`top-${top!.id}-`) ||
+        step2ChainPendingRef.current ||
+        step2AutoPendingRef.current);
+
+    // 1) For the 12 groups WITHOUT Step 3 audio, keep running Step 2 audio when entering Step 3
+    if (sameTop && !prevMidId && mid && !midHasOwnAudio) {
+      if (isThisTopAudioRunning) {
+        return;
+      }
+      return;
+    }
+
+    // 2) Returning Step 3 -> Step 2 in same group when Step 2 audio is STILL playing: don't interrupt
+    if (sameTop && prevMidId && !mid && isThisTopAudioRunning && curKey.startsWith(`top-${top!.id}-`)) {
+      return;
+    }
+
+    // 3) Otherwise reset previous audio and trigger Step 2 2s auto-play (US Female -> 2s -> Indian Male)
+    stopGroupAudio();
     if (top && !mid && !query.trim() && top.audioEnUrl) {
       setStep2AutoPending(true);
       const enUrl = top.audioEnUrl;
@@ -218,11 +269,57 @@ export const DashboardView: React.FC<Props> = ({
         );
       }, 2000);
     }
-    return () => {
-      clearStep2AutoTimer();
-      clearChainTimer();
-    };
   }, [selectedTopId, selectedMidId]);
+
+  // Report persistent group audio bar state for ProductStudyView (Step 4)
+  useEffect(() => {
+    if (!onAudioStatusChange) return;
+    if (!activeAudioKey && !step2ChainPending) {
+      onAudioStatusChange(null);
+      return;
+    }
+    let label = 'Audio Playing';
+    if (activeAudioKey?.startsWith('mid-')) {
+      const midId = activeAudioKey.replace(/^mid-/, '').replace(/-(kr|us|in)$/, '');
+      const midObj = middleGroups.find((m) => m.id === midId);
+      const accent = activeAudioKey.endsWith('-kr')
+        ? 'KR'
+        : activeAudioKey.endsWith('-in')
+        ? 'EN(IN)'
+        : 'EN(US)';
+      label = `${midObj?.name || 'Step 3 Audio'} • ${accent}`;
+    } else if (activeAudioKey?.startsWith('top-')) {
+      const topId = activeAudioKey.replace(/^top-/, '').replace(/-(kr|us|in)$/, '');
+      const topObj = categories.find((c) => c.id === topId);
+      const accent = activeAudioKey.endsWith('-kr')
+        ? 'KR'
+        : activeAudioKey.endsWith('-in')
+        ? 'EN(IN)'
+        : 'EN(US)';
+      label = `${topObj?.name || 'Step 2 Audio'} • ${accent}`;
+    } else if (activeAudioKey?.startsWith('company-intro-')) {
+      const accent = activeAudioKey.endsWith('-in') ? 'EN(IN)' : 'EN(US)';
+      label = `Company 3 min. Intro • ${accent}`;
+    } else if (step2ChainPending) {
+      label = 'EN(IN) 음성 연결 중';
+    }
+    onAudioStatusChange({
+      label,
+      isPlaying: isAudioPlaying,
+      chainPending: step2ChainPending,
+      onTogglePlay: () => {
+        const a = audioRef.current;
+        if (!a) return;
+        if (a.paused) {
+          a.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
+        } else {
+          a.pause();
+          setIsAudioPlaying(false);
+        }
+      },
+      onStop: () => stopGroupAudio(),
+    });
+  }, [activeAudioKey, isAudioPlaying, step2ChainPending, middleGroups, categories, onAudioStatusChange]);
 
   const toggleGroupAudio = (key: string, url?: string) => {
     if (!url) return;
@@ -1201,15 +1298,28 @@ export const DashboardView: React.FC<Props> = ({
                   <h3 className="text-xl sm:text-2xl font-bold mt-1">{selectedMid.name}</h3>
                   <p className="text-sm text-slate-200 mt-1">{selectedMid.description}</p>
                 </div>
-                {renderHeaderAudioButtons(
-                  `mid-${selectedMid.id}`,
-                  selectedMid.audioKrUrl,
-                  selectedMid.audioEnUrl,
-                  selectedMid.audioEnInUrl,
-                  selectedMid.krCues,
-                  selectedMid.enCues,
-                  selectedMid.enInCues
-                )}
+                {selectedMid.audioKrUrl || selectedMid.audioEnUrl || selectedMid.audioEnInUrl
+                  ? renderHeaderAudioButtons(
+                      `mid-${selectedMid.id}`,
+                      selectedMid.audioKrUrl,
+                      selectedMid.audioEnUrl,
+                      selectedMid.audioEnInUrl,
+                      selectedMid.krCues,
+                      selectedMid.enCues,
+                      selectedMid.enInCues
+                    )
+                  : (activeAudioKey?.startsWith(`top-${selectedTop.id}-`) ||
+                      step2ChainPending ||
+                      step2AutoPending) &&
+                    renderHeaderAudioButtons(
+                      `top-${selectedTop.id}`,
+                      selectedTop.audioKrUrl,
+                      selectedTop.audioEnUrl,
+                      selectedTop.audioEnInUrl,
+                      selectedTop.krCues,
+                      selectedTop.enCues,
+                      selectedTop.enInCues
+                    )}
               </div>
 
               <div className="space-y-3.5">

@@ -31,6 +31,9 @@ interface Props {
   onSelectSeries: (seriesId: string) => void;
 }
 
+const SILENT_WAV =
+  'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+
 export const DashboardView: React.FC<Props> = ({
   selectedTopId,
   selectedMidId,
@@ -52,9 +55,14 @@ export const DashboardView: React.FC<Props> = ({
   const [introHoverCC, setIntroHoverCC] = useState(false);
   const [introCCOpen, setIntroCCOpen] = useState(false);
   const [step2AutoPending, setStep2AutoPending] = useState(false);
+  const [step2ChainPending, setStep2ChainPending] = useState(false);
+  const [audioBlocked, setAudioBlocked] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const activeAudioKeyRef = useRef<string | null>(null);
+  activeAudioKeyRef.current = activeAudioKey;
   const step2AutoTimerRef = useRef<number | null>(null);
-  const enChainNextRef = useRef<{ key: string; url: string } | null>(null);
+  const chainTimerRef = useRef<number | null>(null);
+  const enChainNextRef = useRef<{ key: string; url: string; delayMs?: number } | null>(null);
   const bannerTouchStartXRef = useRef<number | null>(null);
   const bannerSwipedRef = useRef(false);
 
@@ -78,20 +86,58 @@ export const DashboardView: React.FC<Props> = ({
     setStep2AutoPending(false);
   };
 
+  const clearChainTimer = () => {
+    if (chainTimerRef.current !== null) {
+      window.clearTimeout(chainTimerRef.current);
+      chainTimerRef.current = null;
+    }
+    setStep2ChainPending(false);
+  };
+
+  const unlockMobileAudio = () => {
+    try {
+      let a = audioRef.current;
+      if (!a) {
+        a = new Audio();
+        audioRef.current = a;
+      }
+      if (a.paused && !activeAudioKeyRef.current) {
+        a.src = SILENT_WAV;
+        const p = a.play();
+        if (p) {
+          p.then(() => {
+            if (!activeAudioKeyRef.current) {
+              a!.pause();
+            }
+          }).catch(() => {});
+        }
+      }
+    } catch {
+      // ignore unlock errors
+    }
+  };
+
   const stopGroupAudio = () => {
     clearStep2AutoTimer();
+    clearChainTimer();
     enChainNextRef.current = null;
-    if (audioRef.current) {
+    if (audioRef.current && audioRef.current.src !== SILENT_WAV) {
+      audioRef.current.onloadedmetadata = null;
+      audioRef.current.ontimeupdate = null;
       audioRef.current.onended = null;
       audioRef.current.onerror = null;
       audioRef.current.pause();
-      audioRef.current.currentTime = 0;
-      audioRef.current = null;
+      try {
+        audioRef.current.currentTime = 0;
+      } catch {
+        // ignore if empty
+      }
     }
     draggingTrackRef.current = false;
     draggingIntroRef.current = false;
     setActiveAudioKey(null);
     setIsAudioPlaying(false);
+    setAudioBlocked(false);
     setAudioTime(0);
     setAudioDuration(0);
     setHoverAudioKey(null);
@@ -100,14 +146,18 @@ export const DashboardView: React.FC<Props> = ({
   const startGroupAudio = (
     key: string,
     url?: string,
-    nextChain?: { key: string; url: string }
+    nextChain?: { key: string; url: string; delayMs?: number }
   ) => {
     if (!url) return;
     stopGroupAudio();
     enChainNextRef.current = nextChain || null;
-    const audio = new Audio(url);
+    const audio = audioRef.current || new Audio();
     audioRef.current = audio;
+    audio.src = url;
+    audio.load();
+    activeAudioKeyRef.current = key;
     setActiveAudioKey(key);
+    setAudioBlocked(false);
     setIsAudioPlaying(true);
     audio.onloadedmetadata = () => setAudioDuration(audio.duration || 0);
     audio.ontimeupdate = () => setAudioTime(audio.currentTime || 0);
@@ -115,6 +165,18 @@ export const DashboardView: React.FC<Props> = ({
       const next = enChainNextRef.current;
       if (next) {
         enChainNextRef.current = null;
+        const waitMs = next.delayMs ?? 0;
+        if (waitMs > 0) {
+          setIsAudioPlaying(false);
+          setAudioTime(0);
+          setStep2ChainPending(true);
+          chainTimerRef.current = window.setTimeout(() => {
+            chainTimerRef.current = null;
+            setStep2ChainPending(false);
+            startGroupAudio(next.key, next.url);
+          }, waitMs);
+          return;
+        }
         startGroupAudio(next.key, next.url);
         return;
       }
@@ -123,10 +185,12 @@ export const DashboardView: React.FC<Props> = ({
     };
     audio.onerror = () => {
       enChainNextRef.current = null;
+      clearChainTimer();
       setIsAudioPlaying(false);
     };
     audio.play().catch(() => {
       setIsAudioPlaying(false);
+      setAudioBlocked(true);
     });
   };
 
@@ -141,24 +205,36 @@ export const DashboardView: React.FC<Props> = ({
     if (top && !mid && !query.trim() && top.audioEnUrl) {
       setStep2AutoPending(true);
       const enUrl = top.audioEnUrl;
-      const trackKey = `top-${top.id}-us`;
+      const enInUrl = top.audioEnInUrl;
+      const usKey = `top-${top.id}-us`;
+      const inKey = `top-${top.id}-in`;
       step2AutoTimerRef.current = window.setTimeout(() => {
         step2AutoTimerRef.current = null;
         setStep2AutoPending(false);
-        startGroupAudio(trackKey, enUrl);
+        startGroupAudio(
+          usKey,
+          enUrl,
+          enInUrl ? { key: inKey, url: enInUrl, delayMs: 2000 } : undefined
+        );
       }, 2000);
     }
     return () => {
       clearStep2AutoTimer();
+      clearChainTimer();
     };
   }, [selectedTopId, selectedMidId]);
 
   const toggleGroupAudio = (key: string, url?: string) => {
     if (!url) return;
     clearStep2AutoTimer();
+    clearChainTimer();
     if (activeAudioKey === key && audioRef.current) {
       if (audioRef.current.paused) {
-        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
+        setAudioBlocked(false);
+        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => {
+          setIsAudioPlaying(false);
+          setAudioBlocked(true);
+        });
       } else {
         audioRef.current.pause();
         setIsAudioPlaying(false);
@@ -170,11 +246,20 @@ export const DashboardView: React.FC<Props> = ({
 
   const toggleMobileCombinedEn = (prefix: string, enUsUrl?: string, enInUrl?: string) => {
     clearStep2AutoTimer();
+    if (step2ChainPending && enInUrl) {
+      clearChainTimer();
+      startGroupAudio(`${prefix}-in`, enInUrl);
+      return;
+    }
     const usKey = `${prefix}-us`;
     const inKey = `${prefix}-in`;
     if ((activeAudioKey === usKey || activeAudioKey === inKey) && audioRef.current) {
       if (audioRef.current.paused) {
-        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
+        setAudioBlocked(false);
+        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => {
+          setIsAudioPlaying(false);
+          setAudioBlocked(true);
+        });
       } else {
         audioRef.current.pause();
         setIsAudioPlaying(false);
@@ -182,7 +267,11 @@ export const DashboardView: React.FC<Props> = ({
       return;
     }
     if (enUsUrl) {
-      startGroupAudio(usKey, enUsUrl, enInUrl ? { key: inKey, url: enInUrl } : undefined);
+      startGroupAudio(
+        usKey,
+        enUsUrl,
+        enInUrl ? { key: inKey, url: enInUrl, delayMs: 2000 } : undefined
+      );
     } else if (enInUrl) {
       startGroupAudio(inKey, enInUrl);
     }
@@ -320,7 +409,7 @@ export const DashboardView: React.FC<Props> = ({
               </div>
             );
           })}
-          {(activeTrack || (prefix.startsWith('top-') && step2AutoPending)) && (
+          {(activeTrack || step2ChainPending || (prefix.startsWith('top-') && step2AutoPending)) && (
             <button
               type="button"
               onClick={stopGroupAudio}
@@ -334,22 +423,22 @@ export const DashboardView: React.FC<Props> = ({
         </div>
         {hoveredTrack && renderTranscriptBox(hoveredTrack.key, hoveredTrack.cues, hoveredTrack.hover, 'popup')}
 
-        {/* Mobile: spacious [KR] · [EN (US→IN)] · [자막] + [멈춤] */}
-        <div className="flex sm:hidden items-center justify-end gap-2 flex-wrap">
+        {/* Mobile: single-row [KR] · [EN (US→IN)] · [자막] + [멈춤] */}
+        <div className="flex sm:hidden items-center justify-end gap-1.5 flex-wrap">
           {krUrl && (
             <button
               type="button"
               onClick={() => toggleGroupAudio(`${prefix}-kr`, krUrl)}
-              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold border transition ${
+              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition ${
                 isKrActive
                   ? 'bg-sky-400 text-[#0f2942] border-sky-300 shadow-sm'
                   : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
               }`}
             >
               {isKrActive ? (
-                isAudioPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />
+                isAudioPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />
               ) : (
-                <Volume2 className="w-4 h-4" />
+                <Volume2 className="w-3.5 h-3.5" />
               )}
               <span>KR</span>
             </button>
@@ -358,17 +447,17 @@ export const DashboardView: React.FC<Props> = ({
             <button
               type="button"
               onClick={() => toggleMobileCombinedEn(prefix, enUsUrl, enInUrl)}
-              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold border transition ${
+              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition ${
                 isMobileEnActive
                   ? 'bg-emerald-400 text-[#0f2942] border-emerald-300 shadow-sm'
                   : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
               }`}
-              title="EN(US) 1회 후 EN(IN) 1회 연속 재생"
+              title="EN(US) 1회 후 2초 뒤 EN(IN) 1회 연속 재생"
             >
               {isMobileEnActive ? (
-                isAudioPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />
+                isAudioPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />
               ) : (
-                <Volume2 className="w-4 h-4" />
+                <Volume2 className="w-3.5 h-3.5" />
               )}
               <span>
                 {activeAudioKey === `${prefix}-us`
@@ -382,23 +471,23 @@ export const DashboardView: React.FC<Props> = ({
           <button
             type="button"
             onClick={() => setMobileCaptionOpen((v) => !v)}
-            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold border transition ${
+            className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition ${
               mobileCaptionOpen
                 ? 'bg-amber-400 text-[#0f2942] border-amber-300 shadow-sm'
                 : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
             }`}
           >
-            <FileText className="w-4 h-4" />
+            <FileText className="w-3.5 h-3.5" />
             <span>자막</span>
           </button>
-          {(activeTrack || (prefix.startsWith('top-') && step2AutoPending)) && (
+          {(activeTrack || step2ChainPending || (prefix.startsWith('top-') && step2AutoPending)) && (
             <button
               type="button"
               onClick={stopGroupAudio}
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-bold border border-rose-300/60 bg-rose-500/85 hover:bg-rose-500 text-white transition shadow-xs"
+              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-bold border border-rose-300/60 bg-rose-500/85 hover:bg-rose-500 text-white transition shadow-xs"
               title="음성 정지"
             >
-              <Square className="w-3.5 h-3.5 fill-current" />
+              <Square className="w-3 h-3 fill-current" />
               <span>멈춤</span>
             </button>
           )}
@@ -406,7 +495,19 @@ export const DashboardView: React.FC<Props> = ({
 
         {prefix.startsWith('top-') && step2AutoPending && !activeTrack && (
           <div className="text-[11px] font-semibold text-emerald-300 text-right">
-            2초 후 EN(US) 음성 자동 재생…
+            2초 후 EN(US) → EN(IN) 연속 자동 재생…
+          </div>
+        )}
+
+        {step2ChainPending && (
+          <div className="text-[11px] font-semibold text-emerald-300 text-right">
+            2초 후 EN(IN) 이어서 재생…
+          </div>
+        )}
+
+        {audioBlocked && activeTrack && (
+          <div className="text-[11px] font-semibold text-amber-300 text-right">
+            브라우저 자동재생 제한: 위 재생 버튼을 한 번 눌러 시작하세요
           </div>
         )}
 
@@ -945,6 +1046,7 @@ export const DashboardView: React.FC<Props> = ({
                           key={cat.id}
                           type="button"
                           onClick={() => {
+                            unlockMobileAudio();
                             setSelectedTopId(cat.id);
                             setSelectedMidId(null);
                           }}
@@ -1011,7 +1113,7 @@ export const DashboardView: React.FC<Props> = ({
                 </span>
               </div>
 
-              <div className="bg-[#0f2942] text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+              <div className="bg-[#0f2942] text-white rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                 <div className="min-w-0">
                   <div className="text-xs font-bold uppercase tracking-wider text-sky-300">Step 2 • Middle Group</div>
                   <h3 className="text-xl sm:text-2xl font-bold mt-1">{selectedTop.name}</h3>
@@ -1070,7 +1172,10 @@ export const DashboardView: React.FC<Props> = ({
                 <div className="flex flex-wrap gap-2">
                   <button
                     type="button"
-                    onClick={() => setSelectedMidId(null)}
+                    onClick={() => {
+                      unlockMobileAudio();
+                      setSelectedMidId(null);
+                    }}
                     className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-sm font-bold text-slate-800 transition"
                   >
                     <ArrowLeft className="w-4 h-4" /> Back to {selectedTop.name}
@@ -1088,7 +1193,7 @@ export const DashboardView: React.FC<Props> = ({
                 </div>
               </div>
 
-              <div className="bg-gradient-to-r from-[#0f2942] to-[#1c4b75] text-white rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+              <div className="bg-gradient-to-r from-[#0f2942] to-[#1c4b75] text-white rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                 <div className="min-w-0">
                   <div className="text-xs font-bold uppercase tracking-wider text-sky-300">
                     Step 3 • {selectedTop.name} › {selectedMid.name}

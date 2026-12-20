@@ -17,9 +17,11 @@ import {
   Volume2,
   WifiOff,
   CheckCircle2,
+  X,
 } from 'lucide-react';
 import { useHub } from '../context/HubContext';
 import { ProductSeries, TranscriptCue } from '../types';
+import companyIntroData from '../data/companyIntro.json';
 
 interface Props {
   selectedTopId: string | null;
@@ -47,6 +49,9 @@ export const DashboardView: React.FC<Props> = ({
   const [audioDuration, setAudioDuration] = useState(0);
   const [hoverAudioKey, setHoverAudioKey] = useState<string | null>(null);
   const [mobileCaptionOpen, setMobileCaptionOpen] = useState(false);
+  const [introHoverCC, setIntroHoverCC] = useState(false);
+  const [introCCOpen, setIntroCCOpen] = useState(false);
+  const [introPreviewSec, setIntroPreviewSec] = useState<number | null>(null);
   const [step2AutoPending, setStep2AutoPending] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const step2AutoTimerRef = useRef<number | null>(null);
@@ -531,42 +536,270 @@ export const DashboardView: React.FC<Props> = ({
 
   const activeBanner = newReleases[bannerIdx % Math.max(1, newReleases.length)];
 
-  return (
-    <div className="space-y-6">
-      {/* Search Bar & Offline Status (scaled ~80%) */}
-      <div className="bg-white rounded-xl border border-slate-200 p-3 sm:p-3.5 shadow-sm space-y-2">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 className="text-sm sm:text-base font-bold text-slate-900">Quick Product Lookup</h2>
-            <p className="text-xs text-slate-500">
-              Search by Model Name, Article No. (e.g., DH.HtpD0165), or Keyword
-            </p>
-          </div>
-          <div className="flex items-center gap-1.5 text-[11px]">
-            {!isOnline ? (
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 font-semibold">
-                <WifiOff className="w-3 h-3" /> Offline Mode (Cached)
-              </span>
-            ) : offlineReady ? (
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold">
-                <CheckCircle2 className="w-3 h-3" /> Offline Ready
-              </span>
-            ) : null}
+  const introCuesUs = companyIntroData.enCues as TranscriptCue[];
+  const introCuesIn = companyIntroData.enInCues as TranscriptCue[];
+  const isIntroUsActive = activeAudioKey === 'company-intro-us';
+  const isIntroInActive = activeAudioKey === 'company-intro-in';
+  const isIntroActive = isIntroUsActive || isIntroInActive;
+  const activeIntroCues = isIntroInActive ? introCuesIn : introCuesUs;
+  const activeIntroTotalDur = isIntroActive
+    ? audioDuration || (isIntroInActive ? companyIntroData.enInDurationSec : companyIntroData.enDurationSec)
+    : companyIntroData.enDurationSec;
+  const activeIntroVoiceLabel = isIntroInActive
+    ? 'EN (Indian Male · 2/2)'
+    : isIntroUsActive
+    ? 'EN (US Female · 1/2)'
+    : 'EN (US Female → Indian Male)';
+  const introBucketAnchor = isIntroActive ? audioTime : (introPreviewSec ?? 0);
+  const introBucketStart = Math.floor(introBucketAnchor / 30) * 30;
+  const introBucketEnd = Math.min(Math.ceil(activeIntroTotalDur), introBucketStart + 30);
+  const introBucketCues = activeIntroCues.filter(
+    (c) => c.end > introBucketStart && c.start < introBucketEnd
+  );
+  const introBucketStarts = useMemo(() => {
+    const count = Math.max(1, Math.ceil(activeIntroTotalDur / 30));
+    return Array.from({ length: count }, (_, i) => i * 30);
+  }, [activeIntroTotalDur]);
+  const introProgressPct =
+    activeIntroTotalDur > 0 && isIntroActive
+      ? Math.min(100, Math.max(0, (audioTime / activeIntroTotalDur) * 100))
+      : 0;
+
+  const toggleCompanyIntroAudio = () => {
+    clearStep2AutoTimer();
+    setIntroPreviewSec(null);
+    if (isIntroActive && audioRef.current) {
+      if (audioRef.current.paused) {
+        audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
+      } else {
+        audioRef.current.pause();
+        setIsAudioPlaying(false);
+      }
+      return;
+    }
+    startGroupAudio('company-intro-us', companyIntroData.audioEnUrl, {
+      key: 'company-intro-in',
+      url: companyIntroData.audioEnInUrl,
+    });
+  };
+
+  const renderIntroCaptionBox = (mode: 'popup' | 'inline') => {
+    const isPopup = mode === 'popup';
+    const cls = isPopup
+      ? `${
+          introCCOpen ? 'pointer-events-auto' : 'pointer-events-none'
+        } hidden md:block absolute right-0 top-full mt-2 z-50 w-[min(calc(100vw-2rem),31rem)] rounded-2xl bg-slate-950/95 text-white border border-sky-400/40 shadow-2xl p-3.5 text-left backdrop-blur-sm`
+      : 'md:hidden w-full mt-2 rounded-xl bg-slate-950/95 text-white border border-sky-400/40 shadow-lg p-3 text-left';
+
+    return (
+      <div className={cls}>
+        <div className="flex items-center justify-between gap-2 text-[11px] font-bold text-sky-300 border-b border-white/10 pb-1.5 mb-2">
+          <span className="truncate">
+            {activeIntroVoiceLabel} • 30초 구간 ({fmtTime(introBucketStart)} ~ {fmtTime(introBucketEnd)})
+          </span>
+          <div className="flex items-center gap-2 shrink-0">
+            <span className="text-slate-300 font-mono">
+              {fmtTime(introBucketAnchor)} / {fmtTime(activeIntroTotalDur)}
+            </span>
+            {introCCOpen && (
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setIntroCCOpen(false);
+                }}
+                className="p-0.5 rounded hover:bg-white/15 text-slate-300"
+                aria-label="Close captions"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            )}
           </div>
         </div>
 
-        <div className="relative">
-          <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
-          <input
-            type="text"
-            value={query}
-            onChange={(e) => {
-              clearStep2AutoTimer();
-              setQuery(e.target.value);
-            }}
-            placeholder="Search HP-D165, MSH500, OVS-G30, Fre400-E95, Kern ABP, DH.WHP01500..."
-            className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:bg-white focus:ring-2 focus:ring-sky-500 outline-none"
-          />
+        {/* 30-second interval pills */}
+        <div className="flex flex-wrap gap-1 mb-2">
+          {introBucketStarts.map((sec) => {
+            const active = sec === introBucketStart;
+            return (
+              <button
+                key={sec}
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  if (isIntroActive && audioRef.current) {
+                    seekAudioExact(sec);
+                  } else {
+                    setIntroPreviewSec(sec);
+                  }
+                }}
+                className={`px-1.5 py-0.5 rounded text-[10px] font-mono font-bold transition ${
+                  active
+                    ? 'bg-sky-400 text-[#0f2942]'
+                    : 'bg-white/10 text-slate-300 hover:bg-white/20'
+                }`}
+              >
+                {fmtTime(sec)}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="space-y-1.5 max-h-56 overflow-y-auto pr-0.5">
+          {introBucketCues.length === 0 ? (
+            <div className="text-xs text-slate-400 py-1">No captions in this interval.</div>
+          ) : (
+            introBucketCues.map((cue, i) => {
+              const isSpokenNow = isIntroActive && audioTime >= cue.start && audioTime <= cue.end;
+              return (
+                <div
+                  key={`${cue.start}-${i}`}
+                  className={`rounded-lg px-2.5 py-1.5 text-xs leading-relaxed transition ${
+                    isSpokenNow
+                      ? 'bg-sky-500/25 border border-sky-400/60 text-white font-semibold'
+                      : cue.role === 'section'
+                      ? 'bg-white/5 text-sky-200 font-bold'
+                      : 'text-slate-200'
+                  }`}
+                >
+                  <span className="text-[10px] font-mono text-sky-300 mr-1.5">[{fmtTime(cue.start)}]</span>
+                  <span>{cue.text}</span>
+                </div>
+              );
+            })
+          )}
+        </div>
+      </div>
+    );
+  };
+
+  return (
+    <div className="space-y-6">
+      {/* Search Bar (~70% compact) + Company 3 min. Intro (~30%) */}
+      <div className="flex flex-col md:flex-row items-stretch gap-2.5 md:gap-3">
+        {/* Quick Product Lookup (~70% width & compact height) */}
+        <div className="w-full md:w-[66%] lg:w-[70%] min-w-0 bg-white rounded-xl border border-slate-200 px-3 py-2 sm:px-3.5 sm:py-2.5 shadow-sm flex flex-col justify-between gap-1.5">
+          <div className="flex items-center justify-between gap-2">
+            <div className="min-w-0 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+              <h2 className="text-xs sm:text-sm font-bold text-slate-900 leading-tight">
+                Quick Product Lookup
+              </h2>
+              <p className="text-[11px] text-slate-500 truncate">
+                Model, Article No. (e.g., DH.HtpD0165), or Keyword
+              </p>
+            </div>
+            <div className="flex items-center gap-1 text-[10px] shrink-0">
+              {!isOnline ? (
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-semibold">
+                  <WifiOff className="w-2.5 h-2.5" /> Offline
+                </span>
+              ) : offlineReady ? (
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-semibold">
+                  <CheckCircle2 className="w-2.5 h-2.5" /> Offline Ready
+                </span>
+              ) : null}
+            </div>
+          </div>
+
+          <div className="relative">
+            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-2" />
+            <input
+              type="text"
+              value={query}
+              onChange={(e) => {
+                clearStep2AutoTimer();
+                setQuery(e.target.value);
+              }}
+              placeholder="Search HP-D165, MSH500, OVS-G30, Fre400-E95, Kern ABP..."
+              className="w-full pl-8 pr-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs sm:text-sm focus:bg-white focus:ring-2 focus:ring-sky-500 outline-none"
+            />
+          </div>
+        </div>
+
+        {/* Company 3 min. Intro + CC Button (~30% on desktop, full width on mobile) */}
+        <div className="relative w-full md:w-[34%] lg:w-[30%] bg-[#0f2942] text-white rounded-xl px-3 py-2 sm:px-3 sm:py-2.5 shadow-sm flex flex-col justify-between gap-1.5">
+          <div className="flex items-center justify-between gap-1.5 text-[10px] font-semibold text-sky-200">
+            <span className="truncate">
+              {isIntroInActive
+                ? 'Company Intro • EN(IN) 2/2'
+                : isIntroUsActive
+                ? 'Company Intro • EN(US) 1/2'
+                : 'DAIHAN Intro • US(F) + IN(M)'}
+            </span>
+            {isIntroActive && (
+              <span className="font-mono text-white shrink-0">
+                {fmtTime(audioTime)} / {fmtTime(activeIntroTotalDur)}
+              </span>
+            )}
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={toggleCompanyIntroAudio}
+              className={`flex-1 min-w-0 inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold border transition ${
+                isIntroActive
+                  ? 'bg-emerald-400 text-[#0f2942] border-emerald-300 shadow-xs'
+                  : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+              }`}
+              title="회사 소개 3분 스피치 재생 (미국식 여성 1회 → 인도식 남성 1회)"
+            >
+              {isIntroActive ? (
+                isAudioPlaying ? (
+                  <Pause className="w-3.5 h-3.5 shrink-0" />
+                ) : (
+                  <Play className="w-3.5 h-3.5 shrink-0" />
+                )
+              ) : (
+                <Volume2 className="w-3.5 h-3.5 shrink-0" />
+              )}
+              <span className="truncate">Company 3 min. Intro</span>
+            </button>
+
+            <div
+              className="relative shrink-0"
+              onMouseEnter={() => setIntroHoverCC(true)}
+              onMouseLeave={() => setIntroHoverCC(false)}
+            >
+              <button
+                type="button"
+                onClick={() => setIntroCCOpen((v) => !v)}
+                className={`px-2 py-1.5 rounded-lg text-[11px] font-extrabold tracking-tight border transition ${
+                  introCCOpen || introHoverCC
+                    ? 'bg-amber-400 text-[#0f2942] border-amber-300 shadow-xs'
+                    : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
+                }`}
+                title="마우스를 올리거나 누르면 30초 단위 자막 표시"
+                aria-label="Toggle Company Intro Captions"
+              >
+                CC
+              </button>
+            </div>
+
+            {isIntroActive && (
+              <button
+                type="button"
+                onClick={stopGroupAudio}
+                className="p-1.5 rounded-lg border border-rose-300/60 bg-rose-500/85 hover:bg-rose-500 text-white transition shrink-0"
+                title="음성 정지"
+                aria-label="Stop Company Intro"
+              >
+                <Square className="w-3.5 h-3.5 fill-current" />
+              </button>
+            )}
+          </div>
+
+          {isIntroActive && (
+            <div className="w-full h-1 rounded-full bg-white/20 overflow-hidden">
+              <div
+                className="h-full bg-emerald-400 transition-all duration-300"
+                style={{ width: `${introProgressPct}%` }}
+              />
+            </div>
+          )}
+
+          {(introHoverCC || introCCOpen) && renderIntroCaptionBox('popup')}
+          {introCCOpen && renderIntroCaptionBox('inline')}
         </div>
       </div>
 

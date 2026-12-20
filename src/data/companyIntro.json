@@ -1,0 +1,275 @@
+{
+  "title": "Company 3 min. Intro",
+  "audioEnUrl": "/group-audio/company-intro_en_us.mp3?v=1",
+  "audioEnInUrl": "/group-audio/company-intro_en_in.mp3?v=1",
+  "enDurationSec": 243.48,
+  "enInDurationSec": 281.66,
+  "enCues": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "role": "section",
+      "text": "1. Welcome & Who We Are"
+    },
+    {
+      "start": 2.7,
+      "end": 17.08,
+      "role": "hook",
+      "text": "Welcome and thanks for joining this call. At DAIHAN Scientific Group, we're proud to be Korea's largest comprehensive manufacturer, distributor, and total service provider for lab, medical, and MRO products."
+    },
+    {
+      "start": 17.58,
+      "end": 36.61,
+      "role": "body",
+      "text": "Our philosophy is to contribute to the development of science, technology and medical industry by creating reliable products and service, and under the company motto 'Science is Life', we always accompany researchers and scientists in R&D, education fields of biotech, chemistry, environment, and healthcare."
+    },
+    {
+      "start": 37.33,
+      "end": 39.92,
+      "role": "section",
+      "text": "2. HQ & Facilities"
+    },
+    {
+      "start": 40.22,
+      "end": 48.93,
+      "role": "body",
+      "text": "Right here, you're looking at DAIHAN Science Green Park — a 36,600-square-meter campus in a natural riverside setting."
+    },
+    {
+      "start": 49.15,
+      "end": 63.86,
+      "role": "body",
+      "text": "It houses our R&D, production facilities, close to 10,000-square-meter space of WMS-equipped two logistics centers, and wellness spaces for our team, including dormitories, sports facilities, and weekend farms."
+    },
+    {
+      "start": 64.58,
+      "end": 67.46,
+      "role": "section",
+      "text": "3. Milestones & Group Structure"
+    },
+    {
+      "start": 67.76,
+      "end": 75.83,
+      "role": "body",
+      "text": "Our story began in 1980 as a lab instrument distributor, and we built a one-stop supply system in 1993."
+    },
+    {
+      "start": 76.05,
+      "end": 84.9,
+      "role": "body",
+      "text": "We entered into instrument manufacturing in 2003 and became the first company in our industry listed on KOSDAQ in 2011."
+    },
+    {
+      "start": 85.12,
+      "end": 98.04,
+      "role": "body",
+      "text": "In 2021, we expanded our manufacturing footprint with a factory in Hanoi, Vietnam, and in 2022 we launched our medical business and published our Medical and Medical Laboratory Products Catalog."
+    },
+    {
+      "start": 98.26,
+      "end": 107.23,
+      "role": "body",
+      "text": "Together with specialized affiliates like SciLab Korea and All for Lab, we've grown into a balanced group across manufacturing and distribution."
+    },
+    {
+      "start": 107.95,
+      "end": 111.82,
+      "role": "section",
+      "text": "4. Manufacturing, Glassware & Smart Lab"
+    },
+    {
+      "start": 112.12,
+      "end": 120.47,
+      "role": "body",
+      "text": "We operate two core production tracks to continue opening up new markets with reliable products that satisfy global customers seamlessly."
+    },
+    {
+      "start": 121.04,
+      "end": 135.44,
+      "role": "emphasis",
+      "text": "First is our smart factory for lab and medical instruments, backed by patents, CE, UL, design registrations, ISO 9001 and 13485, and GMP certification."
+    },
+    {
+      "start": 136.14,
+      "end": 158.55,
+      "role": "body",
+      "text": "Our lineup covers baths and circulators, centrifuges, drying ovens, incubators, mixers, shakers, stirrers, muffle furnaces, refrigerators for blood, pharmacy, and vaccine, sterilizers, ultra-low temperature freezers, and lab safety equipment like biosafety cabinets, clean benches, fume hoods, and reagent storage cabinets."
+    },
+    {
+      "start": 158.77,
+      "end": 170.1,
+      "role": "body",
+      "text": "Second is our lab glass manipulating line, which ranges from everyday glassware to heating mantle systems, rotary vacuum evaporators, and pilot plant vacuum reaction systems."
+    },
+    {
+      "start": 170.67,
+      "end": 182.38,
+      "role": "emphasis",
+      "text": "On top of that, we developed the world's first IoT-based Smart Lab System — built on what researchers truly need in the field and powered by the latest IT solutions."
+    },
+    {
+      "start": 183.58,
+      "end": 186.46,
+      "role": "section",
+      "text": "5. Global Network & Total Care"
+    },
+    {
+      "start": 186.76,
+      "end": 200.25,
+      "role": "body",
+      "text": "We source around 30,000 lab, medical, and essential MRO items from our own lines and more than 200 verified partner manufacturers, shipping through our two smart logistics centers and global agency network."
+    },
+    {
+      "start": 200.47,
+      "end": 212.47,
+      "role": "body",
+      "text": "As a $10 Million Export Tower winner, we export to about 80 countries across Asia, the Americas, Africa, Europe, and the Middle East, working with about 90 partners worldwide."
+    },
+    {
+      "start": 212.69,
+      "end": 233.09,
+      "role": "body",
+      "text": "We also deliver diverse total care to our customers — including a 300-instrument rental program, a used mall, multi-brand maintenance, lab setup consulting, custom-made equipment, and KOLAS-certified mass and volume calibration approved by the Korean Agency for Technology and Standards so researchers can maintain precision."
+    },
+    {
+      "start": 233.66,
+      "end": 243.48,
+      "role": "closing",
+      "text": "Moving forward, we're excited to grow together as a total solution provider with you — and truly, your neighborhood friend in science, DAIHAN Scientific."
+    }
+  ],
+  "enInCues": [
+    {
+      "start": 0.0,
+      "end": 2.62,
+      "role": "section",
+      "text": "1. Welcome & Who We Are"
+    },
+    {
+      "start": 2.92,
+      "end": 19.62,
+      "role": "hook",
+      "text": "Welcome and thanks for joining this call. At DAIHAN Scientific Group, we're proud to be Korea's largest comprehensive manufacturer, distributor, and total service provider for lab, medical, and MRO products."
+    },
+    {
+      "start": 20.12,
+      "end": 42.01,
+      "role": "body",
+      "text": "Our philosophy is to contribute to the development of science, technology and medical industry by creating reliable products and service, and under the company motto 'Science is Life', we always accompany researchers and scientists in R&D, education fields of biotech, chemistry, environment, and healthcare."
+    },
+    {
+      "start": 42.73,
+      "end": 45.49,
+      "role": "section",
+      "text": "2. HQ & Facilities"
+    },
+    {
+      "start": 45.79,
+      "end": 55.94,
+      "role": "body",
+      "text": "Right here, you're looking at DAIHAN Science Green Park — a 36,600-square-meter campus in a natural riverside setting."
+    },
+    {
+      "start": 56.16,
+      "end": 73.03,
+      "role": "body",
+      "text": "It houses our R&D, production facilities, close to 10,000-square-meter space of WMS-equipped two logistics centers, and wellness spaces for our team, including dormitories, sports facilities, and weekend farms."
+    },
+    {
+      "start": 73.75,
+      "end": 76.82,
+      "role": "section",
+      "text": "3. Milestones & Group Structure"
+    },
+    {
+      "start": 77.12,
+      "end": 86.84,
+      "role": "body",
+      "text": "Our story began in 1980 as a lab instrument distributor, and we built a one-stop supply system in 1993."
+    },
+    {
+      "start": 87.06,
+      "end": 97.77,
+      "role": "body",
+      "text": "We entered into instrument manufacturing in 2003 and became the first company in our industry listed on KOSDAQ in 2011."
+    },
+    {
+      "start": 97.99,
+      "end": 113.85,
+      "role": "body",
+      "text": "In 2021, we expanded our manufacturing footprint with a factory in Hanoi, Vietnam, and in 2022 we launched our medical business and published our Medical and Medical Laboratory Products Catalog."
+    },
+    {
+      "start": 114.07,
+      "end": 124.92,
+      "role": "body",
+      "text": "Together with specialized affiliates like SciLab Korea and All for Lab, we've grown into a balanced group across manufacturing and distribution."
+    },
+    {
+      "start": 125.64,
+      "end": 129.62,
+      "role": "section",
+      "text": "4. Manufacturing, Glassware & Smart Lab"
+    },
+    {
+      "start": 129.92,
+      "end": 139.55,
+      "role": "body",
+      "text": "We operate two core production tracks to continue opening up new markets with reliable products that satisfy global customers seamlessly."
+    },
+    {
+      "start": 140.12,
+      "end": 156.87,
+      "role": "emphasis",
+      "text": "First is our smart factory for lab and medical instruments, backed by patents, CE, UL, design registrations, ISO 9001 and 13485, and GMP certification."
+    },
+    {
+      "start": 157.57,
+      "end": 182.05,
+      "role": "body",
+      "text": "Our lineup covers baths and circulators, centrifuges, drying ovens, incubators, mixers, shakers, stirrers, muffle furnaces, refrigerators for blood, pharmacy, and vaccine, sterilizers, ultra-low temperature freezers, and lab safety equipment like biosafety cabinets, clean benches, fume hoods, and reagent storage cabinets."
+    },
+    {
+      "start": 182.27,
+      "end": 195.28,
+      "role": "body",
+      "text": "Second is our lab glass manipulating line, which ranges from everyday glassware to heating mantle systems, rotary vacuum evaporators, and pilot plant vacuum reaction systems."
+    },
+    {
+      "start": 195.85,
+      "end": 209.24,
+      "role": "emphasis",
+      "text": "On top of that, we developed the world's first IoT-based Smart Lab System — built on what researchers truly need in the field and powered by the latest IT solutions."
+    },
+    {
+      "start": 210.44,
+      "end": 213.9,
+      "role": "section",
+      "text": "5. Global Network & Total Care"
+    },
+    {
+      "start": 214.2,
+      "end": 230.37,
+      "role": "body",
+      "text": "We source around 30,000 lab, medical, and essential MRO items from our own lines and more than 200 verified partner manufacturers, shipping through our two smart logistics centers and global agency network."
+    },
+    {
+      "start": 230.59,
+      "end": 245.28,
+      "role": "body",
+      "text": "As a $10 Million Export Tower winner, we export to about 80 countries across Asia, the Americas, Africa, Europe, and the Middle East, working with about 90 partners worldwide."
+    },
+    {
+      "start": 245.5,
+      "end": 269.6,
+      "role": "body",
+      "text": "We also deliver diverse total care to our customers — including a 300-instrument rental program, a used mall, multi-brand maintenance, lab setup consulting, custom-made equipment, and KOLAS-certified mass and volume calibration approved by the Korean Agency for Technology and Standards so researchers can maintain precision."
+    },
+    {
+      "start": 270.17,
+      "end": 281.66,
+      "role": "closing",
+      "text": "Moving forward, we're excited to grow together as a total solution provider with you — and truly, your neighborhood friend in science, DAIHAN Scientific."
+    }
+  ]
+}

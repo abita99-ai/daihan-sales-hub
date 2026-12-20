@@ -51,7 +51,6 @@ export const DashboardView: React.FC<Props> = ({
   const [mobileCaptionOpen, setMobileCaptionOpen] = useState(false);
   const [introHoverCC, setIntroHoverCC] = useState(false);
   const [introCCOpen, setIntroCCOpen] = useState(false);
-  const [introPreviewSec, setIntroPreviewSec] = useState<number | null>(null);
   const [step2AutoPending, setStep2AutoPending] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const step2AutoTimerRef = useRef<number | null>(null);
@@ -61,6 +60,8 @@ export const DashboardView: React.FC<Props> = ({
 
   const trackBarRef = useRef<HTMLDivElement | null>(null);
   const draggingTrackRef = useRef(false);
+  const introBarRef = useRef<HTMLDivElement | null>(null);
+  const draggingIntroRef = useRef(false);
 
   const fmtTime = (sec: number) => {
     const s = Math.max(0, Math.floor(sec));
@@ -88,6 +89,7 @@ export const DashboardView: React.FC<Props> = ({
       audioRef.current = null;
     }
     draggingTrackRef.current = false;
+    draggingIntroRef.current = false;
     setActiveAudioKey(null);
     setIsAudioPlaying(false);
     setAudioTime(0);
@@ -545,29 +547,28 @@ export const DashboardView: React.FC<Props> = ({
   const activeIntroTotalDur = isIntroActive
     ? audioDuration || (isIntroInActive ? companyIntroData.enInDurationSec : companyIntroData.enDurationSec)
     : companyIntroData.enDurationSec;
-  const activeIntroVoiceLabel = isIntroInActive
-    ? 'EN (Indian Male · 2/2)'
-    : isIntroUsActive
-    ? 'EN (US Female · 1/2)'
-    : 'EN (US Female → Indian Male)';
-  const introBucketAnchor = isIntroActive ? audioTime : (introPreviewSec ?? 0);
+  const introBucketAnchor = isIntroActive ? audioTime : 0;
   const introBucketStart = Math.floor(introBucketAnchor / 30) * 30;
   const introBucketEnd = Math.min(Math.ceil(activeIntroTotalDur), introBucketStart + 30);
   const introBucketCues = activeIntroCues.filter(
     (c) => c.end > introBucketStart && c.start < introBucketEnd
   );
-  const introBucketStarts = useMemo(() => {
-    const count = Math.max(1, Math.ceil(activeIntroTotalDur / 30));
-    return Array.from({ length: count }, (_, i) => i * 30);
-  }, [activeIntroTotalDur]);
   const introProgressPct =
     activeIntroTotalDur > 0 && isIntroActive
       ? Math.min(100, Math.max(0, (audioTime / activeIntroTotalDur) * 100))
       : 0;
 
+  const handleIntroBarPointer = (clientX: number) => {
+    const bar = introBarRef.current;
+    const maxD = audioRef.current?.duration || activeIntroTotalDur || 0;
+    if (!bar || maxD <= 0) return;
+    const rect = bar.getBoundingClientRect();
+    const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+    seekAudioExact(ratio * maxD);
+  };
+
   const toggleCompanyIntroAudio = () => {
     clearStep2AutoTimer();
-    setIntroPreviewSec(null);
     if (isIntroActive && audioRef.current) {
       if (audioRef.current.paused) {
         audioRef.current.play().then(() => setIsAudioPlaying(true)).catch(() => setIsAudioPlaying(false));
@@ -594,55 +595,20 @@ export const DashboardView: React.FC<Props> = ({
     return (
       <div className={cls}>
         <div className="flex items-center justify-between gap-2 text-[11px] font-bold text-sky-300 border-b border-white/10 pb-1.5 mb-2">
-          <span className="truncate">
-            {activeIntroVoiceLabel} • 30초 구간 ({fmtTime(introBucketStart)} ~ {fmtTime(introBucketEnd)})
-          </span>
-          <div className="flex items-center gap-2 shrink-0">
-            <span className="text-slate-300 font-mono">
-              {fmtTime(introBucketAnchor)} / {fmtTime(activeIntroTotalDur)}
-            </span>
-            {introCCOpen && (
-              <button
-                type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setIntroCCOpen(false);
-                }}
-                className="p-0.5 rounded hover:bg-white/15 text-slate-300"
-                aria-label="Close captions"
-              >
-                <X className="w-3.5 h-3.5" />
-              </button>
-            )}
-          </div>
-        </div>
-
-        {/* 30-second interval pills */}
-        <div className="flex flex-wrap gap-1 mb-2">
-          {introBucketStarts.map((sec) => {
-            const active = sec === introBucketStart;
-            return (
-              <button
-                key={sec}
-                type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  if (isIntroActive && audioRef.current) {
-                    seekAudioExact(sec);
-                  } else {
-                    setIntroPreviewSec(sec);
-                  }
-                }}
-                className={`px-1.5 py-0.5 rounded text-[10px] font-mono font-bold transition ${
-                  active
-                    ? 'bg-sky-400 text-[#0f2942]'
-                    : 'bg-white/10 text-slate-300 hover:bg-white/20'
-                }`}
-              >
-                {fmtTime(sec)}
-              </button>
-            );
-          })}
+          <span className="truncate">Company 3 min. Intro</span>
+          {introCCOpen && (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setIntroCCOpen(false);
+              }}
+              className="p-0.5 rounded hover:bg-white/15 text-slate-300 shrink-0"
+              aria-label="Close captions"
+            >
+              <X className="w-3.5 h-3.5" />
+            </button>
+          )}
         </div>
 
         <div className="space-y-1.5 max-h-56 overflow-y-auto pr-0.5">
@@ -657,12 +623,9 @@ export const DashboardView: React.FC<Props> = ({
                   className={`rounded-lg px-2.5 py-1.5 text-xs leading-relaxed transition ${
                     isSpokenNow
                       ? 'bg-sky-500/25 border border-sky-400/60 text-white font-semibold'
-                      : cue.role === 'section'
-                      ? 'bg-white/5 text-sky-200 font-bold'
                       : 'text-slate-200'
                   }`}
                 >
-                  <span className="text-[10px] font-mono text-sky-300 mr-1.5">[{fmtTime(cue.start)}]</span>
                   <span>{cue.text}</span>
                 </div>
               );
@@ -719,13 +682,7 @@ export const DashboardView: React.FC<Props> = ({
         {/* Company 3 min. Intro + CC Button (~30% on desktop, full width on mobile) */}
         <div className="relative w-full md:w-[34%] lg:w-[30%] bg-[#0f2942] text-white rounded-xl px-3 py-2 sm:px-3 sm:py-2.5 shadow-sm flex flex-col justify-between gap-1.5">
           <div className="flex items-center justify-between gap-1.5 text-[10px] font-semibold text-sky-200">
-            <span className="truncate">
-              {isIntroInActive
-                ? 'Company Intro • EN(IN) 2/2'
-                : isIntroUsActive
-                ? 'Company Intro • EN(US) 1/2'
-                : 'DAIHAN Intro • US(F) + IN(M)'}
-            </span>
+            <span className="truncate">DAIHAN Intro</span>
             {isIntroActive && (
               <span className="font-mono text-white shrink-0">
                 {fmtTime(audioTime)} / {fmtTime(activeIntroTotalDur)}
@@ -742,7 +699,7 @@ export const DashboardView: React.FC<Props> = ({
                   ? 'bg-emerald-400 text-[#0f2942] border-emerald-300 shadow-xs'
                   : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
               }`}
-              title="회사 소개 3분 스피치 재생 (미국식 여성 1회 → 인도식 남성 1회)"
+              title="회사 소개 3분 스피치 재생"
             >
               {isIntroActive ? (
                 isAudioPlaying ? (
@@ -769,7 +726,7 @@ export const DashboardView: React.FC<Props> = ({
                     ? 'bg-amber-400 text-[#0f2942] border-amber-300 shadow-xs'
                     : 'bg-white/15 hover:bg-white/25 text-white border-white/25'
                 }`}
-                title="마우스를 올리거나 누르면 30초 단위 자막 표시"
+                title="마우스를 올리거나 누르면 자막 표시"
                 aria-label="Toggle Company Intro Captions"
               >
                 CC
@@ -790,10 +747,39 @@ export const DashboardView: React.FC<Props> = ({
           </div>
 
           {isIntroActive && (
-            <div className="w-full h-1 rounded-full bg-white/20 overflow-hidden">
+            <div
+              ref={introBarRef}
+              role="slider"
+              tabIndex={0}
+              aria-label="Company Intro Seek Bar"
+              aria-valuemin={0}
+              aria-valuemax={Math.floor(activeIntroTotalDur)}
+              aria-valuenow={Math.floor(audioTime)}
+              onPointerDown={(e) => {
+                draggingIntroRef.current = true;
+                e.currentTarget.setPointerCapture(e.pointerId);
+                handleIntroBarPointer(e.clientX);
+              }}
+              onPointerMove={(e) => {
+                if (draggingIntroRef.current) handleIntroBarPointer(e.clientX);
+              }}
+              onPointerUp={() => {
+                draggingIntroRef.current = false;
+              }}
+              onPointerCancel={() => {
+                draggingIntroRef.current = false;
+              }}
+              className="relative w-full h-5 flex items-center cursor-pointer select-none touch-none"
+            >
+              <div className="w-full h-2 rounded-full bg-white/20 overflow-hidden">
+                <div
+                  className="h-full bg-emerald-400 rounded-full"
+                  style={{ width: `${introProgressPct}%` }}
+                />
+              </div>
               <div
-                className="h-full bg-emerald-400 transition-all duration-300"
-                style={{ width: `${introProgressPct}%` }}
+                className="pointer-events-none absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-3.5 h-3.5 rounded-full bg-white border-2 border-emerald-400 shadow"
+                style={{ left: `${introProgressPct}%` }}
               />
             </div>
           )}

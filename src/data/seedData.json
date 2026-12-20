@@ -8677,6 +8677,30 @@
       "exampleKo": "물과 기름처럼 혼합되지 않는(Immiscible) 두 액체는 목적에 따라 분액깔때기로 분리하거나 고속 호모지나이저로 균질 에멀전으로 만듭니다.",
       "frontAudioUrl": "/flashcard-audio/fc-123_front.mp3?v=39",
       "backAudioUrl": "/flashcard-audio/fc-123_back.mp3?v=39"
+    },
+    {
+      "id": "fc-124",
+      "categoryId": "miscellaneous",
+      "term": "KOLAS (Mass & Volume Calibration)",
+      "meaning": "KOLAS is Korea's national accreditation standard—equivalent to ILAC-MRA—which means our mass and volume calibration reports are internationally recognized.",
+      "example": "Balances and pipettes can be supplied with KOLAS-certified mass and volume calibration approved by the Korean Agency for Technology and Standards.",
+      "termKo": "부피·질량 검교정 서비스 (KOLAS)",
+      "meaningKo": "KOLAS는 ILAC-MRA와 동등한 국제 인정을 받는 한국의 국가 공인 교정 표준으로, 대한과학의 질량 및 부피 교정 성적서가 전 세계적으로 공식 인정됨을 의미합니다.",
+      "exampleKo": "저울·파이펫 납품 시 국가기술표준원 승인 KOLAS 공인 부피·질량 검교정 성적서를 함께 제공할 수 있습니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-124_front.mp3?v=40",
+      "backAudioUrl": "/flashcard-audio/fc-124_back.mp3?v=40"
+    },
+    {
+      "id": "fc-125",
+      "categoryId": "miscellaneous",
+      "term": "ILAC-MRA",
+      "meaning": "International Laboratory Accreditation Cooperation - Mutual Recognition Arrangement: global framework under which accredited calibration and test reports are mutually accepted across countries.",
+      "example": "Because KOLAS holds ILAC-MRA equivalency, global customers accept DAIHAN calibration certificates without duplicate local re-testing.",
+      "termKo": "국제시험기관인정협력체 상호인정협정 (ILAC-MRA)",
+      "meaningKo": "International Laboratory Accreditation Cooperation - Mutual Recognition Arrangement의 약자로, 공인 기관이 발행한 시험·교정 성적서를 국가 간 상호 인정하도록 보장하는 국제 협정입니다.",
+      "exampleKo": "KOLAS 성적서는 ILAC-MRA 상호 인정을 받으므로 해외 고객도 별도의 현지 재검교정 없이 그대로 신뢰하고 사용할 수 있습니다.",
+      "frontAudioUrl": "/flashcard-audio/fc-125_front.mp3?v=40",
+      "backAudioUrl": "/flashcard-audio/fc-125_back.mp3?v=40"
     }
   ],
   "youtubeChannelUrl": "https://www.youtube.com/channel/UC7ApXCy76vUzIKdbb_Yp9yw"

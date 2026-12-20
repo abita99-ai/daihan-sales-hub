@@ -1,9 +1,9 @@
 {
   "title": "Company 3 min. Intro",
-  "audioEnUrl": "/group-audio/company-intro_en_us.mp3?v=2",
-  "audioEnInUrl": "/group-audio/company-intro_en_in.mp3?v=2",
-  "enDurationSec": 230.52,
-  "enInDurationSec": 269.95,
+  "audioEnUrl": "/group-audio/company-intro_en_us.mp3?v=3",
+  "audioEnInUrl": "/group-audio/company-intro_en_in.mp3?v=3",
+  "enDurationSec": 229.87,
+  "enInDurationSec": 268.37,
   "enCues": [
     {
       "start": 0.0,
@@ -79,31 +79,31 @@
     },
     {
       "start": 157.05,
-      "end": 173.04,
+      "end": 172.39,
       "role": "emphasis",
-      "text": "On top of that, we developed the world's first IoT-based Smart Lab System based on not only what researchers really need in the field of experiments but also powered by latest IT solutions where we prove ourselves as an innovative technology leader."
+      "text": "On top of that, we developed the world's first IoT-based Smart Lab System integrating what researchers really need in the lab and field of experiments into cutting edge IT solutions proving ourselves as an innovative technology leader."
     },
     {
-      "start": 173.74,
-      "end": 187.22,
+      "start": 173.09,
+      "end": 186.58,
       "role": "body",
       "text": "We source around 30,000 lab, medical, and essential MRO items from our own lines and more than 200 verified partner manufacturers, shipping through our two smart logistics centers and global agency network."
     },
     {
-      "start": 187.44,
-      "end": 199.44,
+      "start": 186.8,
+      "end": 198.8,
       "role": "body",
       "text": "As a $10 Million Export Tower winner, we export to about 80 countries across Asia, the Americas, Africa, Europe, and the Middle East, working with about 90 partners worldwide."
     },
     {
-      "start": 199.66,
-      "end": 220.14,
+      "start": 199.02,
+      "end": 219.49,
       "role": "body",
       "text": "We also deliver diverse total care to our customers — including a 300-instrument rental program, a used mall, multi-brand maintenance, lab setup consulting, custom-made equipment, and KOLAS-certified mass and volume calibration approved by Korean Agency for Technology and Standards so that researchers can maintain precision."
     },
     {
-      "start": 220.71,
-      "end": 230.52,
+      "start": 220.06,
+      "end": 229.87,
       "role": "closing",
       "text": "Moving forward, we're excited to grow together as a total solution provider with you — and truly, your neighborhood friend in science, Daihan Scientific."
     }
@@ -183,31 +183,31 @@
     },
     {
       "start": 181.84,
-      "end": 201.57,
+      "end": 199.99,
       "role": "emphasis",
-      "text": "On top of that, we developed the world's first IoT-based Smart Lab System based on not only what researchers really need in the field of experiments but also powered by latest IT solutions where we prove ourselves as an innovative technology leader."
+      "text": "On top of that, we developed the world's first IoT-based Smart Lab System integrating what researchers really need in the lab and field of experiments into cutting edge IT solutions proving ourselves as an innovative technology leader."
     },
     {
-      "start": 202.27,
-      "end": 218.45,
+      "start": 200.69,
+      "end": 216.86,
       "role": "body",
       "text": "We source around 30,000 lab, medical, and essential MRO items from our own lines and more than 200 verified partner manufacturers, shipping through our two smart logistics centers and global agency network."
     },
     {
-      "start": 218.67,
-      "end": 233.36,
+      "start": 217.08,
+      "end": 231.77,
       "role": "body",
       "text": "As a $10 Million Export Tower winner, we export to about 80 countries across Asia, the Americas, Africa, Europe, and the Middle East, working with about 90 partners worldwide."
     },
     {
-      "start": 233.58,
-      "end": 257.89,
+      "start": 231.99,
+      "end": 256.3,
       "role": "body",
       "text": "We also deliver diverse total care to our customers — including a 300-instrument rental program, a used mall, multi-brand maintenance, lab setup consulting, custom-made equipment, and KOLAS-certified mass and volume calibration approved by Korean Agency for Technology and Standards so that researchers can maintain precision."
     },
     {
-      "start": 258.46,
-      "end": 269.95,
+      "start": 256.87,
+      "end": 268.37,
       "role": "closing",
       "text": "Moving forward, we're excited to grow together as a total solution provider with you — and truly, your neighborhood friend in science, Daihan Scientific."
     }
